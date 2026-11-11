@@ -38,7 +38,7 @@
     "badge": "Formation Machine Learning",
     "title": "Apprenez à créer des IA",
     "text": "Pas besoin d'acheter un MacBook à 2 000 € avec 24 Go de RAM : tout se fait dans votre navigateur avec Google Colab, un outil gratuit de Google.",
-    "cta": "Voir les 3 projets",
+    "cta": "Voir les 6 projets",
     "close": "Fermer la publicité"
   },
   "jarvisPromo": {
@@ -611,7 +611,7 @@
     "heroTitle": "Comment une machine apprend.",
     "heroSubtitle": "Pas de magie, pas de maths compliquées. Des exemples, une erreur que l'on mesure, et une machine qui se corrige un peu à chaque fois.",
     "ctaFormation": "Suivre la formation",
-    "ctaProjects": "Voir les 3 projets",
+    "ctaProjects": "Voir les 6 projets",
     "typesTitle": "Deux façons d'apprendre.",
     "typesSubtitle": "Presque tout le machine learning du quotidien entre dans l'une de ces deux familles.",
     "types": [
@@ -624,7 +624,7 @@
           "Ranger une dépense bancaire dans la bonne catégorie",
           "Prévoir la durée d'un trajet"
         ],
-        "inCourse": "Projets 1 et 2 de la formation"
+        "inCourse": "Projets 1, 2 et 5 de la formation"
       },
       {
         "title": "Apprentissage non supervisé",
@@ -635,7 +635,7 @@
           "Repérer des profils de clients",
           "Détecter un achat qui ne vous ressemble pas"
         ],
-        "inCourse": "Projet 3 de la formation"
+        "inCourse": "Projets 3, 4 et 6 de la formation"
       }
     ],
     "stepsTitle": "Les cinq briques.",

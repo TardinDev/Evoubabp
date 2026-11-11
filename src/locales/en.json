@@ -38,7 +38,7 @@
     "badge": "Machine Learning course",
     "title": "Learn to build AI",
     "text": "No need to buy a €2,000 MacBook with 24 GB of RAM: everything runs in your browser with Google Colab, a free tool from Google.",
-    "cta": "See the 3 projects",
+    "cta": "See the 6 projects",
     "close": "Close the ad"
   },
   "jarvisPromo": {
@@ -611,7 +611,7 @@
     "heroTitle": "How a machine learns.",
     "heroSubtitle": "No magic, no complicated maths. Examples, an error you measure, and a machine that corrects itself a little each time.",
     "ctaFormation": "Take the course",
-    "ctaProjects": "See the 3 projects",
+    "ctaProjects": "See the 6 projects",
     "typesTitle": "Two ways to learn.",
     "typesSubtitle": "Almost all everyday machine learning falls into one of these two families.",
     "types": [
@@ -624,7 +624,7 @@
           "Putting a bank expense in the right category",
           "Predicting how long a trip will take"
         ],
-        "inCourse": "Projects 1 and 2 of the course"
+        "inCourse": "Projects 1, 2 and 5 of the course"
       },
       {
         "title": "Unsupervised learning",
@@ -635,7 +635,7 @@
           "Finding customer profiles",
           "Spotting a purchase that doesn't look like you"
         ],
-        "inCourse": "Project 3 of the course"
+        "inCourse": "Projects 3, 4 and 6 of the course"
       }
     ],
     "stepsTitle": "The five building blocks.",

@@ -1,0 +1,365 @@
+import type { Projet } from "./types";
+
+// Niveau 1 : les trois projets de départ, à faire dans l'ordre.
+export const projetsBases: Projet[] = [
+  {
+    id: "projet-1",
+    slug: "chat-ou-chien",
+    niveau: 1,
+    accroche:
+      "Une photo de votre animal, et l'IA répond « chat » ou « chien ».",
+    description:
+      "Projet guidé pour débutants : entraînez dans Google Colab une IA qui reconnaît un chat d'un chien sur vos propres photos, avec TensorFlow et un modèle déjà entraîné.",
+    numero: 1,
+    title: "Chat ou chien ?",
+    situation:
+      "Vous prenez une photo de votre animal et l'application répond « chat » ou « chien ». C'est le même principe que le tri automatique des photos de votre téléphone par sujet.",
+    famille: "Apprentissage supervisé",
+    duree: "Environ 1 heure",
+    donnees: "23 000 photos de chats et de chiens, déjà étiquetées",
+    apprend: [
+      "Charger et préparer des images",
+      "Réutiliser un modèle qui sait déjà « voir »",
+      "Lire la précision pendant l'entraînement",
+      "Tester le modèle avec vos propres photos",
+    ],
+    sansCode: {
+      title: "Commencez sans écrire une ligne de code.",
+      intro: "Pour voir le principe en 10 minutes, faites d'abord la version sans code avec Teachable Machine, un outil gratuit de Google.",
+      etapes: [
+        "Allez sur teachablemachine.withgoogle.com et choisissez « Projet d'image ».",
+        "Renommez la classe 1 en « Chat » et importez une trentaine de photos de chats.",
+        "Renommez la classe 2 en « Chien » et importez une trentaine de photos de chiens.",
+        "Cliquez sur « Entraîner le modèle » et attendez une minute.",
+        "Montrez une nouvelle photo, ou votre webcam : la barre indique si c'est un chat ou un chien.",
+      ],
+    },
+    etapes: [
+      {
+        title: "Activer la carte graphique",
+        explication:
+          "Dans Colab, ouvrez le menu Exécution, puis « Modifier le type d'exécution », et choisissez un GPU (T4). Le GPU est une carte graphique : elle fait des milliers de calculs en même temps, ce qui rend l'entraînement sur des images bien plus rapide.",
+      },
+      {
+        title: "Charger les photos",
+        explication:
+          "On télécharge le jeu de photos. 80 % servent à apprendre, les 20 % restants sont mis de côté pour l'examen final. Chaque photo est accompagnée de son étiquette : 0 pour chat, 1 pour chien. Le premier téléchargement prend quelques minutes.",
+        code: `import tensorflow as tf
+import tensorflow_datasets as tfds
+
+# 80 % des photos pour apprendre, 20 % pour l'examen
+(train, test), info = tfds.load(
+    "cats_vs_dogs",
+    split=["train[:80%]", "train[80%:]"],
+    as_supervised=True,   # chaque photo arrive avec son étiquette
+    with_info=True,
+)
+print(info.features["label"].names)   # ['cat', 'dog']`,
+      },
+      {
+        title: "Mettre toutes les photos au même format",
+        explication:
+          "Les photos ont toutes des tailles différentes, mais le modèle a besoin d'images identiques. On les redimensionne en 160 × 160 pixels, puis on les regroupe par paquets de 32 pour aller plus vite.",
+        code: `TAILLE = (160, 160)
+
+def preparer(image, etiquette):
+    image = tf.image.resize(image, TAILLE)
+    return image, etiquette
+
+train = train.map(preparer).batch(32).prefetch(1)
+test = test.map(preparer).batch(32)`,
+      },
+      {
+        title: "Réutiliser un modèle qui sait déjà voir",
+        explication:
+          "Partir de zéro demanderait des millions de photos. On reprend MobileNetV2, un modèle déjà entraîné par Google à reconnaître des formes, des textures et des contours. On le « gèle » pour ne pas l'abîmer, et on ajoute à la fin une seule décision : chat ou chien. C'est comme embaucher quelqu'un qui sait déjà dessiner et lui apprendre seulement à reconnaître deux animaux.",
+        code: `base = tf.keras.applications.MobileNetV2(
+    input_shape=TAILLE + (3,),
+    include_top=False,
+    weights="imagenet",
+)
+base.trainable = False   # on garde ce qu'il sait déjà
+
+modele = tf.keras.Sequential([
+    tf.keras.layers.Rescaling(1 / 127.5, offset=-1),   # pixels ramenés entre -1 et 1
+    base,
+    tf.keras.layers.GlobalAveragePooling2D(),
+    tf.keras.layers.Dense(1, activation="sigmoid"),    # 0 = chat, 1 = chien
+])`,
+      },
+      {
+        title: "Entraîner le modèle",
+        explication:
+          "On choisit la fonction coût (« binary_crossentropy » : elle mesure l'erreur quand il y a deux réponses possibles) et l'algorithme d'optimisation (« adam », une version améliorée de la descente de gradient). Une époque correspond à un passage complet sur toutes les photos. Regardez la ligne « val_accuracy » : c'est la précision sur les photos de l'examen.",
+        code: `modele.compile(
+    optimizer="adam",
+    loss="binary_crossentropy",
+    metrics=["accuracy"],
+)
+modele.fit(train, validation_data=test, epochs=3)`,
+      },
+      {
+        title: "Tester avec votre propre photo",
+        explication:
+          "Lancez ce bloc : un bouton apparaît pour envoyer une photo depuis votre ordinateur. Le modèle donne un nombre entre 0 et 1. Près de 0, c'est un chat. Près de 1, c'est un chien.",
+        code: `from google.colab import files
+
+envoi = files.upload()
+nom = list(envoi)[0]
+
+image = tf.keras.utils.load_img(nom, target_size=TAILLE)
+x = tf.expand_dims(tf.keras.utils.img_to_array(image), 0)
+score = float(modele.predict(x)[0][0])
+
+if score > 0.5:
+    print(f"Chien, sûr à {score:.0%}")
+else:
+    print(f"Chat, sûr à {1 - score:.0%}")`,
+      },
+    ],
+    resultat: "Après 3 époques, le modèle reconnaît environ 97 photos sur 100 qu'il n'avait jamais vues.",
+    pieges: [
+      "Message « out of memory » ou entraînement très lent : vérifiez que le GPU est bien activé (étape 1).",
+      "Une photo de lapin sera quand même classée chat ou chien : le modèle ne connaît que ces deux réponses.",
+      "Si Colab se déconnecte, relancez tous les blocs depuis le début : la mémoire est effacée.",
+    ],
+    plusLoin: [
+      "Ajouter une troisième classe (par exemple « lapin ») avec vos propres photos.",
+      "Dégeler les dernières couches de MobileNetV2 pour gagner encore un peu de précision.",
+    ],
+  },
+  {
+    id: "projet-2",
+    slug: "ou-passe-mon-argent",
+    niveau: 1,
+    accroche:
+      "L'IA range seule les lignes de votre relevé bancaire et fait le bilan du mois.",
+    description:
+      "Projet guidé pour débutants : apprenez à une IA à classer les lignes d'un relevé bancaire par catégorie avec scikit-learn, puis calculez vos dépenses du mois.",
+    numero: 2,
+    title: "Où passe mon argent ?",
+    situation:
+      "Votre relevé bancaire est une longue liste de libellés obscurs : « CB LIDL 2304 PARIS », « PRLV SEPA FREE MOBILE ». Vous allez apprendre à une machine à les ranger toute seule en courses, transport, abonnements, restaurants, loisirs et santé, puis à répondre à la vraie question : combien ai-je dépensé dans chaque catégorie ce mois-ci ?",
+    famille: "Apprentissage supervisé",
+    duree: "Environ 45 minutes",
+    donnees: "Une soixantaine de lignes de relevé déjà rangées, que vous remplacerez ensuite par les vôtres",
+    apprend: [
+      "Fabriquer vous-même un petit jeu de données étiqueté",
+      "Transformer un texte court en nombres",
+      "Vérifier le modèle sur le mois suivant",
+      "Utiliser le modèle sur votre propre relevé",
+    ],
+    etapes: [
+      {
+        title: "Écrire les exemples",
+        explication:
+          "Pour apprendre, la machine a besoin d'exemples déjà rangés. Voici une soixantaine de lignes de relevé typiques, chacune avec sa catégorie. C'est votre dataset : vous venez de faire le travail d'étiquetage que font les banques à grande échelle.",
+        code: `import pandas as pd
+
+exemples = [
+    ("CB CARREFOUR CITY 12/03", "Courses"), ("CB LIDL 0423 LYON", "Courses"),
+    ("CB MONOPRIX PARIS 15", "Courses"), ("CB AUCHAN SUPERMARCHE", "Courses"),
+    ("CB INTERMARCHE 05/04", "Courses"), ("CB FRANPRIX 2231", "Courses"),
+    ("CB BOULANGERIE PAUL", "Courses"), ("CB PICARD SURGELES", "Courses"),
+    ("CB LECLERC DRIVE", "Courses"), ("CB BIOCOOP NATION", "Courses"),
+    ("CB SNCF INTERNET", "Transport"), ("PRLV SEPA NAVIGO ANNUEL", "Transport"),
+    ("CB UBER TRIP 0412", "Transport"), ("CB TOTALENERGIES STATION", "Transport"),
+    ("CB RATP TICKETS", "Transport"), ("CB BOLT RIDE", "Transport"),
+    ("CB ESSO A6 AUTOROUTE", "Transport"), ("CB BLABLACAR", "Transport"),
+    ("CB VINCI AUTOROUTES PEAGE", "Transport"), ("CB LIME SCOOTER", "Transport"),
+    ("PRLV SEPA FREE MOBILE", "Abonnements"), ("PRLV NETFLIX.COM", "Abonnements"),
+    ("PRLV SPOTIFY P1234", "Abonnements"), ("PRLV SEPA ORANGE INTERNET", "Abonnements"),
+    ("PRLV EDF CLIENTS PARTICULIERS", "Abonnements"), ("PRLV SEPA BASIC FIT", "Abonnements"),
+    ("PRLV DISNEY PLUS", "Abonnements"), ("PRLV SFR BOX", "Abonnements"),
+    ("PRLV AMAZON PRIME", "Abonnements"), ("PRLV ENGIE GAZ", "Abonnements"),
+    ("CB UBER EATS", "Restaurants"), ("CB DELIVEROO", "Restaurants"),
+    ("CB MCDONALDS 0587", "Restaurants"), ("CB STARBUCKS GARE", "Restaurants"),
+    ("CB RESTAURANT LE PETIT ZINC", "Restaurants"), ("CB BURGER KING", "Restaurants"),
+    ("CB SUSHI SHOP", "Restaurants"), ("CB BRASSERIE DU COIN", "Restaurants"),
+    ("CB KFC 1123", "Restaurants"), ("CB PIZZA HUT", "Restaurants"),
+    ("CB FNAC.COM", "Loisirs"), ("CB CINEMA PATHE", "Loisirs"),
+    ("CB DECATHLON 0098", "Loisirs"), ("CB STEAM GAMES", "Loisirs"),
+    ("CB UGC CINE CITE", "Loisirs"), ("CB CULTURA", "Loisirs"),
+    ("CB TICKETMASTER CONCERT", "Loisirs"), ("CB PLAYSTATION STORE", "Loisirs"),
+    ("CB MUSEE DU LOUVRE", "Loisirs"), ("CB BOWLING CITY", "Loisirs"),
+    ("CB PHARMACIE CENTRALE", "Santé"), ("CB PHARMACIE DE LA GARE", "Santé"),
+    ("CB DOCTOLIB DR MARTIN", "Santé"), ("CB OPTICIEN KRYS", "Santé"),
+    ("PRLV MUTUELLE HARMONIE", "Santé"), ("CB LABORATOIRE ANALYSES", "Santé"),
+    ("CB DENTISTE CABINET", "Santé"), ("CB PHARMACIE DU MARCHE", "Santé"),
+]
+depenses = pd.DataFrame(exemples, columns=["libelle", "categorie"])
+print(depenses.categorie.value_counts())`,
+      },
+      {
+        title: "Transformer les libellés en nombres",
+        explication:
+          "Un modèle ne lit pas, il calcule. On découpe donc chaque libellé en petits morceaux de 2 à 4 lettres : « LIDL » devient « LI », « ID », « DL », « LID », « IDL »… Grâce à ça, « CB LIDL 2304 » et « CB LIDL 0423 » se ressemblent beaucoup pour la machine, même si les chiffres changent. Le modèle (une régression logistique) apprend ensuite quels morceaux annoncent quelle catégorie.",
+        code: `from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.linear_model import LogisticRegression
+from sklearn.pipeline import make_pipeline
+
+modele = make_pipeline(
+    TfidfVectorizer(analyzer="char_wb", ngram_range=(2, 4)),   # morceaux de 2 à 4 lettres
+    LogisticRegression(max_iter=1000),
+)`,
+      },
+      {
+        title: "Entraîner le modèle",
+        explication:
+          "Une ligne suffit. Le modèle regarde les soixante exemples et ajuste ses réglages pour que ses réponses collent le mieux possible aux catégories que vous avez données.",
+        code: `modele.fit(depenses.libelle, depenses.categorie)`,
+      },
+      {
+        title: "Vérifier sur le mois suivant",
+        explication:
+          "Le vrai test : un relevé que le modèle n'a jamais vu, avec des enseignes nouvelles (Bouygues, Gaumont, Total Access…). On connaît la bonne catégorie de chaque ligne, on compare avec ce que répond le modèle.",
+        code: `mois_suivant = pd.DataFrame({
+    "libelle": ["CB LIDL 2304 PARIS", "CB UBER EATS 0911", "PRLV SEPA BOUYGUES TELECOM",
+                "CB SNCF CONNECT", "CB CARREFOUR MARKET", "CB PHARMACIE LAFAYETTE",
+                "CB CINEMA GAUMONT", "CB TOTAL ACCESS", "CB FRANPRIX 0045", "CB DELIVEROO PARIS"],
+    "montant": [42.30, 18.90, 15.99, 64.00, 87.15, 12.40, 11.50, 55.20, 23.80, 24.60],
+    "vraie_categorie": ["Courses", "Restaurants", "Abonnements", "Transport", "Courses",
+                        "Santé", "Loisirs", "Transport", "Courses", "Restaurants"],
+})
+mois_suivant["categorie"] = modele.predict(mois_suivant.libelle)
+
+bonnes = (mois_suivant.categorie == mois_suivant.vraie_categorie).sum()
+print(bonnes, "bonnes réponses sur", len(mois_suivant))
+print(mois_suivant[["libelle", "categorie"]])`,
+      },
+      {
+        title: "Faire le bilan du mois",
+        explication:
+          "C'est la question qui vous intéresse vraiment : le total par catégorie, du plus gros poste au plus petit.",
+        code: `bilan = mois_suivant.groupby("categorie").montant.sum().sort_values(ascending=False)
+print(bilan)`,
+      },
+      {
+        title: "Utiliser votre propre relevé",
+        explication:
+          "Dans votre espace bancaire, exportez vos opérations au format CSV, puis glissez le fichier dans le panneau Fichiers de Colab (icône de dossier à gauche). Les noms de colonnes changent d'une banque à l'autre : ouvrez le fichier, repérez celle du libellé et celle du montant, et adaptez les deux noms ci-dessous.",
+        code: `releve = pd.read_csv("releve.csv", sep=";", decimal=",")
+print(releve.columns)   # repérez les colonnes du libellé et du montant
+
+releve["categorie"] = modele.predict(releve["Libellé"])
+print(releve.groupby("categorie")["Montant"].sum())`,
+      },
+    ],
+    resultat: "Sur le relevé du mois suivant, le modèle range correctement les 10 dépenses, y compris les enseignes qu'il n'avait jamais vues.",
+    pieges: [
+      "Un commerçant au nom inattendu (« CB SARL MARTIN ») sera mal rangé : ajoutez-le à vos exemples avec la bonne catégorie, puis relancez l'entraînement.",
+      "Erreur « KeyError » à la dernière étape : le nom de colonne ne correspond pas à celui de votre banque. Copiez-le exactement depuis l'affichage de releve.columns.",
+      "Votre relevé reste dans votre session Colab. Évitez de partager le notebook une fois vos données chargées.",
+    ],
+    plusLoin: [
+      "Ajouter vos propres catégories (« Enfants », « Animaux »…) en écrivant une dizaine d'exemples pour chacune.",
+      "Afficher le bilan sous forme de graphique avec bilan.plot.barh().",
+    ],
+  },
+  {
+    id: "projet-3",
+    slug: "que-cuisiner-ce-soir",
+    niveau: 1,
+    accroche:
+      "Vous dites ce qu'il reste dans le frigo, l'IA propose la recette la plus proche.",
+    description:
+      "Projet guidé pour débutants : une IA qui regroupe seule des recettes en familles et recommande un plat selon vos ingrédients, avec k-means et scikit-learn.",
+    numero: 3,
+    title: "Que cuisiner ce soir ?",
+    situation:
+      "Il est 19h, le frigo est à moitié vide et personne n'a d'idée. Vous allez donner à la machine une liste de recettes du quotidien, sans lui dire de quel type elles sont. Elle va d'abord les regrouper seule en familles, puis trouver la recette la plus proche de ce qu'il vous reste, avec la liste des ingrédients qui manquent.",
+    famille: "Apprentissage non supervisé",
+    duree: "Environ 45 minutes",
+    donnees: "24 recettes de tous les jours décrites par leurs ingrédients, sans aucune étiquette",
+    apprend: [
+      "Décrire une recette avec des 0 et des 1",
+      "Laisser la machine trouver seule des groupes (k-means)",
+      "Mesurer la ressemblance entre deux recettes",
+      "Recommander à partir de ce que vous avez",
+    ],
+    etapes: [
+      {
+        title: "Écrire les recettes",
+        explication:
+          "Chaque recette est une simple liste d'ingrédients. Remarquez qu'on ne dit nulle part « dessert » ou « plat de pâtes » : il n'y a pas d'étiquette. C'est ce qui rend ce projet non supervisé.",
+        code: `recettes = {
+    "Pâtes carbonara": ["pâtes", "lardons", "oeufs", "parmesan", "poivre"],
+    "Pâtes au pesto": ["pâtes", "basilic", "parmesan", "huile d'olive", "ail"],
+    "Pâtes à la tomate": ["pâtes", "tomates", "ail", "huile d'olive", "basilic"],
+    "Lasagnes": ["pâtes", "boeuf haché", "tomates", "fromage râpé", "oignon"],
+    "Spaghetti bolognaise": ["pâtes", "boeuf haché", "tomates", "oignon", "carotte"],
+    "Omelette aux champignons": ["oeufs", "champignons", "beurre", "persil"],
+    "Quiche lorraine": ["oeufs", "lardons", "crème", "pâte brisée", "fromage râpé"],
+    "Oeufs cocotte": ["oeufs", "crème", "beurre", "ciboulette"],
+    "Tortilla": ["oeufs", "pommes de terre", "oignon", "huile d'olive"],
+    "Croque-monsieur": ["pain de mie", "jambon", "fromage râpé", "beurre"],
+    "Salade niçoise": ["salade", "tomates", "thon", "oeufs", "olives"],
+    "Salade grecque": ["concombre", "tomates", "feta", "olives", "oignon"],
+    "Taboulé": ["semoule", "tomates", "concombre", "menthe", "citron"],
+    "Salade de riz": ["riz", "thon", "tomates", "maïs", "olives"],
+    "Crêpes": ["farine", "oeufs", "lait", "sucre", "beurre"],
+    "Gâteau au yaourt": ["farine", "oeufs", "yaourt", "sucre", "huile"],
+    "Pancakes": ["farine", "oeufs", "lait", "sucre", "levure"],
+    "Pain perdu": ["pain", "oeufs", "lait", "sucre", "beurre"],
+    "Riz cantonais": ["riz", "oeufs", "jambon", "petits pois", "sauce soja"],
+    "Poulet curry riz": ["poulet", "riz", "curry", "lait de coco", "oignon"],
+    "Poulet rôti pommes de terre": ["poulet", "pommes de terre", "ail", "thym", "beurre"],
+    "Gratin dauphinois": ["pommes de terre", "crème", "lait", "ail", "fromage râpé"],
+    "Hachis parmentier": ["pommes de terre", "boeuf haché", "lait", "beurre", "oignon"],
+    "Soupe de légumes": ["carotte", "poireau", "pommes de terre", "oignon", "bouillon"],
+}
+noms = list(recettes)`,
+      },
+      {
+        title: "Transformer les recettes en nombres",
+        explication:
+          "On fait la liste de tous les ingrédients rencontrés, puis on décrit chaque recette par une ligne de 0 et de 1 : 1 si l'ingrédient est dans la recette, 0 sinon. Les 24 recettes deviennent un tableau de 24 lignes et 47 colonnes.",
+        code: `from sklearn.preprocessing import MultiLabelBinarizer
+
+encodeur = MultiLabelBinarizer()
+X = encodeur.fit_transform(recettes.values())
+print(X.shape)   # (24, 47) : 24 recettes, 47 ingrédients différents`,
+      },
+      {
+        title: "Laisser la machine faire des familles",
+        explication:
+          "L'algorithme k-means reçoit une seule consigne : « fais 6 groupes ». Il place les recettes qui partagent beaucoup d'ingrédients dans le même groupe, sans savoir ce qu'est un dessert ou une salade. Regardez le résultat : il retrouve tout seul les salades, les desserts, les plats de pâtes…",
+        code: `from sklearn.cluster import KMeans
+
+groupes = KMeans(n_clusters=6, n_init=20, random_state=0).fit_predict(X)
+
+for g in range(6):
+    print("Famille", g + 1, ":", [n for n, x in zip(noms, groupes) if x == g])`,
+      },
+      {
+        title: "Dire ce qu'il reste dans le frigo",
+        explication:
+          "Écrivez vos ingrédients, avec la même orthographe que dans les recettes. Le modèle mesure la ressemblance entre votre frigo et chaque recette (la part d'ingrédients en commun), puis garde les trois plus proches.",
+        code: `from sklearn.neighbors import NearestNeighbors
+
+voisins = NearestNeighbors(n_neighbors=3, metric="jaccard").fit(X.astype(bool))
+
+frigo = ["oeufs", "lait", "farine", "beurre"]
+distances, indices = voisins.kneighbors(encodeur.transform([frigo]).astype(bool))`,
+      },
+      {
+        title: "Lire les suggestions",
+        explication:
+          "Pour chaque recette proposée, on affiche la ressemblance et ce qu'il faudrait acheter. Avec des œufs, du lait, de la farine et du beurre, la machine propose des crêpes : il ne manque que le sucre.",
+        code: `for d, i in zip(distances[0], indices[0]):
+    recette = noms[i]
+    manque = sorted(set(recettes[recette]) - set(frigo))
+    print(f"{recette} : {1 - d:.0%} de ressemblance, il manque {', '.join(manque) or 'rien'}")`,
+      },
+    ],
+    resultat: "Six familles cohérentes trouvées sans aucune étiquette, et des crêpes proposées à 80 % de ressemblance pour un frigo contenant œufs, lait, farine et beurre.",
+    pieges: [
+      "Un ingrédient mal orthographié (« oeuf » au lieu de « oeufs ») est ignoré, avec un avertissement : recopiez exactement les noms des recettes.",
+      "Avec un autre nombre de groupes, les familles changent. Essayez 4 puis 8 : il n'y a pas de bonne réponse unique, c'est le propre du non supervisé.",
+    ],
+    plusLoin: [
+      "Ajouter vos propres recettes de famille et relancer le regroupement.",
+      "Donner plus de poids aux ingrédients rares (TF-IDF) pour que le sel ou l'huile comptent moins.",
+    ],
+  },
+];
