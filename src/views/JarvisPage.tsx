@@ -1,13 +1,58 @@
-'use client'
-
-import Link from "next/link";
-import { FaMicrophone, FaCogs, FaSearch, FaLock, FaWhatsapp } from "react-icons/fa";
-import { IoIosMail } from "react-icons/io";
+import { FaMicrophone, FaCogs, FaSearch, FaLock } from "react-icons/fa";
 import type { IconType } from "react-icons";
+import {
+  ACCENT, INK, PAPER, ContactFormation, Echange, EnTeteFormation, ProjetsFormation, Puces,
+  tailleTitreSection, titreSection,
+} from "../components/formation/vitrine";
+import type { ProjetFormation } from "../components/formation/vitrine";
 
-const ACCENT = '#4b0082';
-const INK = '#0a0a0a';
-const PAPER = '#F8F7F1';
+// Quatre missions que l'on apprend à l'assistant pendant la formation.
+const missions: ProjetFormation[] = [
+  {
+    title: "Le brief du matin",
+    demande: "Jarvis, qu'est-ce qui m'attend aujourd'hui ?",
+    resume: "En une minute et sans ouvrir une seule application, vous savez ce qui vous attend.",
+    points: [
+      "Il lit votre agenda du jour",
+      "Il repère les emails qui demandent une réponse",
+      "Il vous fait le point à voix haute, du plus urgent au moins urgent",
+    ],
+    apprend: "donner à l'assistant un accès à votre agenda et à vos emails, et lui faire résumer plusieurs sources en une seule réponse.",
+  },
+  {
+    title: "Le rangement automatique",
+    demande: "Range mon dossier Téléchargements.",
+    resume: "Le dossier où tout s'entasse depuis des mois est trié en quelques secondes, selon vos règles.",
+    points: [
+      "Il classe les fichiers par type : factures, photos, installateurs",
+      "Il renomme les factures avec la date et le nom du fournisseur",
+      "Il vous montre la liste et attend votre accord avant de supprimer",
+    ],
+    apprend: "lui faire manipuler vos fichiers, et fixer ce qu'il peut faire seul et ce qu'il doit vous demander.",
+  },
+  {
+    title: "Le lecteur de documents",
+    demande: "Résume-moi ce contrat et dis-moi ce qui doit m'inquiéter.",
+    resume: "Quarante pages que vous n'aviez pas le temps de lire deviennent une réponse d'une minute, avec les numéros de page.",
+    points: [
+      "Il lit le PDF en entier, sur votre machine",
+      "Il résume l'essentiel à l'oral",
+      "Il cite la page de chaque point pour que vous puissiez vérifier",
+    ],
+    apprend: "lui faire lire vos documents sans les envoyer en ligne, et obtenir des réponses que l'on peut vérifier.",
+  },
+  {
+    title: "Le compte rendu de réunion",
+    demande: "Fais le compte rendu de la réunion et prépare l'email pour l'équipe.",
+    resume: "Vous sortez de réunion avec le compte rendu déjà rédigé, sans avoir pris une note.",
+    points: [
+      "Il transcrit l'enregistrement de la réunion",
+      "Il en tire les décisions et la liste de qui fait quoi",
+      "Il prépare l'email, que vous relisez avant l'envoi",
+    ],
+    apprend: "enchaîner plusieurs actions dans une seule demande : écouter, résumer, rédiger.",
+  },
+];
 
 interface Capacite {
   Icon: IconType;
@@ -70,11 +115,11 @@ const etapes = [
   },
   {
     title: "Les premières automatisations",
-    text: "On lui apprend vos tâches courantes : ouvrir vos applications, ranger un dossier, préparer un email.",
+    text: "On lui apprend vos tâches courantes : ouvrir vos applications, puis les missions « brief du matin » et « rangement automatique ».",
   },
   {
     title: "Recherche et résumés",
-    text: "On lui donne accès au web et à vos documents pour qu'il cherche, lise et résume.",
+    text: "On lui donne accès au web et à vos documents : missions « lecteur de documents » et « compte rendu de réunion ».",
   },
   {
     title: "Votre Jarvis, à votre façon",
@@ -95,183 +140,107 @@ const inclus = [
   "Tarif sur devis selon vos besoins",
 ];
 
-const focusRing = "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2";
-
 export default function JarvisPage() {
   return (
     <div className="min-h-screen" style={{ backgroundColor: PAPER, color: INK }}>
-      {/* Header */}
-      <header className="bg-[#4b0082] text-white py-14 md:py-20 px-6 md:px-10">
-        <div className="max-w-6xl mx-auto">
-          <Link
-            href="/formations"
-            className={`inline-block mb-10 py-2 px-4 border border-white/40 text-sm text-white no-underline transition-colors duration-300 hover:bg-white hover:text-[#4b0082] ${focusRing} focus-visible:outline-white`}
-          >
-            {"←"} Retour aux formations
-          </Link>
+      <EnTeteFormation
+        surtitre="Formation sur devis, en visio ou à Paris"
+        titre="Avoir son propre Jarvis sur son PC ou son Mac"
+        texte="Un assistant qui vous répond à la voix, agit sur votre ordinateur, cherche et résume pour vous. Il tourne sur votre machine : vos données n'en sortent pas."
+        faits={["4 missions construites ensemble", "Installé sur votre ordinateur", "Aucune expérience du code requise"]}
+      >
+        <Echange
+          legende="Exemple d'échange, une fois la mission « rangement automatique » installée."
+          repliques={[
+            { qui: "Vous", texte: "« Jarvis, range mon dossier Téléchargements. »" },
+            {
+              qui: "Jarvis",
+              actions: ["42 fichiers classés par type", "3 factures renommées et déplacées dans Comptabilité", "11 installateurs en attente de votre accord"],
+              texte: "« C'est rangé. Il reste onze installateurs : je les supprime ? »",
+            },
+          ]}
+        />
+      </EnTeteFormation>
 
-          <span className="block text-xs mb-6 text-white/70">
-            Nouvelle formation
-          </span>
-
-          <h1
-            className="font-extrabold leading-[1.05] tracking-tight mb-6 max-w-3xl"
-            style={{ fontSize: 'clamp(2.2rem, 5vw, 3.75rem)' }}
-          >
-            Avoir son propre Jarvis sur son PC ou son Mac
-          </h1>
-
-          <p className="text-lg md:text-xl leading-relaxed text-white/85 max-w-2xl">
-            Un assistant qui vous répond à la voix, agit sur votre ordinateur,
-            cherche et résume pour vous. Il tourne sur votre machine : vos données n&apos;en sortent pas.
-          </p>
-        </div>
-      </header>
-
-      {/* Capacités */}
-      <section className="py-16 md:py-24 px-6 md:px-10">
-        <div className="max-w-6xl mx-auto">
-          <h2
-            className="font-extrabold leading-[1.1] tracking-tight mb-4"
-            style={{ fontSize: 'clamp(1.8rem, 3.6vw, 2.75rem)' }}
-          >
-            Ce que votre Jarvis <span style={{ color: ACCENT }}>sait faire</span>
-          </h2>
-          <p className="text-base md:text-lg leading-relaxed text-black/65 max-w-2xl mb-12">
-            Quatre capacités, mises en place une par une pendant la formation.
-          </p>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 border-t border-l border-black/15">
-            {capacites.map(({ Icon, title, description, exemples }) => (
-              <article
-                key={title}
-                className="border-r border-b border-black/15 p-7 md:p-9 transition-colors duration-300 hover:bg-white"
-              >
-                <Icon aria-hidden="true" className="text-2xl mb-6" style={{ color: ACCENT }} />
-                <h3 className="font-bold text-xl md:text-2xl leading-tight mb-3">{title}</h3>
-                <p className="text-[0.95rem] leading-relaxed text-black/70 mb-5">{description}</p>
-                <ul className="space-y-2">
-                  {exemples.map((ex) => (
-                    <li key={ex} className="flex gap-3 text-sm text-black/80">
-                      <span
-                        aria-hidden="true"
-                        className="shrink-0 mt-2 inline-block w-1 h-1 rounded-full"
-                        style={{ backgroundColor: ACCENT }}
-                      />
-                      <span>{ex}</span>
-                    </li>
-                  ))}
-                </ul>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Déroulé */}
-      <section className="py-16 md:py-24 px-6 md:px-10 bg-white">
-        <div className="max-w-6xl mx-auto grid md:grid-cols-[1fr_1.6fr] gap-10 md:gap-16">
-          <div>
-            <h2
-              className="font-extrabold leading-[1.1] tracking-tight mb-4"
-              style={{ fontSize: 'clamp(1.8rem, 3.6vw, 2.75rem)' }}
-            >
-              Le déroulé
-            </h2>
-            <p className="text-base md:text-lg leading-relaxed text-black/65">
-              On construit l&apos;assistant sur votre propre ordinateur, étape par étape.
-              À la fin, il est installé et vous savez le faire évoluer.
+      <main>
+        {/* Missions */}
+        <section className="py-16 md:py-24 px-6 md:px-10">
+          <div className="max-w-6xl mx-auto">
+            <h2 className={titreSection} style={tailleTitreSection}>Quatre missions que vous lui apprenez</h2>
+            <p className="text-base md:text-lg leading-relaxed text-black/65 max-w-2xl mb-12">
+              On ne s&apos;arrête pas à l&apos;installation. Pendant la formation, vous lui apprenez quatre tâches
+              que vous faites aujourd&apos;hui à la main, et vous repartez en sachant lui en apprendre d&apos;autres.
             </p>
+            <ProjetsFormation projets={missions} libelleDemande="Vous dites" libellePoints="Il fait" />
           </div>
+        </section>
 
-          <ol className="list-none m-0 p-0 border-t border-black/15">
-            {etapes.map((etape, i) => (
-              <li key={etape.title} className="border-b border-black/15 py-6 grid sm:grid-cols-[7rem_1fr] gap-2 sm:gap-6">
-                <span
-                  className="text-[13px] pt-1"
-                  style={{ color: ACCENT }}
-                >
-                  Étape {i + 1}
-                </span>
-                <div>
-                  <h3 className="font-bold text-lg leading-tight mb-1.5">{etape.title}</h3>
-                  <p className="text-[0.95rem] leading-relaxed text-black/70 m-0">{etape.text}</p>
-                </div>
-              </li>
-            ))}
-          </ol>
-        </div>
-      </section>
+        {/* Capacités */}
+        <section className="py-16 md:py-24 px-6 md:px-10 bg-white">
+          <div className="max-w-6xl mx-auto">
+            <h2 className={titreSection} style={tailleTitreSection}>Ce que votre Jarvis sait faire</h2>
+            <p className="text-base md:text-lg leading-relaxed text-black/65 max-w-2xl mb-12">
+              Quatre capacités, mises en place une par une. Les missions les combinent.
+            </p>
 
-      {/* Prérequis + format */}
-      <section className="py-16 md:py-24 px-6 md:px-10">
-        <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-6 md:gap-8">
-          {[
-            { label: "Ce qu'il vous faut", items: prerequis },
-            { label: "Le format", items: inclus },
-          ].map(({ label, items }) => (
-            <div key={label} className="bg-white border border-black/10 p-7 md:p-9">
-              <h2
-                className="text-[13px] mb-5"
-                style={{ color: ACCENT }}
-              >
-                {label}
-              </h2>
-              <ul className="space-y-3">
-                {items.map((item) => (
-                  <li key={item} className="flex gap-3 text-base text-black/80">
-                    <span
-                      aria-hidden="true"
-                      className="shrink-0 mt-2.5 inline-block w-1 h-1 rounded-full"
-                      style={{ backgroundColor: ACCENT }}
-                    />
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border-t border-l border-black/15">
+              {capacites.map(({ Icon, title, description, exemples }) => (
+                <article key={title} className="border-r border-b border-black/15 p-6 md:p-7">
+                  <Icon aria-hidden="true" className="text-xl mb-5" style={{ color: ACCENT }} />
+                  <h3 className="font-bold text-lg leading-tight m-0 mb-3">{title}</h3>
+                  <p className="text-sm leading-relaxed text-black/70 m-0 mb-5">{description}</p>
+                  <Puces items={exemples} className="text-sm" />
+                </article>
+              ))}
             </div>
-          ))}
-        </div>
-      </section>
+          </div>
+        </section>
 
-      {/* CTA Contact */}
-      <section className="px-6 md:px-10 pb-20 md:pb-28">
-        <div className="max-w-6xl mx-auto bg-[#0a0a0a] text-[#F8F7F1] p-8 md:p-14">
-          <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-8">
-            <div className="max-w-xl">
-              <h2
-                className="font-extrabold leading-tight tracking-tight mb-3"
-                style={{ fontSize: 'clamp(1.6rem, 3vw, 2.4rem)' }}
-              >
-                Réserver votre place
-              </h2>
-              <p className="text-base leading-relaxed text-white/70 m-0">
-                Écrivez-moi : on fixe ensemble la date, le format et le tarif.
-                Réponse sous 24h.
+        {/* Déroulé */}
+        <section className="py-16 md:py-24 px-6 md:px-10">
+          <div className="max-w-6xl mx-auto grid md:grid-cols-[1fr_1.6fr] gap-10 md:gap-16">
+            <div>
+              <h2 className={titreSection} style={tailleTitreSection}>Le déroulé</h2>
+              <p className="text-base md:text-lg leading-relaxed text-black/65 m-0">
+                On construit l&apos;assistant sur votre propre ordinateur, étape par étape.
+                À la fin, il est installé et vous savez le faire évoluer.
               </p>
             </div>
 
-            <div className="flex flex-col sm:flex-row gap-3">
-              <a
-                href="https://wa.me/33766450771?text=Bonjour%20Davy%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20la%20formation%20Jarvis."
-                target="_blank"
-                rel="noopener noreferrer"
-                className={`inline-flex items-center justify-center gap-3 px-7 py-4 bg-[#25D366] hover:bg-[#1da851] text-white text-sm font-semibold no-underline whitespace-nowrap transition-colors duration-300 ${focusRing} focus-visible:outline-white`}
-              >
-                <FaWhatsapp aria-hidden="true" size={20} />
-                Me contacter sur WhatsApp
-              </a>
-              <a
-                href="mailto:tardindavy@gmail.com?subject=Formation%20Jarvis%20-%20Demande%20d'information"
-                className={`inline-flex items-center justify-center gap-3 px-7 py-4 border border-white/40 hover:bg-white hover:text-[#0a0a0a] text-white text-sm font-semibold no-underline whitespace-nowrap transition-colors duration-300 ${focusRing} focus-visible:outline-white`}
-              >
-                <IoIosMail aria-hidden="true" size={20} />
-                Envoyer un email
-              </a>
-            </div>
+            <ol className="list-none m-0 p-0 border-t border-black/15">
+              {etapes.map((etape, i) => (
+                <li key={etape.title} className="border-b border-black/15 py-6 grid sm:grid-cols-[7rem_1fr] gap-2 sm:gap-6">
+                  <span className="text-[13px] pt-1" style={{ color: ACCENT }}>Étape {i + 1}</span>
+                  <div>
+                    <h3 className="font-bold text-lg leading-tight m-0 mb-1.5">{etape.title}</h3>
+                    <p className="text-[0.95rem] leading-relaxed text-black/70 m-0">{etape.text}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
           </div>
-        </div>
-      </section>
+        </section>
+
+        {/* Prérequis + format */}
+        <section className="pb-16 md:pb-24 px-6 md:px-10">
+          <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-6 md:gap-8">
+            {[
+              { label: "Ce qu'il vous faut", items: prerequis },
+              { label: "Le format", items: inclus },
+            ].map(({ label, items }) => (
+              <div key={label} className="bg-white border border-black/10 p-7 md:p-9">
+                <h2 className="text-lg font-bold m-0 mb-5">{label}</h2>
+                <Puces items={items} />
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <ContactFormation
+          formation="Jarvis"
+          texte="Écrivez-moi : on fixe ensemble la date, le format et le tarif. Réponse sous 24h."
+        />
+      </main>
     </div>
   );
 }
