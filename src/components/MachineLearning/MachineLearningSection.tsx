@@ -3,6 +3,7 @@
 import Link from 'next/link'
 import { useMemo, useState } from 'react'
 import { useTranslation } from '../../hooks/useTranslation'
+import TinyMLTeaser from './TinyMLTeaser'
 import {
   AP, body, body2, btnPrimary, btnSecondary, card, cardHover, container, containerWide,
   h1, h2, h3, lead, link, section, small, focusRing,
@@ -203,13 +204,61 @@ const MachineLearningSection: React.FC<MachineLearningSectionProps> = ({ id }) =
   return (
     <div id={id} style={{ fontFamily: AP.font, color: AP.text }}>
       {/* Hero */}
-      <section className={`${section} bg-white text-center`}>
+      <section className="bg-white text-center pt-14 md:pt-20 pb-20 md:pb-28">
         <div className={container}>
+          <a
+            href="#tinyml"
+            className={`inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 rounded-full px-4 py-2 text-[14px] no-underline mb-10 md:mb-12 transition-colors duration-200 hover:bg-[#EBEBF0] ${focusRing}`}
+            style={{ backgroundColor: AP.gray, color: AP.text }}
+          >
+            <span>{ml.heroAnnounce}</span>
+            <span className="font-semibold" style={{ color: AP.accent }}>{ml.heroAnnounceCta}</span>
+          </a>
+          <p className="text-[19px] md:text-[21px] font-semibold m-0 mb-3" style={{ color: AP.accent }}>{ml.heroEyebrow}</p>
           <h1 className={h1}>{ml.heroTitle}</h1>
           <p className={`${lead} mt-6 max-w-[640px] mx-auto`}>{ml.heroSubtitle}</p>
           <div className="mt-10 flex flex-wrap justify-center gap-4">
             <Link href={FORMATION_URL} className={btnPrimary}>{ml.ctaFormation}</Link>
             <a href="#projets" className={btnSecondary}>{ml.ctaProjects}</a>
+          </div>
+          <dl className="mt-14 grid grid-cols-2 md:grid-cols-4 gap-x-6 gap-y-8 max-w-[860px] mx-auto m-0">
+            {ml.heroFacts.map(({ label, value }) => (
+              <div key={label}>
+                <dt className={small}>{label}</dt>
+                <dd className="m-0 mt-1 text-[17px] md:text-[19px] font-semibold leading-snug">{value}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+
+        {/* Ce que vous allez construire */}
+        <div className={`${containerWide} mt-20 md:mt-24`}>
+          <div className="rounded-[28px] px-5 py-10 sm:p-10 md:p-14" style={{ backgroundColor: AP.dark, color: '#F5F5F7' }}>
+            <h2 className="font-semibold tracking-[-0.02em] leading-[1.1] text-[28px] md:text-[40px] m-0 mb-10 md:mb-12">
+              {ml.showcaseTitle}
+            </h2>
+            <ol className="list-none m-0 p-0 grid md:grid-cols-3 gap-4 text-left">
+              {ml.showcase.map((item, i) => (
+                <li key={item.project}>
+                  <Link
+                    href={`${FORMATION_URL}#projet-${i + 1}`}
+                    className={`group flex flex-col h-full rounded-[18px] p-6 no-underline bg-white/[0.06] hover:bg-white/[0.10] transition-colors duration-200 ${focusRing}`}
+                    style={{ color: '#F5F5F7' }}
+                  >
+                    <span className="text-[14px] text-white/55">{item.project}</span>
+                    <span className="mt-5 text-[13px] text-white/45">{ml.showcaseInput}</span>
+                    <span className="mt-1.5 rounded-[12px] px-4 py-3 text-[16px] leading-snug bg-black/40 border border-white/10">
+                      {item.input}
+                    </span>
+                    <span className="mt-5 text-[13px] text-white/45">{ml.showcaseOutput}</span>
+                    <span className="mt-1 text-[34px] md:text-[40px] font-semibold tracking-[-0.02em] leading-none">
+                      {item.output}
+                    </span>
+                    <span className="mt-3 text-[15px] leading-snug text-white/65">{item.detail}</span>
+                  </Link>
+                </li>
+              ))}
+            </ol>
           </div>
         </div>
       </section>
@@ -349,6 +398,9 @@ const MachineLearningSection: React.FC<MachineLearningSectionProps> = ({ id }) =
           </div>
         </div>
       </section>
+
+      {/* TinyML, bientôt */}
+      <TinyMLTeaser />
     </div>
   )
 }

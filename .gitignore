@@ -39,3 +39,6 @@ out/
 # Fichier des emails de notification (ne pas commiter)
 email-notifications.json
 save-email-server.cjs
+
+# Journaux du serveur MCP Playwright
+.playwright-mcp/
