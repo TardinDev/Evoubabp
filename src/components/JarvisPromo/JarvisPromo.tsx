@@ -5,6 +5,7 @@ import Link from 'next/link'
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import { HiArrowRight, HiX } from 'react-icons/hi'
 import { useTranslation } from '../../hooks/useTranslation'
+import { CONSENT_CHANGED_EVENT, readConsent } from '../Analytics/consent'
 
 const ACCENT = '#4b0082'
 const INK = '#0a0a0a'
@@ -30,8 +31,21 @@ function PromoCard({ href, texts: p, storageKey, delayMs, desktopOnly = false }:
     } catch {
       // stockage indisponible : on affiche quand même la pub
     }
-    const timer = setTimeout(() => setVisible(true), delayMs)
-    return () => clearTimeout(timer)
+    // La pub attend que la bannière cookies soit fermée pour ne pas s'empiler dessus.
+    let timer: ReturnType<typeof setTimeout> | undefined
+    const start = () => {
+      timer = setTimeout(() => setVisible(true), delayMs)
+    }
+    if (readConsent() !== null) {
+      start()
+      return () => clearTimeout(timer)
+    }
+    const onDecided = () => start()
+    window.addEventListener(CONSENT_CHANGED_EVENT, onDecided, { once: true })
+    return () => {
+      window.removeEventListener(CONSENT_CHANGED_EVENT, onDecided)
+      clearTimeout(timer)
+    }
   }, [storageKey, delayMs])
 
   const handleClose = () => {

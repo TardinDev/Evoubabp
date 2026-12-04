@@ -1,9 +1,7 @@
 import type { Metadata } from 'next'
-import { Suspense } from 'react'
 import { Analytics } from '@vercel/analytics/react'
-import Script from 'next/script'
 import VisitNotifier from '@/components/VisitNotifier'
-import GATracker from '@/components/Analytics/GATracker'
+import CookieConsent from '@/components/Analytics/CookieConsent'
 import './globals.css'
 
 export const metadata: Metadata = {
@@ -141,10 +139,6 @@ export default function RootLayout({
   return (
     <html lang="fr">
       <head>
-        <link rel="preconnect" href="https://www.googletagmanager.com" />
-        <link rel="preconnect" href="https://www.google-analytics.com" />
-        <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
-        <link rel="dns-prefetch" href="https://www.google-analytics.com" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
@@ -152,23 +146,9 @@ export default function RootLayout({
       </head>
       <body>
           <VisitNotifier />
-          <Suspense fallback={null}>
-            <GATracker />
-          </Suspense>
           {children}
         <Analytics />
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-32XX2B66ZV"
-          strategy="lazyOnload"
-        />
-        <Script id="gtag-init" strategy="lazyOnload">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'G-32XX2B66ZV');
-          `}
-        </Script>
+        <CookieConsent />
       </body>
     </html>
   )

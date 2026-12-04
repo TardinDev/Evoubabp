@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { FaLinkedin, FaGithub } from "react-icons/fa";
+import { CookieSettingsLink } from '@/components/Analytics/CookieConsent'
 
 const focusRing = "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white";
 const linkClass = `py-1.5 text-white/75 hover:text-white no-underline transition-colors duration-300 ${focusRing}`;
@@ -71,6 +72,7 @@ export default function FormationFooter() {
             <Link href="/cgu" className={linkClass}>
               Conditions d&rsquo;utilisation
             </Link>
+            <CookieSettingsLink className={linkClass} />
           </div>
         </div>
       </div>

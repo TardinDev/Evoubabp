@@ -3,7 +3,7 @@
 import { motion, AnimatePresence } from 'framer-motion';
 import Image from 'next/image';
 import { fadeIn, staggerContainer } from "../../utils/motion";
-import { FaFacebook, FaTiktok, FaYoutube } from "react-icons/fa";
+import { FaYoutube } from "react-icons/fa";
 import { IoLogoWhatsapp } from "react-icons/io";
 import { IoLogoVercel } from "react-icons/io5";
 const tardinimage = '/images/tardin.png'
@@ -128,8 +128,6 @@ export default function UnderHeader() {
             </div>
             {/* iconsContact */}
             <div className="flex gap-4 mt-2 [&>svg]:transition-transform [&>svg]:duration-300 [&>svg]:ease-in-out hover:[&>svg]:scale-[1.2]">
-              <FaFacebook role="img" aria-label="Facebook" color="blue" className="w-9 h-9 sm:w-[44px] sm:h-[44px] transition-transform duration-300 ease-in-out hover:scale-[1.2]" />
-              <FaTiktok role="img" aria-label="TikTok" color="#000" className="w-9 h-9 sm:w-[44px] sm:h-[44px] transition-transform duration-300 ease-in-out hover:scale-[1.2]" />
               <a href="https://wa.me/33766450771" target="_blank" rel="noopener noreferrer" aria-label="Me contacter sur WhatsApp" className="rounded-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4b0082]">
                 <IoLogoWhatsapp aria-hidden color="green" className="w-9 h-9 sm:w-[44px] sm:h-[44px] transition-transform duration-300 ease-in-out hover:scale-[1.2]" />
               </a>

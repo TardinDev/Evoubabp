@@ -198,40 +198,31 @@ const ChatBot = () => {
     scrollToBottom();
   }, [messages, isTyping]);
 
+  // Le bouton du chat apparaît une fois la section des applications atteinte.
   useEffect(() => {
+    if (hasReachedApps) return;
     const handleScroll = () => {
       const appShowcaseSection = document.getElementById('app-showcase');
-      if (appShowcaseSection) {
-        const rect = appShowcaseSection.getBoundingClientRect();
-        const isVisible = rect.top <= window.innerHeight && rect.bottom >= 0;
-        if (isVisible && !hasReachedApps) {
-          setHasReachedApps(true);
-        }
+      if (appShowcaseSection && appShowcaseSection.getBoundingClientRect().top <= window.innerHeight) {
+        setHasReachedApps(true);
       }
     };
-
-    window.addEventListener('scroll', handleScroll);
+    window.addEventListener('scroll', handleScroll, { passive: true });
     handleScroll();
     return () => window.removeEventListener('scroll', handleScroll);
   }, [hasReachedApps]);
 
+  // Le chatbot ne s'ouvre plus tout seul : le visiteur l'ouvre quand il le souhaite.
+  // Message d'accueil à la première ouverture, quel que soit le bouton utilisé.
   useEffect(() => {
-    if (!hasReachedApps || hasInteracted) return;
-
+    if (!isOpen || messages.length > 0) return;
     const timer = setTimeout(() => {
-      if (!hasInteracted) {
-        setHasInteracted(true);
-        openChatBot();
-        setTimeout(() => {
-          addBotMessage(
-            "Bonjour ! Bienvenue sur le portfolio de Davy. Je peux répondre à vos questions sur ses compétences, projets et disponibilités. Comment puis-je vous aider ?"
-          );
-        }, 300);
-      }
-    }, 3000);
-
+      addBotMessage(
+        "Bienvenue sur le portfolio de Davy, développeur FullStack.\n\nJe peux vous renseigner sur :\n• Ses compétences (React, Node.js, Spring Boot...)\n• Ses projets réalisés\n• Sa disponibilité\n\nPosez vos questions ou utilisez les boutons ci-dessous."
+      );
+    }, 500);
     return () => clearTimeout(timer);
-  }, [hasReachedApps, hasInteracted]);
+  }, [isOpen]);
 
   const addBotMessage = (text: string) => {
     const newMessage: Message = {
@@ -265,13 +256,6 @@ const ChatBot = () => {
   const handleOpen = () => {
     openChatBot();
     setHasInteracted(true);
-    if (messages.length === 0) {
-      setTimeout(() => {
-        addBotMessage(
-          "Bienvenue sur le portfolio de Davy, développeur FullStack.\n\nJe peux vous renseigner sur :\n• Ses compétences (React, Node.js, Spring Boot...)\n• Ses projets réalisés\n• Sa disponibilité\n\nPosez vos questions ou utilisez les boutons ci-dessous."
-        );
-      }, 500);
-    }
   };
 
   const handleClose = () => {

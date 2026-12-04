@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useChatBot } from "../../contexts/ChatBotContext";
 import { useTranslation } from '../../hooks/useTranslation';
 import { FaComments, FaEnvelope, FaPhone, FaGlobe } from "react-icons/fa";
+import { CookieSettingsLink } from '../Analytics/CookieConsent';
 
 export default function Footer() {
   const { openChatBot } = useChatBot();
@@ -156,6 +157,7 @@ export default function Footer() {
             <Link href="/politique-confidentialite" className="text-[#64748b] no-underline text-sm transition-colors duration-300 hover:text-blue-500">{t.footer.privacyPolicy}</Link>
             <Link href="/cgu" className="text-[#64748b] no-underline text-sm transition-colors duration-300 hover:text-blue-500">{t.footer.termsOfUse}</Link>
             <Link href="/mentions-legales" className="text-[#64748b] no-underline text-sm transition-colors duration-300 hover:text-blue-500">{t.footer.legalNotices}</Link>
+            <CookieSettingsLink className="text-[#64748b] text-sm transition-colors duration-300 hover:text-blue-500" />
           </div>
         </div>
       </div>

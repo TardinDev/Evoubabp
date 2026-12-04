@@ -2,6 +2,7 @@
 
 import { motion } from 'framer-motion';
 import Link from 'next/link';
+import { CookieSettingsLink } from '../components/Analytics/CookieConsent';
 import { FaArrowLeft, FaShieldAlt, FaCookieBite, FaUserShield, FaEnvelope } from 'react-icons/fa';
 
 export default function PolitiqueConfidentialitePage() {
@@ -192,13 +193,19 @@ export default function PolitiqueConfidentialitePage() {
                   Cookies analytiques :
                 </h3>
                 <p>
-                  Nous utilisons Google Analytics pour comprendre comment les visiteurs utilisent notre site.
-                  Ces données sont anonymisées et nous aident à améliorer l&apos;expérience utilisateur.
+                  Nous utilisons Google Analytics pour comprendre comment les visiteurs utilisent notre site,
+                  avec anonymisation de l&apos;adresse IP. Ces cookies ne sont déposés qu&apos;après votre accord
+                  dans la bannière affichée à votre première visite. Votre choix est conservé 6 mois.
+                </p>
+                <p>
+                  Nous utilisons aussi Vercel Analytics, qui mesure la fréquentation sans déposer de cookies
+                  ni identifier les visiteurs.
                 </p>
               </div>
 
               <p>
-                Vous pouvez gérer vos préférences de cookies via les paramètres de votre navigateur.
+                Vous pouvez modifier votre choix à tout moment :{' '}
+                <CookieSettingsLink className="text-blue-400 underline underline-offset-2 hover:text-blue-300" />.
               </p>
             </div>
           </section>
