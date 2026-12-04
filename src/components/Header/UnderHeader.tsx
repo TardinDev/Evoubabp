@@ -67,16 +67,16 @@ export default function UnderHeader() {
             </span>
             .
           </motion.span>
-          <motion.span
+          <motion.h1
             variants={fadeIn("left", "tween", 0.2, 1)}
-            className="relative rounded-[10px] inline-block cursor-pointer px-4 py-2 transition-all duration-500 ease-in-out text-black font-semibold z-[2] hover:bg-[#4b0082] hover:text-white hover:scale-110 hover:border hover:border-purple-800 hover:rounded-[10px] hover:px-4 hover:py-2 hover:no-underline hover:z-10 max-sm:relative max-sm:hidden"
+            className="relative rounded-[10px] inline-block cursor-pointer px-4 py-2 m-0 text-[length:inherit] transition-all duration-500 ease-in-out text-black font-semibold z-[2] hover:bg-[#4b0082] hover:text-white hover:scale-110 hover:border hover:border-purple-800 hover:rounded-[10px] hover:px-4 hover:py-2 hover:no-underline hover:z-10 max-sm:sr-only"
           >
             <span>{t.hero.smartSolutions1}</span>
             <br />
             <span>{t.hero.smartSolutions2}</span>
             <br />
             <span>{t.hero.smartSolutions3}</span>
-          </motion.span>
+          </motion.h1>
         </div>
 
         {/* Person image */}
@@ -99,7 +99,7 @@ export default function UnderHeader() {
         {/* CV download */}
         <motion.a
           variants={fadeIn("right", "tween", 0.2, 1)}
-          className="absolute top-1/2 left-0 text-orange-500 cursor-pointer hover:bg-[#4b0082] hover:text-white hover:text-[30px] hover:border hover:border-purple-800 hover:rounded-[10px] hover:px-2 hover:py-[0.3rem] hover:no-underline transition-all duration-500 ease-in-out max-sm:relative max-sm:hidden"
+          className="absolute top-1/2 left-0 text-orange-700 font-semibold cursor-pointer hover:bg-[#4b0082] hover:text-white hover:text-[30px] hover:border hover:border-purple-800 hover:rounded-[10px] hover:px-2 hover:py-[0.3rem] hover:no-underline transition-all duration-500 ease-in-out max-sm:relative max-sm:hidden"
           style={{ marginLeft: 'clamp(1rem, 4vw, 3rem)' }}
           href={cv}
           download={cv}
@@ -121,7 +121,7 @@ export default function UnderHeader() {
               <div className="cursor-pointer transition-all duration-500 ease-in-out p-2 rounded-[10px] font-semibold text-black relative z-[2] -ml-6 hover:bg-[#4b0082] hover:text-white hover:scale-110 hover:border hover:border-purple-800 hover:rounded-[10px] hover:px-4 hover:py-2 hover:no-underline hover:z-10">
                 4
               </div>
-              <div className="relative rounded-[10px] inline-block cursor-pointer px-4 py-2 transition-all duration-500 ease-in-out text-black font-semibold z-[2] hover:bg-[#4b0082] hover:text-white hover:scale-110 hover:border hover:border-purple-800 hover:rounded-[10px] hover:px-4 hover:py-2 hover:no-underline hover:z-10 max-sm:relative max-sm:hidden">
+              <div className="relative rounded-[10px] inline-block cursor-pointer px-4 py-2 transition-all duration-500 ease-in-out text-black font-semibold z-[2] hover:bg-[#4b0082] hover:text-white hover:scale-110 hover:border hover:border-purple-800 hover:rounded-[10px] hover:px-4 hover:py-2 hover:no-underline hover:z-10 max-sm:text-base max-sm:px-2">
                 <div>{t.hero.years}</div>
                 <div>{t.hero.experience}</div>
               </div>
@@ -130,8 +130,12 @@ export default function UnderHeader() {
             <div className="flex gap-4 mt-2 [&>svg]:transition-transform [&>svg]:duration-300 [&>svg]:ease-in-out hover:[&>svg]:scale-[1.2]">
               <FaFacebook role="img" aria-label="Facebook" color="blue" className="w-9 h-9 sm:w-[44px] sm:h-[44px] transition-transform duration-300 ease-in-out hover:scale-[1.2]" />
               <FaTiktok role="img" aria-label="TikTok" color="#000" className="w-9 h-9 sm:w-[44px] sm:h-[44px] transition-transform duration-300 ease-in-out hover:scale-[1.2]" />
-              <IoLogoWhatsapp role="img" aria-label="WhatsApp" color="green" className="w-9 h-9 sm:w-[44px] sm:h-[44px] transition-transform duration-300 ease-in-out hover:scale-[1.2]" />
-              <FaYoutube role="img" aria-label="YouTube" color="red" className="w-9 h-9 sm:w-[44px] sm:h-[44px] transition-transform duration-300 ease-in-out hover:scale-[1.2]" />
+              <a href="https://wa.me/33766450771" target="_blank" rel="noopener noreferrer" aria-label="Me contacter sur WhatsApp" className="rounded-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4b0082]">
+                <IoLogoWhatsapp aria-hidden color="green" className="w-9 h-9 sm:w-[44px] sm:h-[44px] transition-transform duration-300 ease-in-out hover:scale-[1.2]" />
+              </a>
+              <a href="https://www.youtube.com/@tardindavy" target="_blank" rel="noopener noreferrer" aria-label="Ma chaîne YouTube" className="rounded-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4b0082]">
+                <FaYoutube aria-hidden color="red" className="w-9 h-9 sm:w-[44px] sm:h-[44px] transition-transform duration-300 ease-in-out hover:scale-[1.2]" />
+              </a>
             </div>
           </motion.div>
 

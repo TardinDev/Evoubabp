@@ -92,7 +92,7 @@ const AppCard = ({ app, type, variants, onCardClick }: AppCardProps) => {
               )}
             </div>
 
-            <p className="text-gray-500 text-xs md:text-sm leading-5 md:leading-6 mb-2 md:mb-4 line-clamp-2 md:line-clamp-none">{app.description}</p>
+            <p className="text-gray-600 text-xs md:text-sm leading-5 md:leading-6 mb-2 md:mb-4 line-clamp-2 md:line-clamp-none">{app.description}</p>
 
             {app.technologies && app.technologies.length > 0 && (
               <div className="flex flex-wrap gap-1 md:gap-2 mb-1 md:mb-3">

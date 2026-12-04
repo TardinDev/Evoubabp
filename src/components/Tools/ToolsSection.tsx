@@ -95,7 +95,7 @@ const ToolsSection = () => {
                 {t.toolsSection.titleHighlight2}
               </span>
             </h2>
-            <p className="text-[1.25rem] max-md:text-[1.1rem] text-slate-500 max-w-[800px] mx-auto leading-[1.7]">
+            <p className="text-[1.25rem] max-md:text-[1.1rem] text-slate-600 max-w-[800px] mx-auto leading-[1.7]">
               {t.toolsSection.subtitle}
             </p>
           </div>

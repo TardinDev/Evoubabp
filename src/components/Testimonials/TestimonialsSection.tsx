@@ -195,25 +195,28 @@ const TestimonialsSection: React.FC<TestimonialsSectionProps> = ({ id }) => {
               {testimonials.map((_, index) => (
                 <button
                   key={index}
+                  type="button"
                   onClick={() => goToSlide(index)}
-                  className="h-1 rounded-sm border-none cursor-pointer transition-all duration-300 overflow-hidden relative"
+                  aria-label={`Afficher le témoignage ${index + 1} sur ${testimonials.length}`}
+                  aria-current={index === currentIndex ? 'true' : undefined}
+                  className="h-6 py-[10px] box-border bg-clip-content rounded-sm border-none cursor-pointer transition-all duration-300 overflow-hidden relative focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#ffd700]"
                   style={{
-                    width: index === currentIndex ? '40px' : '12px',
-                    background: index === currentIndex ? 'transparent' : 'rgba(255, 255, 255, 0.2)',
+                    width: index === currentIndex ? '40px' : '24px',
+                    backgroundColor: index === currentIndex ? 'transparent' : 'rgba(255, 255, 255, 0.2)',
                   }}
                   onMouseEnter={(e) => {
                     if (index !== currentIndex) {
-                      e.currentTarget.style.background = 'rgba(255, 255, 255, 0.3)';
+                      e.currentTarget.style.backgroundColor = 'rgba(255, 255, 255, 0.3)';
                     }
                   }}
                   onMouseLeave={(e) => {
                     if (index !== currentIndex) {
-                      e.currentTarget.style.background = 'rgba(255, 255, 255, 0.2)';
+                      e.currentTarget.style.backgroundColor = 'rgba(255, 255, 255, 0.2)';
                     }
                   }}
                 >
                   <div
-                    className="absolute top-0 left-0 h-full bg-[#ffd700]"
+                    className="absolute top-[10px] left-0 h-1 bg-[#ffd700]"
                     style={{
                       animation: index === currentIndex ? 'testimonial-progress 5s linear forwards' : 'none',
                       width: index === currentIndex ? '0%' : '0%',

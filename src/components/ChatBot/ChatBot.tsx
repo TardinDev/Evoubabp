@@ -573,7 +573,7 @@ const ChatBot = () => {
                     style={{
                       background: 'rgba(156, 39, 176, 0.08)',
                       borderColor: 'rgba(156, 39, 176, 0.25)',
-                      color: '#9C27B0',
+                      color: '#CE93D8',
                     }}
                     onClick={() => handleQuickAction('interview')}
                     whileHover={{ scale: 1.02, x: 5 }}

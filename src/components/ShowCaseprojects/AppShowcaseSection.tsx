@@ -36,7 +36,7 @@ const AppShowcaseSection = () => {
           <motion.div variants={fadeIn("up", "tween", 0.1, 1)}>
             <div className="mb-8 last:mb-0">
               <h2 className="text-2xl font-bold mb-3 text-gray-800">{t.appShowcase.mobileApps}</h2>
-              <p className="text-gray-500 mb-5 text-sm">{t.appShowcase.mobileAppsDesc}</p>
+              <p className="text-gray-600 mb-5 text-sm">{t.appShowcase.mobileAppsDesc}</p>
               <div className="showcase-cards-container flex flex-nowrap gap-1 md:gap-3 overflow-x-auto pb-3" style={{ scrollbarWidth: 'thin', scrollbarColor: '#d1d5db #f3f4f6' }}>
                 {applicationsData.mobile.map((app, index) => (
                   <AppCard
@@ -54,7 +54,7 @@ const AppShowcaseSection = () => {
           <motion.div variants={fadeIn("up", "tween", 0.3, 1)}>
             <div className="mb-8 last:mb-0">
               <h2 className="text-2xl font-bold mb-3 text-gray-800">{t.appShowcase.webApps}</h2>
-              <p className="text-gray-500 mb-5 text-sm">{t.appShowcase.webAppsDesc}</p>
+              <p className="text-gray-600 mb-5 text-sm">{t.appShowcase.webAppsDesc}</p>
               <div className="showcase-cards-container flex flex-nowrap gap-3 md:gap-6 overflow-x-auto pb-3" style={{ scrollbarWidth: 'thin', scrollbarColor: '#d1d5db #f3f4f6' }}>
                 {applicationsData.web.map((app, index) => (
                   <AppCard
