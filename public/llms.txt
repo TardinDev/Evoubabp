@@ -12,7 +12,7 @@
 
 ## Projet en cours
 
-- IA de détection des poules malades dans les élevages de poules pondeuses : des caméras filment le poulailler, un modèle de vision analyse la posture, l'activité et l'apparence des poules, et l'éleveur reçoit une alerte sur son téléphone.
+- IA de détection des poules malades dans les élevages de poules pondeuses : des caméras filment le poulailler, un modèle de vision analyse la posture, l'activité et l'apparence des poules, et l'éleveur reçoit une alerte sur son téléphone. Étude de cas détaillée (données, modèle, analyse des fientes, déploiement) : https://evoubap.com/projets/ia-detection-maladies-poules (en anglais : https://evoubap.com/en/projects/ai-poultry-disease-detection)
 
 ## Méthode
 

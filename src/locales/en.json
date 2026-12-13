@@ -27,11 +27,12 @@
   "currentProject": {
     "title": "Current project: an AI for hen houses",
     "description": "I'm building an AI that spots sick hens in egg-laying farms. Cameras film the hen house, a vision model analyses each hen's posture, activity and appearance, and the farmer gets an alert on their phone. They isolate the hen and call the vet before the disease spreads through the building and egg production drops.",
-    "progress": "40% complete",
+    "progress": "90% complete",
     "techUsed": "Tech stack",
     "viewMore": "See my other projects",
     "scrollDown": "Scroll down to see more projects!",
     "statusInProgress": "In progress",
+    "learnMore": "Learn more about this project",
     "progressLabel": "Progress"
   },
   "mlPromo": {

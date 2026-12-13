@@ -16,7 +16,9 @@ import {
 import { HiArrowRight } from "react-icons/hi";
 import { motion } from "framer-motion";
 import { fadeIn, staggerContainer } from "../../utils/motion";
+import Link from "next/link";
 import { useTranslation } from "../../hooks/useTranslation";
+import { PROJET_POULES_PATHS } from "../../data/projetPoules";
 import type { IconType } from "react-icons";
 
 interface TechItem {
@@ -38,10 +40,10 @@ const TECHS: TechItem[] = [
   { Icon: SiPostgresql, name: "PostgreSQL", color: "#60A5FA" },
 ];
 
-const PROGRESS = 40;
+const PROGRESS = 90;
 
 export default function CurrentProject() {
-  const { t } = useTranslation();
+  const { t, language } = useTranslation();
 
   const handleViewMore = () => {
     const target = document.getElementById('app-showcase');
@@ -89,6 +91,14 @@ export default function CurrentProject() {
             <p className="text-white/80 text-[0.85rem] sm:text-[0.9rem] leading-relaxed">
               {t.currentProject.description}
             </p>
+
+            <Link
+              href={PROJET_POULES_PATHS[language]}
+              className="group inline-flex items-center gap-2 self-start px-4 py-2 rounded-full font-semibold text-xs sm:text-sm text-[#4b0082] bg-white hover:bg-white/90 transition-colors duration-300"
+            >
+              <span>{t.currentProject.learnMore}</span>
+              <HiArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
+            </Link>
 
             {/* Progress bar */}
             <div>

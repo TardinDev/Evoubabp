@@ -27,11 +27,12 @@
   "currentProject": {
     "title": "Projet actuel : une IA pour les poulaillers",
     "description": "Je développe une IA qui repère les poules malades dans les élevages de pondeuses. Des caméras filment le poulailler, un modèle de vision analyse la posture, l'activité et l'apparence de chaque poule, et l'éleveur reçoit une alerte sur son téléphone. Il isole la poule et appelle le vétérinaire avant que la maladie gagne le reste du bâtiment et fasse chuter la ponte.",
-    "progress": "40 % terminé",
+    "progress": "90 % terminé",
     "techUsed": "Technologies utilisées",
     "viewMore": "Voir mes autres projets",
     "scrollDown": "Naviguez vers le bas pour voir plus de projets !",
     "statusInProgress": "En cours",
+    "learnMore": "En savoir plus sur ce projet",
     "progressLabel": "Avancement"
   },
   "mlPromo": {

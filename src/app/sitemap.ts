@@ -2,6 +2,7 @@ import type { MetadataRoute } from 'next'
 import { projets, cheminProjet } from '@/data/ml'
 import { blogArticles } from '@/data/blogArticles'
 import { HOME_ALTERNATES } from '@/utils/seo'
+import { projetPoulesAlternates } from '@/utils/projetPoulesMeta'
 
 const BASE = 'https://evoubap.com'
 
@@ -17,9 +18,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     Object.entries(HOME_ALTERNATES).map(([lang, path]) => [lang, `${BASE}${path === '/' ? '' : path}`]),
   )
 
+  const poulesLanguages = Object.fromEntries(
+    Object.entries(projetPoulesAlternates).map(([lang, path]) => [lang, `${BASE}${path}`]),
+  )
+
   return [
     { ...page('/', 1, 'weekly'), alternates: { languages: homeLanguages } },
     { ...page('/en', 1, 'weekly'), alternates: { languages: homeLanguages } },
+    { ...page(projetPoulesAlternates.fr, 0.9), alternates: { languages: poulesLanguages } },
+    { ...page(projetPoulesAlternates.en, 0.9), alternates: { languages: poulesLanguages } },
     page('/formations', 0.9, 'weekly'),
     page('/formations/jarvis', 0.8),
     page('/formations/claude-code', 0.8),

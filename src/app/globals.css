@@ -274,3 +274,16 @@
   from { width: 0; }
   to { width: 100%; }
 }
+
+/* Page projet poules : les cadres de détection apparaissent un par un */
+@keyframes poules-box-in {
+  from { opacity: 0; transform: scale(1.08); }
+  to { opacity: 1; transform: scale(1); }
+}
+.poules-box {
+  opacity: 0;
+  animation: poules-box-in 0.45s ease-out forwards;
+}
+@media (prefers-reduced-motion: reduce) {
+  .poules-box { opacity: 1; animation: none; }
+}
