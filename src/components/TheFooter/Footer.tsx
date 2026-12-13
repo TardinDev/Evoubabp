@@ -119,7 +119,7 @@ export default function Footer() {
                 <div className="flex items-center gap-2 text-[#cbd5e1]">
                   <span className="flex items-center justify-center text-[#cbd5e1]"><FaPhone size={14} /></span>
                   <a href="https://wa.me/33766450771" target="_blank" rel="noopener noreferrer" className="text-[#cbd5e1] no-underline transition-colors duration-300 hover:text-blue-500">
-                    +33 7 66 45 07 71 (WhatsApp)
+                    WhatsApp
                   </a>
                 </div>
                 <div className="flex items-center gap-2 text-[#cbd5e1]">

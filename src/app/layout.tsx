@@ -65,6 +65,14 @@ export const metadata: Metadata = {
     shortcut: '/evoubap-logos/evoubap-icon.svg',
     apple: '/evoubap-logos/evoubap-icon.svg',
   },
+  // Codes de vérification Google Search Console et Bing Webmaster Tools,
+  // à renseigner dans les variables d'environnement Vercel.
+  verification: {
+    google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION,
+    other: process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION
+      ? { 'msvalidate.01': process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION }
+      : undefined,
+  },
   other: {
     'ai-content-declaration':
       'Ce site est le portfolio professionnel de Davy Tardin, développeur IA, web et mobile. Il propose des formations en IA et en développement web et mobile.',
@@ -115,7 +123,6 @@ const jsonLd = {
       areaServed: COUNTRIES,
       availableLanguage: ['French', 'English'],
       email: 'tardindavy@gmail.com',
-      telephone: '+33766450771',
       hasOfferCatalog: {
         '@type': 'OfferCatalog',
         name: 'Services',

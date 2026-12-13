@@ -12,6 +12,8 @@ function parseMarkdown(md: string): string {
     // Tables
     .replace(/^\|(.+)\|$/gm, (match) => {
       const cells = match.split('|').filter(Boolean).map((c) => c.trim())
+      // Ligne de séparation markdown (|---|---|) : rien à afficher
+      if (cells.every((c) => /^:?-+:?$/.test(c))) return ''
       return '<tr>' + cells.map((c) => `<td>${c}</td>`).join('') + '</tr>'
     })
     // Headings
@@ -21,13 +23,20 @@ function parseMarkdown(md: string): string {
     .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
     // Inline code
     .replace(/`([^`]+)`/g, '<code>$1</code>')
+    // Links (internes : même onglet ; externes : nouvel onglet)
+    .replace(/\[([^\]]+)\]\((\/[^)\s]*)\)/g, '<a href="$2">$1</a>')
+    .replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>')
     // Unordered lists
     .replace(/^- (.+)$/gm, '<li>$1</li>')
+    // Ordered lists
+    .replace(/^\d+\. (.+)$/gm, '<oli>$1</oli>')
     // Paragraphs
     .replace(/\n\n/g, '</p><p>')
 
   // Wrap consecutive <li> in <ul>
   html = html.replace(/(<li>.*?<\/li>(\s*<li>.*?<\/li>)*)/gs, '<ul>$1</ul>')
+  html = html.replace(/(<oli>.*?<\/oli>(\s*<oli>.*?<\/oli>)*)/gs, (block) =>
+    '<ol>' + block.replace(/<(\/?)oli>/g, '<$1li>') + '</ol>')
   // Wrap consecutive <tr> in <table>
   html = html.replace(/(<tr>.*?<\/tr>(\s*<tr>.*?<\/tr>)*)/gs, '<div class="table-wrapper"><table>$1</table></div>')
 

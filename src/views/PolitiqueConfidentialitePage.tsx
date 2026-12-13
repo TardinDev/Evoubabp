@@ -74,8 +74,7 @@ export default function PolitiqueConfidentialitePage() {
               <div className="bg-blue-500/5 border border-blue-500/15 rounded-xl p-6 mt-4">
                 <p className="mb-2 last:mb-0"><strong>Evoubabp Industries</strong></p>
                 <p className="mb-2 last:mb-0">Représenté par : Davy Tardin</p>
-                <p className="mb-2 last:mb-0">Email : tardindavy@gmail.com</p>
-                <p className="!mb-0">Téléphone : +33 7 66 45 07 71</p>
+                <p className="!mb-0">Email : tardindavy@gmail.com</p>
               </div>
             </div>
           </section>

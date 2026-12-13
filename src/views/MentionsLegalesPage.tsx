@@ -197,7 +197,7 @@ export default function MentionsLegalesPage() {
                   className="inline-flex items-center gap-2 py-3 px-6 text-white no-underline rounded-lg font-medium transition-all duration-300 ease-in-out hover:-translate-y-0.5 hover:shadow-[0_8px_20px_rgba(59,130,246,0.3)]"
                   style={{ background: '#3b82f6' }}
                 >
-                  <FaPhone /> +33 7 66 45 07 71
+                  <FaPhone /> WhatsApp
                 </a>
               </div>
             </div>

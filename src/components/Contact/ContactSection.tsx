@@ -248,7 +248,7 @@ const ContactSection: React.FC<ContactSectionProps> = ({ id }) => {
                       rel="noopener noreferrer"
                       className="text-[1.1rem] text-white no-underline transition-colors duration-300 hover:text-[#ffd700]"
                     >
-                      +33 7 66 45 07 71
+                      {t.contact.chatWithMe}
                     </a>
                   </div>
                 </div>

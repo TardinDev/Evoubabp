@@ -27,6 +27,15 @@ const nextConfig: NextConfig = {
     deviceSizes: [360, 640, 750, 828, 1080, 1200, 1920],
     imageSizes: [16, 32, 48, 64, 96, 128, 256, 384],
   },
+  // Une seule adresse pour Google : www et l'ancien domaine Vercel redirigent vers evoubap.com.
+  async redirects() {
+    return ['www.evoubap.com', 'evoubabp.vercel.app'].map((host) => ({
+      source: '/:path*',
+      has: [{ type: 'host' as const, value: host }],
+      destination: 'https://evoubap.com/:path*',
+      permanent: true,
+    }))
+  },
   async headers() {
     return [
       {

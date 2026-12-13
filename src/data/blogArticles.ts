@@ -11,6 +11,184 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: "ia-detection-maladies-poules-pondeuses",
+    title: "Détecter les maladies des poules pondeuses avec l'IA : la vision par ordinateur au poulailler",
+    summary: "Comment une caméra et un modèle de vision par ordinateur repèrent une poule malade avant que la maladie gagne tout le bâtiment. Le projet d'IA que je développe pour les élevages de pondeuses.",
+    date: "2026-12-13",
+    readingTime: "8 min",
+    keywords: "IA élevage poules, détection maladies volailles, vision par ordinateur agriculture, IA poules pondeuses, IA agriculture Afrique, IA aviculture Gabon, intelligence artificielle élevage",
+    metaDescription: "Une IA qui repère les poules malades dans un élevage de pondeuses grâce à la vision par ordinateur : fonctionnement, données, matériel et limites.",
+    content: `## Le problème : une maladie repérée trop tard
+
+Dans un bâtiment de plusieurs centaines ou milliers de pondeuses, l'éleveur ne peut pas observer chaque poule toute la journée. Une poule malade se cache souvent dans le groupe. Quand les premiers signes deviennent évidents, d'autres poules sont parfois déjà contaminées, la ponte baisse et les pertes s'accumulent.
+
+Le projet que je développe part de ce constat : **une caméra regarde en continu, l'éleveur reçoit une alerte dès qu'une poule se comporte de façon anormale.** Il isole l'animal et appelle le vétérinaire plus tôt.
+
+## Ce qu'une caméra peut voir
+
+Beaucoup de signes d'une poule malade sont visibles à l'œil, donc à la caméra :
+
+- **La posture** : poule en boule, tête rentrée, ailes tombantes, plumes ébouriffées.
+- **L'activité** : une poule qui reste immobile dans un coin, ne va plus à la mangeoire ni à l'abreuvoir.
+- **L'isolement** : une poule qui se tient à l'écart du groupe.
+- **L'apparence** : crête pâle ou foncée, yeux fermés ou gonflés.
+
+L'IA ne pose pas de diagnostic. Elle signale une poule qui sort de la normale, et l'éleveur ou le vétérinaire décide.
+
+## Comment fonctionne l'IA
+
+### 1. Repérer chaque poule sur l'image
+
+Un premier modèle de **détection d'objets** encadre chaque poule visible sur l'image. Je pars d'un modèle déjà entraîné sur des millions d'images, puis je l'adapte avec des photos prises dans de vrais poulaillers. Cette technique, l'apprentissage par transfert, demande beaucoup moins de données qu'un modèle créé de zéro.
+
+### 2. Suivre chaque poule dans le temps
+
+Un algorithme de **suivi** attribue un numéro à chaque poule d'une image à l'autre. On peut alors mesurer combien de temps elle reste immobile, si elle va manger, si elle s'éloigne du groupe.
+
+### 3. Classer la posture et le comportement
+
+Un second modèle classe la posture de chaque poule : normale ou suspecte. Combinée au suivi, cette information donne un score d'alerte. Une poule en boule pendant quelques secondes n'a rien d'inquiétant ; immobile et ébouriffée pendant une heure, elle déclenche une alerte.
+
+### 4. Prévenir l'éleveur
+
+L'alerte arrive sur le téléphone de l'éleveur avec la photo de la poule concernée et sa position dans le bâtiment.
+
+## Le matériel : pensé pour le terrain
+
+Beaucoup d'élevages se trouvent en zone rurale, avec une connexion internet faible ou absente. C'est le cas dans de nombreuses régions du Gabon, de Côte d'Ivoire et d'ailleurs. L'IA tourne donc **sur place**, sur un petit ordinateur de type Raspberry Pi relié à la caméra. Les images ne quittent pas le poulailler. Seule l'alerte part vers le téléphone, ce qui demande très peu de réseau.
+
+## Les données : la vraie difficulté
+
+Le modèle n'est bon que si ses exemples le sont. Il faut :
+
+- des **images de vrais poulaillers**, avec leur lumière, leur poussière et leurs angles de caméra ;
+- des **annotations** : sur chaque image, quelles poules sont normales et lesquelles présentent des signes suspects ;
+- la **validation d'un vétérinaire**, pour que les exemples de poules malades soient fiables.
+
+Je mesure ensuite le modèle sur des images qu'il n'a jamais vues, avec deux chiffres : la part des poules malades qu'il repère (le rappel) et la part de ses alertes qui sont justes (la précision). Trop de fausses alertes, et l'éleveur arrête de les regarder.
+
+## Où en est le projet
+
+Le projet est en cours de développement. J'avance étape par étape : constitution du jeu d'images, entraînement du détecteur, puis analyse du comportement.
+
+## Et pour votre activité ?
+
+La même approche s'applique à d'autres problèmes : compter des animaux, repérer un défaut sur une chaîne de production, surveiller une culture. Si vous avez un problème qu'une caméra pourrait voir, [décrivez-le moi](/#contact) : je vous dis si une IA peut le résoudre, et avec quelles données.`,
+  },
+  {
+    slug: "combien-coute-une-ia-sur-mesure",
+    title: "Combien coûte une IA sur mesure ? Les 5 facteurs qui font le prix",
+    summary: "Le prix d'une IA dépend moins de la technologie que du problème, des données et de l'endroit où elle doit tourner. Les facteurs qui font varier le budget et comment le maîtriser.",
+    date: "2026-12-12",
+    readingTime: "7 min",
+    keywords: "prix IA sur mesure, coût intelligence artificielle entreprise, budget projet IA, développer une IA, devis IA, IA pour PME, développeur IA freelance",
+    metaDescription: "Combien coûte une IA sur mesure pour une entreprise ? Les facteurs qui font le prix (données, type de modèle, intégration) et comment réduire le budget.",
+    content: `## Pourquoi il n'existe pas de prix unique
+
+« Combien coûte une IA ? » ressemble à « combien coûte une maison ? ». Un assistant qui répond à partir de vos documents et un modèle qui repère des défauts sur une chaîne de production n'ont ni la même complexité ni le même budget. Cinq facteurs font la différence.
+
+## 1. Le problème à résoudre
+
+Plus le problème est précis, moins il coûte. « Repérer les factures en double » se cadre en quelques jours. « Améliorer notre service client avec l'IA » demande d'abord un travail de cadrage pour trouver la tâche exacte à automatiser.
+
+**Conseil** : venez avec une décision que vous voulez prendre plus vite ou avec moins d'erreurs. C'est le meilleur point de départ.
+
+## 2. Vos données
+
+C'est souvent le premier poste de coût, et le plus sous-estimé.
+
+- **Vos données existent et sont propres** (un historique de ventes, des photos classées) : le projet démarre vite.
+- **Elles existent mais sont en désordre** : il faut les nettoyer et les organiser.
+- **Elles n'existent pas** : il faut les collecter, puis les annoter à la main, image par image ou ligne par ligne.
+
+Avant d'écrire du code, je fais un audit des données. S'il manque quelque chose, vous le savez tout de suite.
+
+## 3. Le type d'IA
+
+| Approche | Quand l'utiliser | Effet sur le budget |
+|---|---|---|
+| Brancher un modèle existant (Claude, GPT…) | Assistant, résumé, extraction de texte | Le plus rapide à mettre en place, avec un coût d'usage mensuel |
+| Adapter un modèle pré-entraîné | Reconnaissance d'images, classification | Intermédiaire, demande quelques centaines d'exemples |
+| Entraîner un modèle dédié | Problème très spécifique, données particulières | Plus long, demande plus de données |
+
+La plupart des projets se situent dans les deux premières lignes. Adapter un modèle déjà entraîné coûte beaucoup moins cher que de partir de zéro.
+
+## 4. L'endroit où l'IA tourne
+
+- **Sur un serveur** : le cas le plus simple, avec un coût d'hébergement mensuel.
+- **Sur le téléphone** : l'IA fonctionne hors ligne, mais le modèle doit être allégé.
+- **Sur un boîtier sur le terrain** (Raspberry Pi, carte ESP32) : idéal sans internet, avec un coût de matériel à prévoir.
+
+## 5. L'application autour
+
+Une IA seule ne sert à rien : il faut une interface pour l'utiliser. Un simple tableau de bord coûte moins qu'une application mobile publiée sur les stores avec comptes utilisateurs et paiement. C'est souvent cette partie, et non le modèle, qui représente le plus gros du travail.
+
+## Comment maîtriser le budget
+
+1. **Commencer par un prototype.** Un premier modèle, mesuré sur vos vraies données, vous montre ce que l'IA peut faire avant d'investir dans le produit complet.
+2. **Réutiliser l'existant.** Partir d'un modèle pré-entraîné plutôt que de tout réinventer.
+3. **Limiter le premier périmètre.** Une seule tâche bien faite, puis on élargit.
+4. **Prévoir le suivi.** Une IA perd en précision quand la réalité change. Un suivi en production évite les mauvaises surprises.
+
+## Obtenir une estimation
+
+Je travaille à distance avec des entreprises au Gabon, en Côte d'Ivoire, au Canada, aux États-Unis et en France. [Décrivez votre projet](/#contact) : le problème, les données dont vous disposez et vos délais. Je vous envoie une estimation après un premier échange.`,
+  },
+  {
+    slug: "application-mobile-gabon-cote-divoire",
+    title: "Créer une application mobile au Gabon et en Côte d'Ivoire : Mobile Money, réseau et IA",
+    summary: "Paiement par Mobile Money, réseau instable, téléphones Android d'entrée de gamme : ce qu'il faut prévoir pour une application mobile qui marche au Gabon et en Côte d'Ivoire, avec des exemples de projets réels.",
+    date: "2026-12-11",
+    readingTime: "8 min",
+    keywords: "développeur application mobile Gabon, créer application Côte d'Ivoire, développeur Libreville, application Mobile Money, Airtel Money intégration, Orange Money API, développeur React Native Afrique, application hors ligne",
+    metaDescription: "Développer une application mobile pour le Gabon ou la Côte d'Ivoire : intégrer Mobile Money, gérer le réseau instable, fonctionner hors ligne. Exemples concrets.",
+    content: `## Une application pensée pour ses utilisateurs
+
+Une application qui marche bien à Paris ou à Montréal peut échouer à Libreville ou à Abidjan. Les utilisateurs paient autrement, le réseau se comporte autrement, les téléphones ne sont pas les mêmes. Voici ce que je prends en compte dans chaque projet pour l'Afrique francophone.
+
+## 1. Le paiement : Mobile Money d'abord
+
+Beaucoup d'utilisateurs n'ont pas de carte bancaire, ou ne l'utilisent pas en ligne. Ils paient avec leur téléphone : **Airtel Money** et **Moov Money** au Gabon, **Orange Money**, **MTN MoMo**, **Wave** et **Moov Money** en Côte d'Ivoire.
+
+Pour intégrer ces opérateurs, je passe par des agrégateurs comme **CinetPay**, **FedaPay** ou **Flutterwave** : une seule intégration couvre plusieurs opérateurs et plusieurs pays. Les points à soigner :
+
+- la **confirmation par webhook**, pour valider le paiement côté serveur et jamais sur la seule parole de l'application ;
+- l'**idempotence**, pour ne jamais débiter deux fois si l'utilisateur appuie deux fois ;
+- un **parcours clair** quand le paiement reste en attente de validation sur le téléphone.
+
+Pour la diaspora en Europe ou en Amérique du Nord, j'ajoute la carte bancaire via Stripe dans la même application.
+
+## 2. Le réseau : prévoir la coupure
+
+Le réseau mobile peut être lent ou couper. Une application doit le supporter :
+
+- **Mode hors ligne** : les données consultées restent disponibles sans connexion, et les actions se synchronisent au retour du réseau.
+- **Images allégées** : formats modernes, tailles adaptées à l'écran, chargement progressif.
+- **Messages d'erreur utiles** : « Pas de connexion, votre commande sera envoyée dès que le réseau revient » plutôt qu'un écran blanc.
+
+## 3. Les téléphones : Android et économie de données
+
+Android domine largement le marché. Je développe en **React Native avec Expo** : un seul code pour Android et iOS, mais je teste en priorité sur des téléphones Android d'entrée de gamme. Une application légère se télécharge plus vite et consomme moins de forfait.
+
+## 4. L'IA, même sans internet
+
+Une IA peut tourner directement sur le téléphone, sans connexion : reconnaître un produit en photo, lire un document, détecter une anomalie. C'est le même principe que [l'IA qui repère les poules malades](/blog/ia-detection-maladies-poules-pondeuses) que je développe pour les élevages : le modèle travaille sur place, seule l'alerte a besoin du réseau.
+
+## Des exemples concrets
+
+Quelques projets que j'ai développés pour le Gabon :
+
+- **SoinGabUnie** : une application mobile qui centralise pharmacies, médecins, cliniques, hôpitaux et tradipraticiens au Gabon, pour trouver et réserver un soin, y compris depuis la diaspora.
+- **Manioc Gabon** : une boutique en ligne de produits alimentaires locaux (manioc, plantain, produits dérivés), avec une interface d'administration sécurisée.
+- **KissLBV** : une application de rencontre pour Libreville, avec géolocalisation et chat en temps réel.
+- **Déclaration de naissance** : une application web qui dématérialise l'état civil, du citoyen à l'agent de mairie, avec génération de l'acte officiel en PDF.
+- **BinomePay** : une application qui met en relation deux personnes dans des pays différents pour échanger des devises sans frais bancaires.
+
+## Votre projet
+
+Je travaille à distance avec des entreprises, des associations et des porteurs de projets au Gabon, en Côte d'Ivoire et dans toute l'Afrique francophone. [Parlez-moi de votre application](/#contact) : je vous aide à choisir les bons moyens de paiement et l'architecture adaptée à vos utilisateurs.`,
+  },
+  {
     slug: 'react-native-vs-flutter-2026',
     title: 'React Native vs Flutter en 2026 : le guide pour bien choisir',
     summary:

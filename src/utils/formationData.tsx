@@ -74,7 +74,7 @@ export const faqData = [
   },
   {
     question: "Comment fonctionne le suivi personnalisé ?",
-    answer: "Contactez Davy directement via WhatsApp au +33 7 66 45 07 71. Ensemble, vous définissez vos objectifs, votre planning et le format qui vous convient : code review hebdomadaire, sessions de mentorat en visio, ou aide ponctuelle sur vos projets."
+    answer: "Écrivez à Davy à tardindavy@gmail.com ou sur WhatsApp. Ensemble, vous définissez vos objectifs, votre planning et le format qui vous convient : code review hebdomadaire, sessions de mentorat en visio, ou aide ponctuelle sur vos projets."
   },
   {
     question: "Est-ce que le code source est fourni ?",

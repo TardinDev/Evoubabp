@@ -22,7 +22,7 @@ export default function FormationFooter() {
               rel="noopener noreferrer"
               className={linkClass}
             >
-              +33 7 66 45 07 71 (WhatsApp)
+              WhatsApp
             </a>
             <span className="py-1.5 text-white/75">Paris, France</span>
           </div>
