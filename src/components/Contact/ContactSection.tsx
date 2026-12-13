@@ -418,6 +418,7 @@ const ContactSection: React.FC<ContactSectionProps> = ({ id }) => {
                         style={inputStyle}
                       >
                         <option value="">{t.contact.selectPlaceholder}</option>
+                        <option value="ai">{t.contact.aiProject}</option>
                         <option value="mobile">{t.contact.mobileApp}</option>
                         <option value="web">{t.contact.webApp}</option>
                         <option value="fullstack">{t.contact.fullstackProject}</option>

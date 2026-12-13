@@ -5,6 +5,7 @@ import { fadeIn, staggerContainer } from "../../utils/motion";
 import { useTranslation } from '../../hooks/useTranslation';
 import {
   HiOutlineLightBulb,
+  HiOutlineChartBar,
   HiOutlineCode,
   HiOutlineServer,
   HiOutlineCheckCircle,
@@ -12,8 +13,8 @@ import {
   HiOutlineShieldCheck,
   HiOutlineLockClosed
 } from "react-icons/hi";
-import { FaReact, FaNodeJs, FaRocket, FaGitAlt, FaDocker, FaKey, FaLock } from "react-icons/fa";
-import { SiTypescript, SiSpringboot, SiGithubactions, SiVitest, SiEslint, SiPrettier, SiSentry, SiJsonwebtokens, SiSpringsecurity } from "react-icons/si";
+import { FaReact, FaNodeJs, FaDocker, FaRobot, FaCodeBranch, FaRocket } from "react-icons/fa";
+import { SiSpringboot, SiGithubactions, SiVitest, SiSentry, SiPython, SiPytorch, SiGooglecolab, SiFastapi, SiNextdotjs } from "react-icons/si";
 
 interface HowItWorksProps {
   id?: string;
@@ -40,8 +41,9 @@ const HowItWorks: React.FC<HowItWorksProps> = ({ id }) => {
       icon: HiOutlineCode,
       color: "#61dafb",
       techs: [
-        { icon: FaReact, name: "React" },
-        { icon: SiTypescript, name: "TypeScript" },
+        { icon: SiPython, name: "Python" },
+        { icon: SiPytorch, name: "PyTorch" },
+        { icon: SiGooglecolab, name: "Colab" },
       ],
     },
     {
@@ -52,11 +54,11 @@ const HowItWorks: React.FC<HowItWorksProps> = ({ id }) => {
       icon: HiOutlineServer,
       color: "#6db33f",
       techs: [
+        { icon: SiFastapi, name: "FastAPI" },
+        { icon: SiNextdotjs, name: "Next.js" },
+        { icon: FaReact, name: "React Native" },
         { icon: FaNodeJs, name: "Node.js" },
         { icon: SiSpringboot, name: "Spring Boot" },
-        { icon: FaLock, name: "Clerk" },
-        { icon: SiJsonwebtokens, name: "JWT" },
-        { icon: SiSpringsecurity, name: "Spring Security" },
       ],
     },
     {
@@ -69,7 +71,7 @@ const HowItWorks: React.FC<HowItWorksProps> = ({ id }) => {
       techs: [
         { icon: SiGithubactions, name: "GitHub Actions" },
         { icon: FaDocker, name: "Docker" },
-        { icon: SiVitest, name: "Vitest" },
+        { icon: SiSentry, name: "Sentry" },
       ],
     },
   ];
@@ -88,19 +90,19 @@ const HowItWorks: React.FC<HowItWorksProps> = ({ id }) => {
       color: "#6E9F18",
     },
     {
-      icon: SiEslint,
+      icon: FaRobot,
       title: t.howItWorks.linting,
       description: t.howItWorks.lintingDesc,
       color: "#4B32C3",
     },
     {
-      icon: SiPrettier,
+      icon: FaCodeBranch,
       title: t.howItWorks.formatting,
       description: t.howItWorks.formattingDesc,
       color: "#F7B93E",
     },
     {
-      icon: FaGitAlt,
+      icon: HiOutlineChartBar,
       title: t.howItWorks.hooks,
       description: t.howItWorks.hooksDesc,
       color: "#F05032",

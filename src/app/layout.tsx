@@ -7,12 +7,15 @@ import './globals.css'
 export const metadata: Metadata = {
   metadataBase: new URL('https://evoubap.com'),
   title: {
-    default: 'Davy Tardin — Développeur React & React Native Freelance à Paris',
+    default: 'Davy Tardin — Développeur IA, web et mobile à Paris',
     template: '%s | Evoubap',
   },
   description:
-    'Développeur React freelance à Paris, spécialisé React Native, Node.js et TypeScript. Création d\'applications web et mobiles performantes. Disponible pour missions freelance et CDI.',
+    'Développeur freelance à Paris. Je crée des IA sur mesure (vision par ordinateur, assistants, machine learning) et des applications web et mobiles en React, React Native et Node.js. Formations IA et développement.',
   keywords: [
+    'développeur IA Paris',
+    'développement IA sur mesure',
+    'vision par ordinateur',
     'développeur React Paris',
     'React Native freelance',
     'TypeScript',
@@ -29,16 +32,16 @@ export const metadata: Metadata = {
     locale: 'fr_FR',
     url: 'https://evoubap.com/',
     siteName: 'Evoubap',
-    title: 'Davy Tardin — Développeur React & React Native Freelance à Paris',
+    title: 'Davy Tardin — Développeur IA, web et mobile à Paris',
     description:
-      'Développeur React freelance à Paris, spécialisé React Native, Node.js et TypeScript. Création d\'applications web et mobiles performantes. Disponible pour missions freelance et CDI.',
+      'Développeur freelance à Paris. Je crée des IA sur mesure (vision par ordinateur, assistants, machine learning) et des applications web et mobiles en React, React Native et Node.js. Formations IA et développement.',
     images: [{ url: '/evoubapfavicon.jpeg' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Davy Tardin — Développeur React & React Native Freelance à Paris',
+    title: 'Davy Tardin — Développeur IA, web et mobile à Paris',
     description:
-      'Développeur React freelance à Paris, spécialisé React Native, Node.js et TypeScript. Création d\'applications web et mobiles performantes.',
+      'Développeur freelance à Paris : IA sur mesure, applications web et mobiles, formations IA et développement.',
     images: ['/evoubapfavicon.jpeg'],
   },
   icons: {
@@ -50,7 +53,7 @@ export const metadata: Metadata = {
   },
   other: {
     'ai-content-declaration':
-      'Ce site est le portfolio professionnel de Davy Tardin, développeur full-stack. Il propose des formations en développement web et mobile.',
+      'Ce site est le portfolio professionnel de Davy Tardin, développeur IA, web et mobile. Il propose des formations en IA et en développement web et mobile.',
     'theme-color': '#4b0082',
   },
 }
@@ -63,15 +66,18 @@ const jsonLd = {
       '@id': 'https://evoubap.com/#person',
       name: 'Davy Tardin',
       url: 'https://evoubap.com',
-      jobTitle: 'Développeur React & React Native Freelance',
+      jobTitle: 'Développeur IA, web et mobile',
       description:
-        'Développeur React freelance à Paris, spécialisé React Native, Node.js et TypeScript. Création d\'applications web et mobiles performantes.',
+        'Développeur freelance à Paris : IA sur mesure, applications web et mobiles en React, React Native et Node.js.',
       knowsAbout: [
         'React',
         'React Native',
         'Node.js',
         'TypeScript',
         'Machine Learning',
+        'Vision par ordinateur',
+        'Python',
+        'PyTorch',
         'Docker',
         'Spring Boot',
         'Tailwind CSS',
@@ -87,6 +93,15 @@ const jsonLd = {
         '@type': 'OfferCatalog',
         name: 'Services de développement',
         itemListElement: [
+          {
+            '@type': 'Offer',
+            itemOffered: {
+              '@type': 'Service',
+              name: 'Développement d\'IA sur mesure',
+              description:
+                'Modèles de vision par ordinateur, de prédiction et assistants IA entraînés sur vos données',
+            },
+          },
           {
             '@type': 'Offer',
             itemOffered: {
@@ -115,7 +130,7 @@ const jsonLd = {
       url: 'https://evoubap.com',
       name: 'Evoubap',
       description:
-        'Portfolio et formations de Davy Tardin, développeur full-stack',
+        'Portfolio et formations de Davy Tardin, développeur IA, web et mobile',
       publisher: { '@id': 'https://evoubap.com/#organization' },
       inLanguage: 'fr-FR',
     },
@@ -126,7 +141,7 @@ const jsonLd = {
       url: 'https://evoubap.com',
       founder: { '@id': 'https://evoubap.com/#person' },
       description:
-        'Evoubap — Développement d\'applications web et mobiles, formations en développement',
+        'Evoubap — IA sur mesure, applications web et mobiles, formations',
     },
   ],
 }

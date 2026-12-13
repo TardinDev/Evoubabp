@@ -115,17 +115,18 @@ const AISection: React.FC<AISectionProps> = ({ id }) => {
 
         <motion.div variants={fadeIn('up', 'tween', 0.6, 1)}>
           <div className="text-center relative z-[2]">
-            <p className="text-[1.3rem] italic text-[#e0e0ff] mb-8 p-8 bg-white/5 rounded-[15px] border-l-4 border-l-[#4b0082] max-w-[700px] mx-auto">
+            <p className="text-[1.3rem] italic text-[#e0e0ff] mb-8 p-8 bg-white/5 rounded-[15px] border border-white/15 max-w-[700px] mx-auto">
               &quot;{t.aiSection.closingQuote}&quot;
             </p>
-            <motion.button
+            <motion.a
+              href="#contact"
               whileHover={{ scale: 1.05, boxShadow: '0 10px 30px rgba(75,0,130, 0.4)' }}
               whileTap={{ scale: 0.95 }}
-              className="text-white border-none py-4 px-10 rounded-full text-[1.1rem] font-semibold cursor-pointer transition-all duration-300 shadow-[0_5px_15px_rgba(75,0,130,0.2)]"
+              className="inline-block no-underline text-white border-none py-4 px-10 rounded-full text-[1.1rem] font-semibold cursor-pointer transition-all duration-300 shadow-[0_5px_15px_rgba(75,0,130,0.2)]"
               style={{ background: '#4b0082' }}
             >
               {t.aiSection.discoverProjects}
-            </motion.button>
+            </motion.a>
           </div>
         </motion.div>
       </section>

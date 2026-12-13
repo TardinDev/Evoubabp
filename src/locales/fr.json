@@ -4,7 +4,7 @@
     "projects": "Projets",
     "reactNode": "React/NodeJs",
     "reactSpring": "React/Spring-Boot",
-    "method": "Methode",
+    "method": "Méthode",
     "training": "Formations",
     "paymentsChipShort": "Paiements",
     "paymentsChipLong": "Paiements intégration",
@@ -16,20 +16,20 @@
     "iAm": "Je suis",
     "developer": "Développeur",
     "software": "Logiciel",
-    "smartSolutions1": "Je conçois des solutions intelligentes",
-    "smartSolutions2": "alimentées par l'IA pour transformer",
-    "smartSolutions3": "l'avenir de votre entreprise.",
+    "smartSolutions1": "Je développe des applications web et mobiles,",
+    "smartSolutions2": "et des IA qui règlent des problèmes concrets :",
+    "smartSolutions3": "vision par ordinateur, assistants, prédiction.",
     "downloadCV": "Télécharger mon CV",
     "years": "Années",
     "experience": "d'Expérience",
-    "discoverProjects": "Découvrez mes projets intégrant l'IA, l'automatisation intelligente et les dernières innovations technologiques sur Vercel et GitHub !"
+    "discoverProjects": "Mes applications et mes projets d'IA sont en ligne sur Vercel, et leur code est sur GitHub."
   },
   "currentProject": {
-    "title": "Projet Actuel",
-    "description": "Je développe une plateforme qui connecte investisseurs et porteurs de projets locaux. L'idée : fluidifier l'accès au capital dans des secteurs variés — agriculture, tech, infrastructures — pour accélérer le développement des territoires et avoir un impact concret sur le quotidien des populations.",
-    "progress": "80% Terminé",
-    "techUsed": "Technologies Utilisées",
-    "viewMore": "Voir plus de projets",
+    "title": "Projet actuel : une IA pour les poulaillers",
+    "description": "Je développe une IA qui repère les poules malades dans les élevages de pondeuses. Des caméras filment le poulailler, un modèle de vision analyse la posture, l'activité et l'apparence de chaque poule, et l'éleveur reçoit une alerte sur son téléphone. Il isole la poule et appelle le vétérinaire avant que la maladie gagne le reste du bâtiment et fasse chuter la ponte.",
+    "progress": "40 % terminé",
+    "techUsed": "Technologies utilisées",
+    "viewMore": "Voir mes autres projets",
     "scrollDown": "Naviguez vers le bas pour voir plus de projets !",
     "statusInProgress": "En cours",
     "progressLabel": "Avancement"
@@ -49,65 +49,65 @@
     "close": "Fermer la publicité"
   },
   "services": {
-    "title": "Services Proposés",
-    "subtitle": "Donner vie à vos idées dans vos délais et votre budget.",
-    "webSaas": "Développement Web/SAAS",
-    "webSaasDesc": "Nous créons des applications web et SAAS de toute complexité, sans limites d'intégration ni d'évolutivité, en gérant efficacement et rapidement les entrées, les sorties, les bases de données et de multiples composants externes.",
+    "title": "Services proposés",
+    "subtitle": "Des applications et des IA construites pour votre métier, dans vos délais et votre budget.",
+    "webSaas": "Applications web et SaaS",
+    "webSaasDesc": "Je conçois et développe votre application de bout en bout : interface, API, base de données, authentification, paiements et mise en ligne. Vous recevez un produit testé, déployé, que vous pouvez faire évoluer. ",
     "viewVercel": "voir les projets sur Vercel",
-    "ai": "Intelligence Artificielle",
-    "aiDesc": "Nos solutions IA sont conçues pour automatiser vos processus, analyser vos données et fournir des insights prédictifs pour transformer votre entreprise grâce à l'intelligence artificielle.",
-    "mobile": "Développement Mobile",
-    "mobileDesc": "Nous créons des applications mobiles haute performance avec React Native, optimisées pour les plateformes Android et iOS.",
-    "learning": "Apprentissage React",
-    "learningDesc": "Notre programme d'apprentissage React propose des projets pratiques et des conseils d'experts pour vous aider à maîtriser les concepts fondamentaux et avancés du développement avec React."
+    "ai": "Développement d'IA sur mesure",
+    "aiDesc": "J'entraîne des IA sur vos propres données : reconnaissance d'images, détection d'anomalies, prévision, assistant qui répond à partir de vos documents. Je les intègre ensuite là où vous en avez besoin : votre application, votre site ou un boîtier installé sur le terrain.",
+    "mobile": "Applications mobiles",
+    "mobileDesc": "Une application iOS et Android à partir d'un seul code, en React Native et Expo, publiée sur l'App Store et Google Play. Elle peut embarquer une IA : analyse d'une photo sur le téléphone, fonctionnement sans réseau.",
+    "learning": "Formations IA et développement",
+    "learningDesc": "J'enseigne ce que je pratique : créer son propre Jarvis, coder avec Claude Code, entraîner une IA sans rien installer, construire une application web ou mobile. Chaque formation repose sur des projets concrets, guidés pas à pas."
   },
   "howItWorks": {
-    "methodology": "MÉTHODOLOGIE",
-    "processTitle": "Processus de",
-    "development": "Développement",
-    "processSubtitle": "Une approche structurée et itérative pour transformer vos idées en produits digitaux performants",
-    "analysis": "Analyse & Design",
-    "analysisSubtitle": "Comprendre vos besoins",
-    "analysisDesc": "Définition des objectifs, analyse des besoins utilisateurs et création de maquettes UI/UX pour une expérience optimale.",
+    "methodology": "MÉTHODE",
+    "processTitle": "Développer à l'ère de",
+    "development": "l'IA",
+    "processSubtitle": "Des agents IA écrivent une partie du code et m'aident à prototyper en quelques jours. Je garde la main sur les choix, la relecture, les tests et la mise en production.",
+    "analysis": "Cadrage et données",
+    "analysisSubtitle": "Définir le problème",
+    "analysisDesc": "Nous fixons ensemble le problème à résoudre et la façon de mesurer le succès. J'examine vos données : photos, historiques, documents. Si elles ne suffisent pas pour une IA fiable, je vous le dis avant d'écrire du code.",
     "deliverableBrief": "Cahier des charges",
-    "deliverableWireframes": "Wireframes",
-    "deliverableFigma": "Maquettes Figma",
-    "frontend": "Frontend",
-    "frontendSubtitle": "Interfaces modernes",
-    "frontendDesc": "Développement d'interfaces utilisateur réactives et performantes avec les technologies les plus récentes.",
-    "backend": "Backend",
-    "backendSubtitle": "Logique métier robuste",
-    "backendDesc": "Architecture serveur scalable, APIs RESTful sécurisées et gestion de base de données optimisée.",
-    "quality": "Qualité & CI/CD",
-    "qualitySubtitle": "Automatisation complète",
-    "qualityDesc": "Pipeline d'intégration continue, tests automatisés et déploiement sécurisé avec monitoring en temps réel.",
-    "rigorous": "DÉVELOPPEMENT RIGOUREUX",
-    "toolsTitle": "Outils & Bonnes Pratiques",
-    "toolsDesc": "Un workflow professionnel pour garantir la qualité, la fiabilité et la maintenabilité du code",
+    "deliverableWireframes": "Audit des données",
+    "deliverableFigma": "Maquettes",
+    "frontend": "Prototype IA",
+    "frontendSubtitle": "Prouver que ça marche",
+    "frontendDesc": "J'entraîne un premier modèle ou j'adapte un modèle existant, puis je le teste sur des données qu'il n'a jamais vues. Vous voyez des résultats chiffrés avant d'investir dans le produit complet.",
+    "backend": "Produit et intégration",
+    "backendSubtitle": "L'IA dans vos outils",
+    "backendDesc": "Je construis l'application autour du modèle : API, interface web ou mobile, base de données, comptes utilisateurs. Claude Code écrit une partie du code, je relis et teste chaque modification.",
+    "quality": "Production et suivi",
+    "qualitySubtitle": "Mesurer dans la durée",
+    "qualityDesc": "Je déploie avec des tests automatisés et une surveillance des erreurs. Je suis la précision du modèle sur les données réelles et je le réentraîne quand elle baisse.",
+    "rigorous": "IA ET RIGUEUR",
+    "toolsTitle": "Outils et bonnes pratiques",
+    "toolsDesc": "Les agents IA écrivent vite. Les tests, la relecture et le monitoring vérifient leur travail avant qu'il arrive chez vous.",
     "cicd": "CI/CD",
-    "cicdDesc": "Build et déploiement automatiques sur chaque commit",
-    "testing": "Tests Automatisés",
-    "testingDesc": "Tests unitaires et d'intégration avec couverture de code",
-    "linting": "Linting",
-    "lintingDesc": "Analyse statique du code pour garantir la qualité",
-    "formatting": "Formatage",
-    "formattingDesc": "Code formaté automatiquement pour une cohérence parfaite",
-    "hooks": "Pre-commit Hooks",
-    "hooksDesc": "Vérifications automatiques avant chaque commit",
+    "cicdDesc": "Build, tests et déploiement lancés à chaque commit",
+    "testing": "Tests automatisés",
+    "testingDesc": "Tests unitaires, d'intégration et de bout en bout, écrits en même temps que le code",
+    "linting": "Agents de code",
+    "lintingDesc": "Claude Code écrit, refactore et documente ; je relis chaque diff avant de valider",
+    "formatting": "Revue de code IA",
+    "formattingDesc": "CodeRabbit relit chaque pull request, en plus de ma propre relecture",
+    "hooks": "Évaluation des modèles",
+    "hooksDesc": "Précision, rappel et matrice de confusion mesurés sur un jeu de test séparé",
     "monitoring": "Monitoring",
-    "monitoringDesc": "Suivi des erreurs et performances en production",
-    "readyToStart": "Prêt à démarrer votre projet ?",
-    "letsDiscuss": "Discutons de vos besoins et trouvons la meilleure solution ensemble",
+    "monitoringDesc": "Erreurs, performances et dérive du modèle suivies en production",
+    "readyToStart": "Un projet d'application ou d'IA ?",
+    "letsDiscuss": "Décrivez-moi votre problème. Je vous dis ce que l'IA peut faire pour vous, et ce qu'elle ne fera pas.",
     "getStarted": "Commencer"
   },
   "appShowcase": {
     "mobileApps": "Applications Mobiles",
-    "mobileAppsDesc": "Quelques applications mobiles que j'ai développées.",
+    "mobileAppsDesc": "Des applications mobiles que j'ai développées et publiées.",
     "webApps": "Applications Web",
     "webAppsDesc": "Des applications web que j'ai développées pour mes clients."
   },
   "fullstackNode": {
-    "expertise": "J'apporte une expertise FullStack à vos projets !",
+    "expertise": "Du modèle d'IA à l'application en ligne, je couvre toute la chaîne.",
     "badge": "Fullstack JavaScript",
     "subtitle": "Écosystème JavaScript unifié pour des applications performantes et temps réel",
     "demoLive": "Démo Live",
@@ -398,7 +398,7 @@
     "badge": "Contact",
     "title": "Discutons de votre",
     "titleHighlight": "projet",
-    "subtitle": "Une idée ? Un projet ? Contactez-moi et transformons votre vision en réalité",
+    "subtitle": "Une application, une IA, une formation ? Décrivez votre besoin, je vous réponds rapidement.",
     "email": "Email",
     "whatsapp": "WhatsApp",
     "location": "Localisation",
@@ -410,7 +410,7 @@
     "emailLabel": "Email *",
     "emailPlaceholder": "votre@email.com",
     "subject": "Sujet *",
-    "subjectPlaceholder": "Ex: Développement d'une application mobile",
+    "subjectPlaceholder": "Ex : détecter des défauts sur des photos de production",
     "projectType": "Type de projet",
     "selectPlaceholder": "Sélectionner...",
     "mobileApp": "Application Mobile",
@@ -426,19 +426,20 @@
     "budget25k50k": "25 000 - 50 000 EUR",
     "budget50k": "> 50 000 EUR",
     "message": "Message *",
-    "messagePlaceholder": "Décrivez votre projet, vos objectifs et vos besoins...",
+    "messagePlaceholder": "Décrivez le problème à résoudre, les données dont vous disposez et vos délais...",
     "sending": "Envoi en cours...",
     "sendMessage": "Envoyer le message",
     "successMessage": "Message envoyé avec succès ! Je vous répondrai rapidement.",
     "errorMessage": "Une erreur est survenue. Veuillez réessayer.",
-    "chatWithMe": "Discuter avec moi"
+    "chatWithMe": "Discuter avec moi",
+    "aiProject": "Projet IA"
   },
   "footer": {
-    "brandDescription": "Créateur d'applications mobiles et web innovantes. Transformons vos idées en solutions digitales exceptionnelles.",
+    "brandDescription": "Applications web, mobiles et IA sur mesure, et formations pour apprendre à les construire.",
     "services": "Services",
     "mobileApps": "Applications Mobile",
     "webApps": "Applications Web",
-    "saasDev": "Développement SaaS",
+    "saasDev": "Développement d'IA",
     "training": "Formations",
     "blog": "Blog",
     "consulting": "Consulting",
@@ -458,22 +459,50 @@
     "closingMessage": "La combinaison React + TypeScript + Tailwind CSS permet de créer des applications web ultra-performantes, maintenables et visuellement exceptionnelles.",
     "react": {
       "description": "Bibliothèque JavaScript puissante pour construire des interfaces utilisateur modernes et réactives",
-      "features": ["Composants réutilisables et modulaires", "Virtual DOM pour performances optimales", "Hooks pour gestion d'état simplifiée", "React Router pour navigation fluide", "Context API et Redux pour état global", "Server-Side Rendering (SSR) avec Next.js"],
+      "features": [
+        "Composants réutilisables et modulaires",
+        "Virtual DOM pour performances optimales",
+        "Hooks pour gestion d'état simplifiée",
+        "React Router pour navigation fluide",
+        "Context API et Redux pour état global",
+        "Server-Side Rendering (SSR) avec Next.js"
+      ],
       "useCases": "Applications web complexes, SPA, Applications e-commerce"
     },
     "typescript": {
       "description": "Superset de JavaScript offrant le typage statique pour un code plus robuste et maintenable",
-      "features": ["Détection d'erreurs à la compilation", "Autocomplétion intelligente (IntelliSense)", "Interfaces et types personnalisés", "Refactoring sécurisé et facilité", "Meilleure documentation du code", "Support des dernières fonctionnalités ES6+"],
+      "features": [
+        "Détection d'erreurs à la compilation",
+        "Autocomplétion intelligente (IntelliSense)",
+        "Interfaces et types personnalisés",
+        "Refactoring sécurisé et facilité",
+        "Meilleure documentation du code",
+        "Support des dernières fonctionnalités ES6+"
+      ],
       "useCases": "Projets de grande envergure, Équipes multiples, Applications critiques"
     },
     "tailwind": {
       "description": "Framework CSS utility-first permettant un développement rapide et un design cohérent",
-      "features": ["Classes utilitaires pour styling rapide", "Design responsive intégré", "Personnalisation complète via config", "Dark mode natif", "Optimisation automatique (PurgeCSS)", "Composants réutilisables avec @apply"],
+      "features": [
+        "Classes utilitaires pour styling rapide",
+        "Design responsive intégré",
+        "Personnalisation complète via config",
+        "Dark mode natif",
+        "Optimisation automatique (PurgeCSS)",
+        "Composants réutilisables avec @apply"
+      ],
       "useCases": "Prototypage rapide, Design systems, Applications modernes"
     },
     "nextjs": {
       "description": "Framework React full-stack pour des applications web ultra-performantes, SEO-friendly et prêtes pour la production",
-      "features": ["Server-Side Rendering (SSR) et Static Generation", "App Router avec React Server Components", "Optimisation automatique des images et fonts", "API Routes et Server Actions intégrées", "Streaming, Suspense et caching avancé", "Déploiement edge sur Vercel en une commande"],
+      "features": [
+        "Server-Side Rendering (SSR) et Static Generation",
+        "App Router avec React Server Components",
+        "Optimisation automatique des images et fonts",
+        "API Routes et Server Actions intégrées",
+        "Streaming, Suspense et caching avancé",
+        "Déploiement edge sur Vercel en une commande"
+      ],
       "useCases": "Sites SEO-critiques, e-commerce, SaaS, portails marketing"
     }
   },
@@ -484,33 +513,54 @@
     "closingMessage": "Chaque projet est unique. Nous choisissons la technologie backend la plus adaptée à vos contraintes de performance, scalabilité et budget.",
     "nodejs": {
       "description": "Développement backend JavaScript/TypeScript performant et scalable",
-      "features": ["API RESTful et GraphQL", "Microservices avec Express/Fastify", "WebSockets et temps réel", "Authentification JWT", "Intégration base de données (MongoDB, PostgreSQL)", "Gestion des files d'attente (Bull, RabbitMQ)"],
+      "features": [
+        "API RESTful et GraphQL",
+        "Microservices avec Express/Fastify",
+        "WebSockets et temps réel",
+        "Authentification JWT",
+        "Intégration base de données (MongoDB, PostgreSQL)",
+        "Gestion des files d'attente (Bull, RabbitMQ)"
+      ],
       "useCases": "Applications temps réel, APIs performantes, Microservices"
     },
     "springboot": {
       "description": "Framework Java enterprise robuste pour applications critiques",
-      "features": ["Architecture microservices", "Spring Security pour l'authentification", "JPA/Hibernate pour ORM", "Spring Cloud pour systèmes distribués", "Tests unitaires et d'intégration", "Monitoring avec Actuator"],
+      "features": [
+        "Architecture microservices",
+        "Spring Security pour l'authentification",
+        "JPA/Hibernate pour ORM",
+        "Spring Cloud pour systèmes distribués",
+        "Tests unitaires et d'intégration",
+        "Monitoring avec Actuator"
+      ],
       "useCases": "Applications enterprise, Systèmes bancaires, E-commerce complexe"
     },
     "supabase": {
       "description": "Backend-as-a-Service open source avec base de données PostgreSQL",
-      "features": ["Base de données PostgreSQL instantanée", "Authentification intégrée (OAuth, Magic Links)", "API auto-générées (REST, GraphQL)", "Stockage de fichiers", "Functions serverless Edge", "Temps réel avec subscriptions"],
+      "features": [
+        "Base de données PostgreSQL instantanée",
+        "Authentification intégrée (OAuth, Magic Links)",
+        "API auto-générées (REST, GraphQL)",
+        "Stockage de fichiers",
+        "Functions serverless Edge",
+        "Temps réel avec subscriptions"
+      ],
       "useCases": "Prototypes rapides, SaaS, Applications mobile-first"
     }
   },
   "aiSection": {
-    "title": "L'IA au Coeur de Nos Solutions",
-    "subtitle": "Nous intégrons l'intelligence artificielle dans chaque projet pour créer des applications innovantes, intelligentes et tournées vers l'avenir.",
-    "discoverProjects": "Découvrir nos projets IA",
-    "ai": "Intelligence Artificielle",
-    "aiDesc": "Intégration de modèles IA avancés pour automatiser et optimiser vos processus métier.",
-    "closingQuote": "L'avenir appartient à ceux qui comprennent que l'IA n'est pas juste une technologie, mais un partenaire pour innover.",
-    "automation": "Automatisation Intelligente",
-    "automationDesc": "Robots conversationnels et assistants virtuels pour améliorer l'expérience utilisateur.",
-    "predictive": "Analyse Prédictive",
-    "predictiveDesc": "Algorithmes de machine learning pour prédire les tendances et optimiser les décisions.",
-    "innovation": "Innovation Continue",
-    "innovationDesc": "Solutions créatives alimentées par l'IA pour transformer votre vision en réalité."
+    "title": "L'IA dans mes projets",
+    "subtitle": "Je développe des IA pour des problèmes précis : repérer une poule malade sur une image, prévoir une panne, répondre à vos clients à partir de vos documents.",
+    "discoverProjects": "Parler de mon projet IA",
+    "ai": "Vision par ordinateur",
+    "aiDesc": "Des modèles qui analysent photos et vidéos : animaux malades, défauts de fabrication, comptage.",
+    "closingQuote": "Chaque projet IA commence par une question : quelle décision voulez-vous prendre plus vite, ou avec moins d'erreurs ?",
+    "automation": "Assistants et agents",
+    "automationDesc": "Des assistants qui répondent à vos clients ou agissent sur vos outils, comme un Jarvis sur votre ordinateur.",
+    "predictive": "Analyse prédictive",
+    "predictiveDesc": "Des modèles qui prévoient une demande, une panne ou un risque à partir de votre historique.",
+    "innovation": "IA embarquée",
+    "innovationDesc": "Des modèles qui tournent sur un Raspberry Pi ou une carte ESP32, sans internet, au plus près du terrain."
   },
   "dockerSection": {
     "title": "Solutions Docker & DevOps",
@@ -540,7 +590,7 @@
     "cleanCodeMetric3": "Standards ESLint/Prettier",
     "testing": "Tests Rigoureux",
     "testingDesc": "Tests unitaires, d'intégration et end-to-end pour garantir la qualité du code",
-    "testingMetric1": "100% Code Coverage",
+    "testingMetric1": "Couverture mesurée",
     "testingMetric2": "Tests automatisés",
     "testingMetric3": "CI/CD intégré",
     "security": "Sécurité Avancée",
@@ -569,7 +619,7 @@
     "titleHighlight1": "Pointe",
     "title2": "pour un Code",
     "titleHighlight2": "Impeccable",
-    "subtitle": "Je suis développeur expérimenté mais conscient que le domaine du code évolue. Je m'adapte parfaitement avec les outils modernes pour garantir la qualité, la sécurité et la performance de chaque ligne de code.",
+    "subtitle": "L'IA a changé mon métier. Je code avec des agents IA et des outils de revue automatique, et je garde la relecture et les tests à ma charge.",
     "learnMore": "En savoir plus",
     "ctaTitle": "Prêt à bénéficier d'un code de qualité professionnelle ?",
     "startProject": "Démarrer un projet",
@@ -577,30 +627,45 @@
       "name": "CodeRabbit",
       "description": "Assistant IA qui révise automatiquement votre code",
       "tagline": "Révision de code intelligente",
-      "features": ["Révision de code automatique par IA", "Suggestions d'amélioration en temps réel", "Détection des bugs et vulnérabilités", "Optimisation des performances"],
+      "features": [
+        "Révision de code automatique par IA",
+        "Suggestions d'amélioration en temps réel",
+        "Détection des bugs et vulnérabilités",
+        "Optimisation des performances"
+      ],
       "statValue": "95%",
       "statLabel": "Bugs détectés"
     },
     "claude": {
       "name": "Claude Code",
-      "description": "Assistant de développement IA par Anthropic",
+      "description": "Agent de code IA d'Anthropic",
       "tagline": "Développement assisté par IA",
-      "features": ["Génération de code intelligent", "Refactoring et optimisation", "Documentation automatique", "Debugging assisté par IA"],
-      "statValue": "10x",
-      "statLabel": "Plus productif"
+      "features": [
+        "Écriture de code à partir d'une consigne",
+        "Refactoring sur tout le projet",
+        "Documentation et tests générés",
+        "Débogage guidé"
+      ],
+      "statValue": "Agent",
+      "statLabel": "Code relu par moi"
     },
     "sentry": {
       "name": "Sentry",
       "description": "Monitoring en temps réel de vos applications",
       "tagline": "Monitoring & Performance",
-      "features": ["Tracking des erreurs en production", "Monitoring de performance", "Alertes en temps réel", "Analyse des crashs utilisateurs"],
+      "features": [
+        "Tracking des erreurs en production",
+        "Monitoring de performance",
+        "Alertes en temps réel",
+        "Analyse des crashs utilisateurs"
+      ],
       "statValue": "99.9%",
       "statLabel": "Disponibilité"
     }
   },
   "techUsed": {
     "title": "Technologies Utilisées",
-    "subtitle": "Un stack moderne et performant pour créer des applications exceptionnelles",
+    "subtitle": "Les outils que j'utilise pour le web, le mobile et l'IA",
     "frontend": "Frontend",
     "backend": "Backend",
     "mobile": "Mobile",
@@ -613,15 +678,64 @@
     "heroEyebrow": "Machine Learning",
     "heroAnnounce": "Bientôt : la formation TinyML, pour mettre l'IA dans les objets.",
     "heroAnnounceCta": "Être averti",
-    "heroFacts": [{"label": "Niveau", "value": "Débutant complet"}, {"label": "Outil", "value": "Google Colab, dans le navigateur"}, {"label": "Contenu", "value": "6 projets et leur mise en ligne"}, {"label": "Prix", "value": "Gratuit"}],
+    "heroFacts": [
+      {
+        "label": "Niveau",
+        "value": "Débutant complet"
+      },
+      {
+        "label": "Outil",
+        "value": "Google Colab, dans le navigateur"
+      },
+      {
+        "label": "Contenu",
+        "value": "6 projets et leur mise en ligne"
+      },
+      {
+        "label": "Prix",
+        "value": "Gratuit"
+      }
+    ],
     "showcaseTitle": "Ce que vous allez construire.",
     "showcaseInput": "Vous donnez",
     "showcaseOutput": "Votre IA répond",
-    "showcase": [{"project": "Projet 1", "input": "Une photo de votre animal", "output": "Chien", "detail": "97 photos sur 100 bien reconnues"}, {"project": "Projet 2", "input": "CB LIDL 2304 PARIS", "output": "Courses", "detail": "Votre relevé rangé tout seul"}, {"project": "Projet 3", "input": "Œufs, lait, farine, beurre", "output": "Crêpes", "detail": "Il ne manque que le sucre"}],
+    "showcase": [
+      {
+        "project": "Projet 1",
+        "input": "Une photo de votre animal",
+        "output": "Chien",
+        "detail": "97 photos sur 100 bien reconnues"
+      },
+      {
+        "project": "Projet 2",
+        "input": "CB LIDL 2304 PARIS",
+        "output": "Courses",
+        "detail": "Votre relevé rangé tout seul"
+      },
+      {
+        "project": "Projet 3",
+        "input": "Œufs, lait, farine, beurre",
+        "output": "Crêpes",
+        "detail": "Il ne manque que le sucre"
+      }
+    ],
     "tinymlBadge": "Bientôt",
     "tinymlTitle": "TinyML. L'IA qui tient dans la main.",
     "tinymlSubtitle": "Une nouvelle formation pour construire des IA et les intégrer dans des cartes embarquées : microcontrôleurs, capteurs, objets connectés. Elles fonctionnent sans internet, sur une simple pile.",
-    "tinymlPoints": [{"title": "Entendre un mot-clé", "text": "Une carte qui allume une lampe quand vous dites « Lumière », sans jamais envoyer votre voix sur internet."}, {"title": "Reconnaître un geste", "text": "Un accéléromètre qui reconnaît un mouvement de la main pour piloter un objet."}, {"title": "Prévenir une panne", "text": "Un capteur de vibrations qui repère le bruit anormal d'une machine avant qu'elle casse."}],
+    "tinymlPoints": [
+      {
+        "title": "Entendre un mot-clé",
+        "text": "Une carte qui allume une lampe quand vous dites « Lumière », sans jamais envoyer votre voix sur internet."
+      },
+      {
+        "title": "Reconnaître un geste",
+        "text": "Un accéléromètre qui reconnaît un mouvement de la main pour piloter un objet."
+      },
+      {
+        "title": "Prévenir une panne",
+        "text": "Un capteur de vibrations qui repère le bruit anormal d'une machine avant qu'elle casse."
+      }
+    ],
     "tinymlBoards": "Sur des cartes à quelques dizaines d'euros, comme l'ESP32, l'Arduino Nano 33 BLE Sense ou le Raspberry Pi Pico.",
     "tinymlContactText": "La formation est en préparation : le programme, les cartes et les dates ne sont pas encore fixés.",
     "tinymlContactCta": "Me contacter pour la suite",

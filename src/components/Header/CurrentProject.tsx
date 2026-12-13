@@ -2,15 +2,16 @@
 
 import { FaReact } from "react-icons/fa";
 import {
-  SiTypescript,
+  SiPython,
+  SiPytorch,
+  SiOpencv,
+  SiFastapi,
+  SiRaspberrypi,
+  SiExpo,
   SiNextdotjs,
-  SiTailwindcss,
-  SiReactquery,
-  SiNodedotjs,
-  SiVite,
   SiPostgresql,
   SiDocker,
-  SiPrisma
+  SiGooglecolab
 } from "react-icons/si";
 import { HiArrowRight } from "react-icons/hi";
 import { motion } from "framer-motion";
@@ -25,19 +26,19 @@ interface TechItem {
 }
 
 const TECHS: TechItem[] = [
-  { Icon: SiTypescript, name: "TypeScript", color: "#3178C6" },
-  { Icon: FaReact, name: "React", color: "#61DAFB" },
+  { Icon: SiPython, name: "Python", color: "#FFD43B" },
+  { Icon: SiPytorch, name: "PyTorch", color: "#EE4C2C" },
+  { Icon: SiOpencv, name: "OpenCV", color: "#5C9EFF" },
+  { Icon: SiGooglecolab, name: "Colab", color: "#F9AB00" },
+  { Icon: SiRaspberrypi, name: "Raspberry Pi", color: "#E8336D" },
+  { Icon: SiFastapi, name: "FastAPI", color: "#05998B" },
+  { Icon: FaReact, name: "React Native", color: "#61DAFB" },
+  { Icon: SiExpo, name: "Expo", color: "#FFFFFF" },
   { Icon: SiNextdotjs, name: "Next.js", color: "#FFFFFF" },
-  { Icon: SiTailwindcss, name: "Tailwind", color: "#06B6D4" },
-  { Icon: SiReactquery, name: "React Query", color: "#FF4154" },
-  { Icon: SiNodedotjs, name: "Node.js", color: "#3C873A" },
-  { Icon: SiVite, name: "Vite", color: "#646CFF" },
-  { Icon: SiPrisma, name: "Prisma", color: "#A5B4FC" },
   { Icon: SiPostgresql, name: "PostgreSQL", color: "#60A5FA" },
-  { Icon: SiDocker, name: "Docker", color: "#2496ED" },
 ];
 
-const PROGRESS = 80;
+const PROGRESS = 40;
 
 export default function CurrentProject() {
   const { t } = useTranslation();

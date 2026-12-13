@@ -13,7 +13,7 @@ export const formations = [
   {
     icon: FaRobot,
     title: "Coder avec l'IA - Claude Code",
-    text: "Apprenez à coder 10x plus vite avec Claude Code, l'outil IA d'Anthropic. Au programme : les commandes et skills essentiels, le fichier CLAUDE.md pour personnaliser votre assistant, et les standards web 2026 (Next.js 16, React 19, Tailwind v4). Formation courte, dense et 100% pratique.",
+    text: "Construisez une vraie application avec Claude Code, l'agent de code d'Anthropic. Vous apprenez les commandes et les skills essentiels, le fichier CLAUDE.md qui adapte l'agent à votre projet, et la relecture de ce qu'il écrit. Le projet suit les standards web 2026 : Next.js 16, React 19, Tailwind v4.",
     navigateUrl: "/formations/claude-code",
     featured: true,
     price: "Payante"
@@ -21,7 +21,7 @@ export const formations = [
   {
     icon: FaGraduationCap,
     title: "Développement Web Moderne",
-    text: "Apprenez à créer des applications web complètes de A à Z. Au programme : React pour l'interface, TypeScript pour un code robuste, Tailwind CSS pour le design, Supabase pour la base de données et Node.js pour l'API. Vous construirez un vrai projet (e-commerce ou assistant IA) étape par étape.",
+    text: "Apprenez à créer des applications web complètes de A à Z. Au programme : React pour l'interface, TypeScript pour un code robuste, Tailwind CSS pour le design, Supabase pour la base de données et Node.js pour l'API. Vous construisez un vrai projet, une boutique en ligne ou un assistant IA, étape par étape.",
     navigateUrl: "/formations/web-dev",
     price: "Gratuit"
   },
@@ -62,7 +62,7 @@ export const faqData = [
   },
   {
     question: "Quel est le niveau requis ?",
-    answer: "Chaque formation précise son niveau : la formation Web et Mobile partent de zéro (débutant accepté), tandis que le Machine Learning suppose une familiarité avec la logique de programmation. Dans tous les cas, chaque concept est expliqué pas à pas avec des exemples concrets."
+    answer: "Chaque formation précise son niveau : les formations Web, Mobile et Machine Learning partent de zéro. Jarvis demande seulement de savoir installer un logiciel. Claude Code se suit mieux avec quelques bases en programmation. Chaque concept est expliqué pas à pas, avec des exemples concrets."
   },
   {
     question: "Y a-t-il un suivi après la formation ?",
@@ -82,18 +82,18 @@ export const faqData = [
   },
   {
     question: "Y a-t-il des prérequis techniques ?",
-    answer: "Un ordinateur (Windows, Mac ou Linux) avec un accès internet suffit. Les outils nécessaires (VS Code, Node.js, Git) sont gratuits et leur installation est expliquée en détail dans chaque formation."
+    answer: "Un ordinateur (Windows, Mac ou Linux) avec un accès internet suffit. La formation Machine Learning se fait dans le navigateur avec Google Colab, sans rien installer. Pour les autres, les outils (VS Code, Node.js, Git) sont gratuits et leur installation est expliquée dans la formation."
   }
 ];
 
 // Textes de la page
 export const pageTexts = {
   intro: {
-    title: "Nos Formations d'Excellence",
-    subtitle: "Des programmes pratiques et progressifs pour maîtriser les technologies les plus demandées. Apprenez en construisant de vrais projets, avec un accompagnement personnalisé si vous le souhaitez."
+    title: "Formations IA et développement",
+    subtitle: "Créez votre propre assistant vocal, entraînez une IA sur vos données, mettez en ligne une application web ou mobile. Chaque formation repose sur des projets concrets, avec un accompagnement individuel si vous le souhaitez."
   },
   faq: {
-    title: "Questions Fréquentes",
+    title: "Questions fréquentes",
     subtitle: "Tout ce que vous devez savoir avant de commencer"
   }
 };
