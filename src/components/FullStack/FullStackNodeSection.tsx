@@ -18,7 +18,7 @@ const FullStackNodeSection: React.FC<FullStackNodeSectionProps> = ({ id }) => {
     title: 'University Management Dashboard',
     year: '2024',
     description: 'Système de gestion universitaire complet style Google Classroom avec authentification multi-rôles (Admin, Professeur, Étudiant), codes de rejoindre sécurisés et upload média via Cloudinary.',
-    image: '/images/university-dashboard.png',
+    image: '/images/university-dashboard.webp',
     liveUrl: 'https://university-management-dashboard-kappa.vercel.app/',
     githubUrl: '#',
     stats: [

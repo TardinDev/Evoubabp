@@ -20,7 +20,7 @@ const FullStackFlyTaxiSection: React.FC<FullStackFlyTaxiSectionProps> = ({ id })
     title: `${t.fullstackFlyTaxi.titlePart1} ${t.fullstackFlyTaxi.titlePart2}`,
     year: '2026',
     description: t.fullstackFlyTaxi.description,
-    image: '/imagesAppsMobile/flytaxi.png',
+    image: '/imagesAppsMobile/flytaxi.webp',
     liveUrl: 'https://flyandtaxibookingsystemeia.vercel.app/',
     githubUrl: 'https://github.com/TardinDev/Aeroport_Booking_Systeme',
     features: [

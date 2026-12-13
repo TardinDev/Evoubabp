@@ -19,7 +19,7 @@ const FullStackSpringSection: React.FC<FullStackSpringSectionProps> = ({ id }) =
     subtitle: 'Plateforme administrative officielle',
     year: '2026',
     description: t.fullstackSpring.description,
-    image: '/images/declaration-naissance.png',
+    image: '/images/declaration-naissance.webp',
     liveUrl: 'https://declaration-naissance.vercel.app/',
     githubUrl: 'https://github.com/TardinDev/NaissanceDeclaration',
     features: [

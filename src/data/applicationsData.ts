@@ -47,7 +47,7 @@ export const applicationsData: ApplicationsData = {
     {
       title: "Fly & Taxi Booking System IA",
       description: "Plateforme de réservation de vols et de taxis enrichie par l'IA, offrant des recommandations intelligentes et une expérience utilisateur fluide.",
-      image: "/imagesAppsMobile/flytaxi.png",
+      image: "/imagesAppsMobile/flytaxi.webp",
       url: "https://flyandtaxibookingsystemeia.vercel.app/",
       technologies: ["React", "TypeScript", "Tailwind CSS", "Java", "Spring Boot", "PostgreSQL", "Docker"],
       category: "Réservation & IA",
@@ -56,7 +56,7 @@ export const applicationsData: ApplicationsData = {
     {
       title: "Déclaration de Naissance",
       description: "Application web de dématérialisation des déclarations de naissance, permettant aux citoyens de soumettre leurs démarches administratives en ligne de manière sécurisée.",
-      image: "/imagesAppsMobile/declarationNaissance.png",
+      image: "/imagesAppsMobile/declarationNaissance.webp",
       url: "https://declaration-naissance.vercel.app/",
       technologies: ["React", "TypeScript", "Tailwind CSS", "Java", "Spring Boot", "MySQL", "Docker"],
       category: "Administration",

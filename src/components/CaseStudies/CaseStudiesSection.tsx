@@ -58,7 +58,7 @@ const CaseStudiesSection: React.FC<CaseStudiesSectionProps> = ({ id }) => {
       client: t.caseStudies.sport.client,
       category: t.caseStudies.sport.category,
       categoryIcon: <FaMobile />,
-      image: "/imagesAppsMobile/sportchallenge.png",
+      image: "/imagesAppsMobile/sportchallenge.webp",
       challenge: t.caseStudies.sport.challengeDesc,
       solution: t.caseStudies.sport.solutionDesc,
       results: [
