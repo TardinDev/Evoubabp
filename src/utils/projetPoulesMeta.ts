@@ -22,9 +22,9 @@ export function projetPoulesMetadata(lang: 'fr' | 'en'): Metadata {
       title: c.meta.title,
       description: c.meta.description,
       locale: lang === 'fr' ? 'fr_FR' : 'en_US',
-      images: [{ url: '/images/projets/poules/detection-poules.jpg', width: 1600, height: 1067, alt: c.hero.imageAlt }],
+      images: [{ url: '/images/projets/poules/detection-poules.webp', width: 1600, height: 1067, alt: c.hero.imageAlt }],
     },
-    twitter: { card: 'summary_large_image', title: c.meta.title, description: c.meta.description, images: ['/images/projets/poules/detection-poules.jpg'] },
+    twitter: { card: 'summary_large_image', title: c.meta.title, description: c.meta.description, images: ['/images/projets/poules/detection-poules.webp'] },
   }
 }
 
@@ -37,7 +37,7 @@ export function projetPoulesJsonLd(lang: 'fr' | 'en') {
     description: c.meta.description,
     inLanguage: lang,
     url: `${BASE}${PROJET_POULES_PATHS[lang]}`,
-    image: `${BASE}/images/projets/poules/detection-poules.jpg`,
+    image: `${BASE}/images/projets/poules/detection-poules.webp`,
     author: { '@type': 'Person', name: 'Davy Tardin', url: BASE },
     about: ['Computer vision', 'Poultry disease detection', 'Laying hens'],
   }

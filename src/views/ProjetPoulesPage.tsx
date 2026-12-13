@@ -84,7 +84,7 @@ export default function ProjetPoulesPage({ lang }: { lang: Lang }) {
           <figure className="m-0">
             <div className="relative overflow-hidden rounded-[6px] bg-[#2a2238]" style={{ aspectRatio: '1600 / 1067' }}>
               <Image
-                src={`${IMG}/detection-poules.jpg`}
+                src={`${IMG}/detection-poules.webp`}
                 alt={c.hero.imageAlt}
                 fill
                 priority
@@ -143,7 +143,7 @@ export default function ProjetPoulesPage({ lang }: { lang: Lang }) {
               </div>
             </div>
             <div className="relative w-full overflow-hidden rounded-[6px]" style={{ aspectRatio: '3 / 4' }}>
-              <Image src={`${IMG}/poulailler-cages.jpg`} alt={c.problem.imageAlt} fill sizes="(max-width: 768px) 100vw, 460px" className="object-cover" />
+              <Image src={`${IMG}/poulailler-cages.webp`} alt={c.problem.imageAlt} fill sizes="(max-width: 768px) 100vw, 460px" className="object-cover" />
             </div>
           </div>
         </section>
@@ -274,7 +274,7 @@ export default function ProjetPoulesPage({ lang }: { lang: Lang }) {
                         <span>{c.architecture.alert.time}</span>
                       </div>
                       <div className="relative mt-3 overflow-hidden rounded-[8px]" style={{ aspectRatio: '16 / 9' }}>
-                        <Image src={`${IMG}/detection-poules.jpg`} alt="" fill sizes="300px" className="object-cover" style={{ objectPosition: '90% 20%' }} />
+                        <Image src={`${IMG}/detection-poules.webp`} alt="" fill sizes="300px" className="object-cover" style={{ objectPosition: '90% 20%' }} />
                         <div className="absolute" style={{ left: '38%', top: '6%', width: '58%', height: '80%', border: `2px solid ${STATUS.watch}` }} aria-hidden="true" />
                       </div>
                       <p className="text-[15px] font-bold m-0 mt-3 leading-snug">{c.architecture.alert.title}</p>
@@ -305,7 +305,7 @@ export default function ProjetPoulesPage({ lang }: { lang: Lang }) {
         <section className="py-16 sm:py-24">
           <div className={wrap}>
             <div className="relative w-full overflow-hidden rounded-[6px] mb-12" style={{ aspectRatio: '1600 / 720' }}>
-              <Image src={`${IMG}/elevage-pondeuses.jpg`} alt={lang === 'fr' ? 'Poules dans un élevage grillagé' : 'Hens in a wire-fenced farm pen'} fill sizes="(max-width: 1120px) 100vw, 1120px" className="object-cover" />
+              <Image src={`${IMG}/elevage-pondeuses.webp`} alt={lang === 'fr' ? 'Poules dans un élevage grillagé' : 'Hens in a wire-fenced farm pen'} fill sizes="(max-width: 1120px) 100vw, 1120px" className="object-cover" />
             </div>
             <h2 className={h2}>{c.domains.title}</h2>
             <p className={`${lead} mt-4`}>{c.domains.intro}</p>

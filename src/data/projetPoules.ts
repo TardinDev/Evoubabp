@@ -26,11 +26,11 @@ const DETECTIONS = (normal: string, watch: string): Detection[] => [
 ]
 
 export const PHOTO_CREDITS = [
-  { file: `${IMG}/detection-poules.jpg`, title: 'Poultry birds', author: 'Marvellousdurowaiye', url: 'https://commons.wikimedia.org/wiki/File:Poultry_birds.jpg' },
-  { file: `${IMG}/poulailler-cages.jpg`, title: 'Layers in a poultry house in Sebele', author: 'Chandapiwa Malema', url: 'https://commons.wikimedia.org/wiki/File:Layers_in_a_poultry_house_in_Sebele.jpg' },
-  { file: `${IMG}/poule-malade.jpg`, title: 'A sick standing chicken', author: 'Ibrahim Achiri', url: 'https://commons.wikimedia.org/wiki/File:A_sick_standing_chicken.jpg' },
-  { file: `${IMG}/fientes-litiere.jpg`, title: 'Chicken droppings', author: 'Chandapiwa Malema', url: 'https://commons.wikimedia.org/wiki/File:Chicken_droppings.jpg' },
-  { file: `${IMG}/elevage-pondeuses.jpg`, title: 'Off layers at the farm', author: 'CharlesPoterai', url: 'https://commons.wikimedia.org/wiki/File:Off_layers_at_the_farm.jpg' },
+  { file: `${IMG}/detection-poules.webp`, title: 'Poultry birds', author: 'Marvellousdurowaiye', url: 'https://commons.wikimedia.org/wiki/File:Poultry_birds.jpg' },
+  { file: `${IMG}/poulailler-cages.webp`, title: 'Layers in a poultry house in Sebele', author: 'Chandapiwa Malema', url: 'https://commons.wikimedia.org/wiki/File:Layers_in_a_poultry_house_in_Sebele.jpg' },
+  { file: `${IMG}/poule-malade.webp`, title: 'A sick standing chicken', author: 'Ibrahim Achiri', url: 'https://commons.wikimedia.org/wiki/File:A_sick_standing_chicken.jpg' },
+  { file: `${IMG}/fientes-litiere.webp`, title: 'Chicken droppings', author: 'Chandapiwa Malema', url: 'https://commons.wikimedia.org/wiki/File:Chicken_droppings.jpg' },
+  { file: `${IMG}/elevage-pondeuses.webp`, title: 'Off layers at the farm', author: 'CharlesPoterai', url: 'https://commons.wikimedia.org/wiki/File:Off_layers_at_the_farm.jpg' },
 ]
 
 const fr = {
@@ -70,7 +70,7 @@ const fr = {
       {
         title: 'La posture',
         text: "Une poule malade se tient souvent en boule, plumes ébouriffées, ailes tombantes, tête rentrée ou yeux fermés. Le modèle classe la posture de chaque poule détectée : normale ou suspecte.",
-        image: `${IMG}/poule-malade.jpg`,
+        image: `${IMG}/poule-malade.webp`,
         imageAlt: 'Poule malade debout, plumes gonflées et queue basse, à l’écart',
       },
       {
@@ -80,7 +80,7 @@ const fr = {
       {
         title: 'Les fientes',
         text: "Une caméra filme les tapis ou la litière sous les poules. Un second modèle classe l'aspect des fientes. Leur couleur et leur consistance comptent parmi les premiers signes d'un problème digestif ou infectieux.",
-        image: `${IMG}/fientes-litiere.jpg`,
+        image: `${IMG}/fientes-litiere.webp`,
         imageAlt: 'Litière de poulailler couverte de fientes',
       },
     ],
@@ -239,7 +239,7 @@ const en: ProjetPoulesContent = {
       {
         title: 'Posture',
         text: 'A sick hen often hunches up with ruffled feathers, drooping wings, head tucked in or eyes closed. The model classifies the posture of every detected hen: normal or suspicious.',
-        image: `${IMG}/poule-malade.jpg`,
+        image: `${IMG}/poule-malade.webp`,
         imageAlt: 'Sick hen standing apart, feathers puffed up and tail down',
       },
       {
@@ -249,7 +249,7 @@ const en: ProjetPoulesContent = {
       {
         title: 'Droppings',
         text: 'A camera films the manure belts or litter under the hens. A second model classifies how the droppings look. Colour and consistency are among the earliest signs of a digestive or infectious problem.',
-        image: `${IMG}/fientes-litiere.jpg`,
+        image: `${IMG}/fientes-litiere.webp`,
         imageAlt: 'Hen house litter covered with droppings',
       },
     ],

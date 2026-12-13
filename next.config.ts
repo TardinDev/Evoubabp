@@ -22,6 +22,9 @@ const nextConfig: NextConfig = {
     ],
   },
   images: {
+    // Quota d'optimisation d'images Vercel épuisé (réponse 402) : les images sont servies telles quelles,
+    // déjà compressées en WebP dans public/.
+    unoptimized: true,
     formats: ['image/avif', 'image/webp'],
     minimumCacheTTL: 60 * 60 * 24 * 30,
     deviceSizes: [360, 640, 750, 828, 1080, 1200, 1920],
