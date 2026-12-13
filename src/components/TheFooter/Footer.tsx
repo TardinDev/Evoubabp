@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useChatBot } from "../../contexts/ChatBotContext";
 import { useTranslation } from '../../hooks/useTranslation';
-import { FaComments, FaEnvelope, FaPhone, FaGlobe } from "react-icons/fa";
+import { FaComments, FaEnvelope, FaGlobe } from "react-icons/fa";
 import { CookieSettingsLink } from '../Analytics/CookieConsent';
 
 export default function Footer() {
@@ -114,12 +114,6 @@ export default function Footer() {
                   <span className="flex items-center justify-center text-[#cbd5e1]"><FaEnvelope size={14} /></span>
                   <a href="mailto:tardindavy@gmail.com" className="text-[#cbd5e1] no-underline transition-colors duration-300 hover:text-blue-500">
                     tardindavy@gmail.com
-                  </a>
-                </div>
-                <div className="flex items-center gap-2 text-[#cbd5e1]">
-                  <span className="flex items-center justify-center text-[#cbd5e1]"><FaPhone size={14} /></span>
-                  <a href="https://wa.me/33766450771" target="_blank" rel="noopener noreferrer" className="text-[#cbd5e1] no-underline transition-colors duration-300 hover:text-blue-500">
-                    WhatsApp
                   </a>
                 </div>
                 <div className="flex items-center gap-2 text-[#cbd5e1]">

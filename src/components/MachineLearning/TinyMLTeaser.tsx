@@ -132,9 +132,7 @@ export default function TinyMLTeaser() {
         <p className="text-[17px] leading-[1.5] text-[#A1A1A6] mt-6 mb-0">
           {ml.tinymlContactText}{' '}
           <a
-            href="https://wa.me/33766450771?text=Bonjour%20Davy%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20la%20formation%20TinyML."
-            target="_blank"
-            rel="noopener noreferrer"
+            href="mailto:tardindavy@gmail.com?subject=Bonjour%20Davy%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20la%20formation%20TinyML."
             className="text-white font-semibold underline underline-offset-4 hover:no-underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
           >
             {ml.tinymlContactCta}

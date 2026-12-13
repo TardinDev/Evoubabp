@@ -11,7 +11,6 @@ import {
   FaMapMarkerAlt,
   FaLinkedin,
   FaGithub,
-  FaWhatsapp,
   FaCheckCircle,
   FaExclamationCircle
 } from "react-icons/fa";
@@ -102,7 +101,6 @@ const ContactSection: React.FC<ContactSectionProps> = ({ id }) => {
   const socialPlatformColors: Record<string, { bg: string; border: string }> = {
     linkedin: { bg: '#0a66c2', border: '#0a66c2' },
     github: { bg: '#333', border: '#333' },
-    whatsapp: { bg: '#25d366', border: '#25d366' },
   };
 
   return (
@@ -214,45 +212,6 @@ const ContactSection: React.FC<ContactSectionProps> = ({ id }) => {
                   </div>
                 </div>
 
-                {/* WhatsApp Card */}
-                <div
-                  className="flex items-start gap-4 p-6 rounded-2xl transition-all duration-300 hover:translate-x-2"
-                  style={{
-                    background: 'rgba(255, 255, 255, 0.05)',
-                    border: '1px solid rgba(255, 255, 255, 0.1)',
-                  }}
-                  onMouseEnter={(e) => {
-                    e.currentTarget.style.background = 'rgba(255, 255, 255, 0.08)';
-                    e.currentTarget.style.borderColor = 'rgba(255, 215, 0, 0.3)';
-                  }}
-                  onMouseLeave={(e) => {
-                    e.currentTarget.style.background = 'rgba(255, 255, 255, 0.05)';
-                    e.currentTarget.style.borderColor = 'rgba(255, 255, 255, 0.1)';
-                  }}
-                >
-                  <div
-                    className="w-12 h-12 flex items-center justify-center rounded-xl text-[#ffd700] text-xl"
-                    style={{
-                      background: 'rgba(255, 215, 0, 0.2)',
-                    }}
-                  >
-                    <FaWhatsapp />
-                  </div>
-                  <div className="flex-1">
-                    <span className="block text-[0.8rem] text-white/50 mb-1">
-                      {t.contact.whatsapp}
-                    </span>
-                    <a
-                      href="https://wa.me/33766450771"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-[1.1rem] text-white no-underline transition-colors duration-300 hover:text-[#ffd700]"
-                    >
-                      {t.contact.chatWithMe}
-                    </a>
-                  </div>
-                </div>
-
                 {/* Location Card */}
                 <div
                   className="flex items-start gap-4 p-6 rounded-2xl transition-all duration-300 hover:translate-x-2"
@@ -295,8 +254,7 @@ const ContactSection: React.FC<ContactSectionProps> = ({ id }) => {
                   {[
                     { href: "https://www.linkedin.com/in/davy-tardin-11a7a1159/", platform: "linkedin", icon: <FaLinkedin /> },
                     { href: "https://github.com/TardinDev", platform: "github", icon: <FaGithub /> },
-                    { href: "https://wa.me/33766450771", platform: "whatsapp", icon: <FaWhatsapp /> },
-                  ].map((social) => (
+                                  ].map((social) => (
                     <a
                       key={social.platform}
                       href={social.href}

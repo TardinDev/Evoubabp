@@ -2,7 +2,7 @@
 
 import { IoIosMail } from "react-icons/io";
 import { BiMenuAltRight } from "react-icons/bi";
-import { FaWhatsapp } from "react-icons/fa";
+import { FaEnvelope } from "react-icons/fa";
 import { motion } from 'framer-motion';
 import { headerVariants } from "../../utils/motion";
 import { useState, useCallback } from "react";
@@ -172,14 +172,12 @@ const Header = () => {
             variants={subHeaderItem}
             whileHover={{ scale: 1.08, y: -2 }}
             whileTap={{ scale: 0.95 }}
-            href="https://wa.me/33766450771"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center gap-1 sm:gap-1.5 px-2 sm:px-3 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold border-2 border-[#25D366] text-white bg-[#25D366]/90 backdrop-blur-sm hover:bg-[#25D366] no-underline shadow-sm sm:shadow-md hover:shadow-lg whitespace-nowrap"
-            aria-label="Contact via WhatsApp"
+            href="mailto:tardindavy@gmail.com"
+            className="flex items-center gap-1 sm:gap-1.5 px-2 sm:px-3 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold border-2 border-[#4b0082] text-white bg-[#4b0082] hover:bg-[#3a0066] no-underline shadow-sm sm:shadow-md hover:shadow-lg whitespace-nowrap"
+            aria-label="Contact par email"
           >
-            <FaWhatsapp className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
-            <span className="hidden sm:inline">WhatsApp</span>
+            <FaEnvelope className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
+            <span className="hidden sm:inline">Email</span>
           </motion.a>
           <motion.button
             variants={subHeaderItem}

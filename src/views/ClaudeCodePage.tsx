@@ -130,7 +130,7 @@ const format = [
   "Formation dispensée personnellement par Davy Tardin",
   "Individuelle ou en petit groupe, places limitées",
   "En visio ou en présentiel à Paris",
-  "Support WhatsApp après la formation",
+  "Support par email après la formation",
   "Tarif sur devis selon vos besoins",
 ];
 

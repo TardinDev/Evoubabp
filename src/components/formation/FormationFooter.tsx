@@ -16,14 +16,6 @@ export default function FormationFooter() {
             <a href="mailto:tardindavy@gmail.com" className={linkClass}>
               tardindavy@gmail.com
             </a>
-            <a
-              href="https://wa.me/33766450771"
-              target="_blank"
-              rel="noopener noreferrer"
-              className={linkClass}
-            >
-              WhatsApp
-            </a>
             <span className="py-1.5 text-white/75">Paris, France</span>
           </div>
         </div>

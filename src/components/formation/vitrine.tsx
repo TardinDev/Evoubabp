@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { FaWhatsapp } from "react-icons/fa";
+import { FaEnvelope } from "react-icons/fa";
 import { IoIosMail } from "react-icons/io";
 
 // Blocs communs aux pages de vente des formations sur devis (Jarvis, Claude Code),
@@ -172,13 +172,11 @@ export function ContactFormation({ formation, texte }: { formation: string; text
 
           <div className="flex flex-col sm:flex-row gap-3">
             <a
-              href={`https://wa.me/33766450771?text=${message}`}
-              target="_blank"
-              rel="noopener noreferrer"
+              href={`mailto:tardindavy@gmail.com?subject=${message}`}
               className={`inline-flex items-center justify-center gap-3 px-7 py-4 bg-[#128C4A] hover:bg-[#0e733c] text-white text-sm font-semibold no-underline whitespace-nowrap transition-colors duration-300 ${focusRing} focus-visible:outline-white`}
             >
-              <FaWhatsapp aria-hidden="true" size={20} />
-              Me contacter sur WhatsApp
+              <FaEnvelope aria-hidden="true" size={20} />
+              Me contacter par email
             </a>
             <a
               href={`mailto:tardindavy@gmail.com?subject=${sujet}`}

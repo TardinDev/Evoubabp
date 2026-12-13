@@ -1,7 +1,6 @@
 'use client'
 
-import { FaWhatsapp } from "react-icons/fa";
-import { IoIosMail } from "react-icons/io";
+import { FaEnvelope } from "react-icons/fa";
 
 // Import groupe de tous les composants formation
 import {
@@ -113,20 +112,11 @@ export default function FormationPage() {
 
               <div className="flex flex-col gap-3">
                 <a
-                  href="https://wa.me/33766450771?text=Bonjour%20Davy%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20un%20suivi%20personnalis%C3%A9%20pour%20ma%20formation."
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={`inline-flex items-center justify-center gap-3 px-7 py-4 bg-[#25D366] hover:bg-[#1da851] text-[#0a0a0a] text-sm font-semibold no-underline transition-colors duration-300 ${focusRing}`}
+                  href="mailto:tardindavy@gmail.com?subject=Bonjour%20Davy%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20un%20suivi%20personnalis%C3%A9%20pour%20ma%20formation."
+                  className={`inline-flex items-center justify-center gap-3 px-7 py-4 bg-white hover:bg-[#ede7f6] text-[#0a0a0a] text-sm font-semibold no-underline transition-colors duration-300 ${focusRing}`}
                 >
-                  <FaWhatsapp aria-hidden="true" size={20} />
-                  Contacter via WhatsApp
-                </a>
-                <a
-                  href="mailto:tardindavy@gmail.com?subject=Suivi%20personnalis%C3%A9%20-%20Formation%20Evoubabp"
-                  className={`inline-flex items-center justify-center gap-3 px-7 py-4 border border-white/40 hover:bg-white hover:text-[#0a0a0a] text-white text-sm font-semibold no-underline transition-colors duration-300 ${focusRing}`}
-                >
-                  <IoIosMail aria-hidden="true" size={20} />
-                  Envoyer un email
+                  <FaEnvelope aria-hidden="true" size={20} />
+                  Écrire par email
                 </a>
               </div>
             </div>

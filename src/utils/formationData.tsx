@@ -66,7 +66,7 @@ export const faqData = [
   },
   {
     question: "Y a-t-il un suivi après la formation ?",
-    answer: "Oui ! Vous bénéficiez d'un accès à vie au contenu et aux mises à jour. Pour aller plus loin, vous pouvez demander un suivi personnalisé : code review, aide sur vos blocages et sessions de mentorat en visio. Contactez-nous via WhatsApp pour en discuter."
+    answer: "Oui ! Vous bénéficiez d'un accès à vie au contenu et aux mises à jour. Pour aller plus loin, vous pouvez demander un suivi personnalisé : code review, aide sur vos blocages et sessions de mentorat en visio. Écrivez à tardindavy@gmail.com pour en discuter."
   },
   {
     question: "Les formations sont-elles en présentiel ?",
@@ -74,7 +74,7 @@ export const faqData = [
   },
   {
     question: "Comment fonctionne le suivi personnalisé ?",
-    answer: "Écrivez à Davy à tardindavy@gmail.com ou sur WhatsApp. Ensemble, vous définissez vos objectifs, votre planning et le format qui vous convient : code review hebdomadaire, sessions de mentorat en visio, ou aide ponctuelle sur vos projets."
+    answer: "Écrivez à Davy à tardindavy@gmail.com. Ensemble, vous définissez vos objectifs, votre planning et le format qui vous convient : code review hebdomadaire, sessions de mentorat en visio, ou aide ponctuelle sur vos projets."
   },
   {
     question: "Est-ce que le code source est fourni ?",

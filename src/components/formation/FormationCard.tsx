@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { FaWhatsapp } from "react-icons/fa";
+import { FaEnvelope } from "react-icons/fa";
 import { HiArrowRight } from "react-icons/hi";
 import { FormationCardProps } from '../../shared/types';
 
@@ -70,13 +70,11 @@ export default function FormationCard({ icon: Icon, title, text, countdown, navi
     <article className={`${cell} flex flex-col p-7 md:p-9`}>
       {body}
       <a
-        href={`https://wa.me/33766450771?text=${encodeURIComponent(`Bonjour Davy, je suis intéressé(e) par : ${title}.`)}`}
-        target="_blank"
-        rel="noopener noreferrer"
+        href={`mailto:tardindavy@gmail.com?subject=${encodeURIComponent(`Bonjour Davy, je suis intéressé(e) par : ${title}.`)}`}
         className="mt-auto self-start inline-flex items-center gap-2 py-2 text-sm font-semibold text-black/80 hover:text-[#4b0082] underline underline-offset-4 transition-colors duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4b0082]"
       >
-        <FaWhatsapp aria-hidden="true" className="text-lg text-[#25D366]" />
-        Me contacter sur WhatsApp
+        <FaEnvelope aria-hidden="true" className="text-lg text-[#4b0082]" />
+        Me contacter par email
       </a>
     </article>
   );

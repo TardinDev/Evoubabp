@@ -1,6 +1,6 @@
 'use client'
 
-import { FaWhatsapp, FaCheckCircle } from "react-icons/fa";
+import { FaEnvelope, FaCheckCircle } from "react-icons/fa";
 import { IoIosMail } from "react-icons/io";
 
 const avantages = [
@@ -41,13 +41,11 @@ export default function ContactCTA() {
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <a
-              href="https://wa.me/33766450771?text=Bonjour%20Davy%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20un%20suivi%20personnalis%C3%A9%20pour%20ma%20formation."
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center gap-3 px-8 py-4 rounded-full text-base font-bold bg-[#25D366] text-white no-underline transition-all duration-300 hover:bg-[#1da851] hover:scale-105 shadow-lg hover:shadow-xl"
+              href="mailto:tardindavy@gmail.com?subject=Bonjour%20Davy%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20un%20suivi%20personnalis%C3%A9%20pour%20ma%20formation."
+              className="flex items-center gap-3 px-8 py-4 rounded-full text-base font-bold bg-[#4b0082] text-white no-underline transition-all duration-300 hover:bg-[#1da851] hover:scale-105 shadow-lg hover:shadow-xl"
             >
-              <FaWhatsapp size={22} />
-              Contacter via WhatsApp
+              <FaEnvelope size={22} />
+              Écrire par email
             </a>
             <a
               href="mailto:tardindavy@gmail.com?subject=Suivi%20personnalis%C3%A9%20-%20Formation%20Evoubabp"

@@ -1,4 +1,4 @@
-import { FaWhatsapp } from "react-icons/fa";
+import { FaEnvelope } from "react-icons/fa";
 import { IoIosMail } from "react-icons/io";
 import type { Etape } from "@/data/ml/types";
 import { AP, body, containerWide, h2, lead } from "./appleStyle";
@@ -62,13 +62,11 @@ export function Contact({ sujet }: { sujet: string }) {
           </p>
           <div className="flex flex-col sm:flex-row justify-center gap-4">
             <a
-              href={`https://wa.me/33766450771?text=${message}`}
-              target="_blank"
-              rel="noopener noreferrer"
+              href={`mailto:tardindavy@gmail.com?subject=${message}`}
               className="inline-flex items-center justify-center gap-2.5 rounded-full px-6 py-3 text-[17px] no-underline text-white bg-[#128C4A] hover:bg-[#0e733c] transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
             >
-              <FaWhatsapp aria-hidden="true" size={18} />
-              Me contacter sur WhatsApp
+              <FaEnvelope aria-hidden="true" size={18} />
+              Me contacter par email
             </a>
             <a
               href="mailto:tardindavy@gmail.com?subject=Formation%20Machine%20Learning%20-%20Question"

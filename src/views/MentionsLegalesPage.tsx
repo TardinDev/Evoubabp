@@ -2,7 +2,7 @@
 
 import { motion } from 'framer-motion';
 import Link from 'next/link';
-import { FaArrowLeft, FaBuilding, FaServer, FaEnvelope, FaPhone } from 'react-icons/fa';
+import { FaArrowLeft, FaBuilding, FaServer, FaEnvelope } from 'react-icons/fa';
 
 export default function MentionsLegalesPage() {
   return (
@@ -62,8 +62,7 @@ export default function MentionsLegalesPage() {
                 <p className="mb-2 last:mb-0"><strong>Statut :</strong> Auto-entrepreneur</p>
                 <p className="mb-2 last:mb-0"><strong>Responsable de publication :</strong> Davy Tardin</p>
                 <p className="mb-2 last:mb-0"><strong>Adresse :</strong> France</p>
-                <p className="mb-2 last:mb-0"><strong>Email :</strong> tardindavy@gmail.com</p>
-                <p className="!mb-0"><strong>Téléphone :</strong> +33 7 66 45 07 71</p>
+                <p className="!mb-0"><strong>Email :</strong> tardindavy@gmail.com</p>
               </div>
             </div>
           </section>
@@ -189,15 +188,6 @@ export default function MentionsLegalesPage() {
                   style={{ background: '#3b82f6' }}
                 >
                   <FaEnvelope /> tardindavy@gmail.com
-                </a>
-                <a
-                  href="https://wa.me/33766450771"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 py-3 px-6 text-white no-underline rounded-lg font-medium transition-all duration-300 ease-in-out hover:-translate-y-0.5 hover:shadow-[0_8px_20px_rgba(59,130,246,0.3)]"
-                  style={{ background: '#3b82f6' }}
-                >
-                  <FaPhone /> WhatsApp
                 </a>
               </div>
             </div>

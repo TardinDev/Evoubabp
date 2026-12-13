@@ -4,7 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import Image from 'next/image';
 import { fadeIn, staggerContainer } from "../../utils/motion";
 import { FaYoutube } from "react-icons/fa";
-import { IoLogoWhatsapp } from "react-icons/io";
+import { IoIosMail } from "react-icons/io";
 import { IoLogoVercel } from "react-icons/io5";
 const tardinimage = '/images/tardin.png'
 const cv = '/documents/CV_Davy_Tardin_O_Emvo2026.pdf'
@@ -128,8 +128,8 @@ export default function UnderHeader() {
             </div>
             {/* iconsContact */}
             <div className="flex gap-4 mt-2 [&>svg]:transition-transform [&>svg]:duration-300 [&>svg]:ease-in-out hover:[&>svg]:scale-[1.2]">
-              <a href="https://wa.me/33766450771" target="_blank" rel="noopener noreferrer" aria-label="Me contacter sur WhatsApp" className="rounded-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4b0082]">
-                <IoLogoWhatsapp aria-hidden color="green" className="w-9 h-9 sm:w-[44px] sm:h-[44px] transition-transform duration-300 ease-in-out hover:scale-[1.2]" />
+              <a href="mailto:tardindavy@gmail.com" aria-label="Me contacter par email" className="rounded-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4b0082]">
+                <IoIosMail aria-hidden color="#4b0082" className="w-9 h-9 sm:w-[44px] sm:h-[44px] transition-transform duration-300 ease-in-out hover:scale-[1.2]" />
               </a>
               <a href="https://www.youtube.com/@tardindavy" target="_blank" rel="noopener noreferrer" aria-label="Ma chaîne YouTube" className="rounded-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4b0082]">
                 <FaYoutube aria-hidden color="red" className="w-9 h-9 sm:w-[44px] sm:h-[44px] transition-transform duration-300 ease-in-out hover:scale-[1.2]" />
