@@ -872,5 +872,36 @@
     "ctaTitle": "Prêt à créer votre première IA ?",
     "ctaSubtitle": "Gratuit, sans prérequis, rien à installer.",
     "ctaButton": "Commencer la formation"
+  },
+  "faq": {
+    "badge": "Questions fréquentes",
+    "title": "Travailler avec moi sur un projet d'IA",
+    "subtitle": "Les questions que me posent le plus souvent les entreprises au Gabon, en Côte d'Ivoire, au Canada et aux États-Unis.",
+    "items": [
+      {
+        "q": "Travaillez-vous avec des entreprises au Gabon et en Côte d'Ivoire ?",
+        "a": "Oui. Je travaille à distance, en français, avec des entreprises et des porteurs de projets au Gabon, en Côte d'Ivoire et dans toute l'Afrique francophone. Je connais les contraintes locales : connexion internet instable, paiement par Mobile Money (Airtel Money, Orange Money, MTN MoMo, Wave), utilisateurs surtout sur mobile. Je conçois des applications et des IA qui fonctionnent dans ces conditions, y compris hors ligne."
+      },
+      {
+        "q": "Et au Canada ou aux États-Unis ?",
+        "a": "Oui, à distance, en français ou en anglais. Pour le Québec et le Canada francophone, tout le projet se déroule en français. Les réunions se calent sur votre fuseau horaire, en visio."
+      },
+      {
+        "q": "Quel type d'IA pouvez-vous développer ?",
+        "a": "Des IA entraînées sur vos données pour un problème précis : reconnaître une maladie ou un défaut sur une photo (vision par ordinateur), prévoir une demande ou une panne, détecter une transaction anormale, ou répondre à vos clients à partir de vos documents. Mon projet actuel détecte les poules malades dans les élevages de pondeuses."
+      },
+      {
+        "q": "Faut-il beaucoup de données pour créer une IA ?",
+        "a": "Moins qu'on le croit. On part souvent d'un modèle déjà entraîné qu'on adapte avec quelques centaines d'exemples tirés de votre activité. Je vérifie vos données au début du projet et je vous dis franchement si elles suffisent avant d'écrire du code."
+      },
+      {
+        "q": "Combien coûte une IA ou une application sur mesure ?",
+        "a": "Le prix dépend du problème, des données disponibles et de l'endroit où l'IA doit tourner : téléphone, serveur ou boîtier sur le terrain. Décrivez votre projet dans le formulaire de contact ou sur WhatsApp, et je vous envoie une estimation après un premier échange."
+      },
+      {
+        "q": "Comment se déroule un projet ?",
+        "a": "Quatre étapes : cadrage du problème et des données, prototype de l'IA mesuré sur des données réelles, construction de l'application autour du modèle, puis mise en production avec un suivi de la précision. Vous voyez des résultats chiffrés dès le prototype, avant d'investir dans le produit complet."
+      }
+    ]
   }
 }

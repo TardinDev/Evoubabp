@@ -1,0 +1,39 @@
+# Evoubap · Davy Tardin, développeur IA, web et mobile
+
+> Davy Tardin est développeur freelance. Il crée des IA sur mesure (vision par ordinateur, prédiction, détection d'anomalies, assistants), des applications web et des applications mobiles, et propose des formations en IA. Il travaille à distance, en français et en anglais, pour des clients au Gabon, en Côte d'Ivoire, au Canada, aux États-Unis et en France.
+
+## Services
+
+- Développement d'IA sur mesure : modèles entraînés sur les données du client, intégrés dans une application, un site ou un boîtier sur le terrain (Raspberry Pi, ESP32).
+- Applications web et SaaS : Next.js, React, Node.js, Spring Boot, PostgreSQL, Supabase.
+- Applications mobiles iOS et Android : React Native et Expo, IA embarquée, fonctionnement hors ligne.
+- Intégration de paiements : Stripe, PayPal, Mobile Money (Airtel Money, Orange Money, MTN MoMo, Wave).
+- Formations IA et développement.
+
+## Projet en cours
+
+- IA de détection des poules malades dans les élevages de poules pondeuses : des caméras filment le poulailler, un modèle de vision analyse la posture, l'activité et l'apparence des poules, et l'éleveur reçoit une alerte sur son téléphone.
+
+## Méthode
+
+1. Cadrage du problème et audit des données.
+2. Prototype de l'IA, mesuré sur des données qu'elle n'a jamais vues.
+3. Construction de l'application autour du modèle, avec des agents de code (Claude Code) et une relecture humaine de chaque modification.
+4. Mise en production, tests automatisés et suivi de la précision du modèle.
+
+## Pages principales
+
+- [Accueil](https://evoubap.com/): services, projet en cours, méthode, FAQ et contact
+- [Formations](https://evoubap.com/formations): catalogue des formations
+- [Formation Jarvis](https://evoubap.com/formations/jarvis): créer son assistant vocal local sur PC ou Mac
+- [Formation Claude Code](https://evoubap.com/formations/claude-code): construire une application avec un agent de code IA
+- [Formation Machine Learning](https://evoubap.com/formations/machine-learning): six projets guidés pour débutants, dans Google Colab
+- [Comprendre le machine learning](https://evoubap.com/machine-learning): explication du machine learning et démo de descente de gradient
+- [Blog](https://evoubap.com/blog)
+
+## Contact
+
+- Email : tardindavy@gmail.com
+- WhatsApp : +33 7 66 45 07 71
+- LinkedIn : https://www.linkedin.com/in/davy-tardin-11a7a1159/
+- GitHub : https://github.com/TardinDev

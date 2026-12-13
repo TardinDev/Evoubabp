@@ -1,40 +1,72 @@
 'use client'
 
-import { createContext, useContext, useState, useEffect, ReactNode } from 'react';
+import { createContext, useContext, useState, useEffect, useCallback, ReactNode } from 'react';
+import { useRouter } from 'next/navigation';
 
 export type Language = 'fr' | 'en';
+
+const STORAGE_KEY = 'evoubap-lang';
+
+// Pages qui existent dans les deux langues, chacune avec sa propre URL.
+const HOME_PATHS: Record<Language, string> = { fr: '/', en: '/en' };
 
 interface LanguageContextType {
   language: Language;
   setLanguage: (lang: Language) => void;
   toggleLanguage: () => void;
+  /** Lien vers l'accueil dans la langue courante, avec une ancre éventuelle. */
+  homeHref: (hash?: string) => string;
 }
 
 const LanguageContext = createContext<LanguageContextType | undefined>(undefined);
 
-export const LanguageProvider = ({ children }: { children: ReactNode }) => {
-  const [language, setLanguageState] = useState<Language>('fr');
+interface LanguageProviderProps {
+  children: ReactNode;
+  /**
+   * Langue imposée par l'URL (accueil `/` ou `/en`). Changer de langue change
+   * alors d'URL, pour que Google indexe chaque version séparément.
+   * Sans cette prop, la langue vient du choix enregistré dans le navigateur.
+   */
+  urlLanguage?: Language;
+}
+
+export const LanguageProvider = ({ children, urlLanguage }: LanguageProviderProps) => {
+  const router = useRouter();
+  const [language, setLanguageState] = useState<Language>(urlLanguage ?? 'fr');
 
   useEffect(() => {
-    const stored = localStorage.getItem('evoubap-lang');
+    if (urlLanguage) {
+      document.documentElement.lang = urlLanguage;
+      return;
+    }
+    const stored = localStorage.getItem(STORAGE_KEY);
     if (stored === 'en' || stored === 'fr') {
       setLanguageState(stored);
       document.documentElement.lang = stored;
     }
-  }, []);
+  }, [urlLanguage]);
 
-  const setLanguage = (lang: Language) => {
+  const setLanguage = useCallback((lang: Language) => {
+    localStorage.setItem(STORAGE_KEY, lang);
+    if (urlLanguage) {
+      if (lang !== urlLanguage) router.push(HOME_PATHS[lang]);
+      return;
+    }
     setLanguageState(lang);
-    localStorage.setItem('evoubap-lang', lang);
     document.documentElement.lang = lang;
-  };
+  }, [router, urlLanguage]);
 
-  const toggleLanguage = () => {
+  const toggleLanguage = useCallback(() => {
     setLanguage(language === 'fr' ? 'en' : 'fr');
-  };
+  }, [language, setLanguage]);
+
+  const homeHref = useCallback((hash?: string) => {
+    const base = HOME_PATHS[urlLanguage ?? language];
+    return hash ? `${base}#${hash}` : base;
+  }, [urlLanguage, language]);
 
   return (
-    <LanguageContext.Provider value={{ language, setLanguage, toggleLanguage }}>
+    <LanguageContext.Provider value={{ language, setLanguage, toggleLanguage, homeHref }}>
       {children}
     </LanguageContext.Provider>
   );

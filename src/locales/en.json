@@ -872,5 +872,36 @@
     "ctaTitle": "Ready to build your first AI?",
     "ctaSubtitle": "Free, no prerequisites, nothing to install.",
     "ctaButton": "Start the course"
+  },
+  "faq": {
+    "badge": "FAQ",
+    "title": "Working with me on an AI project",
+    "subtitle": "The questions businesses in Gabon, Côte d'Ivoire, Canada and the United States ask me most often.",
+    "items": [
+      {
+        "q": "Do you work with businesses in Gabon and Côte d'Ivoire?",
+        "a": "Yes. I work remotely, in French, with businesses and founders in Gabon, Côte d'Ivoire and across French-speaking Africa. I know the local constraints: unstable internet, Mobile Money payments (Airtel Money, Orange Money, MTN MoMo, Wave), users who are mostly on mobile. I build apps and AI that work in those conditions, offline included."
+      },
+      {
+        "q": "What about Canada or the United States?",
+        "a": "Yes, remotely, in English or French. Meetings happen over video, scheduled in your time zone."
+      },
+      {
+        "q": "What kind of AI can you build?",
+        "a": "AI trained on your data for one specific problem: spotting a disease or a defect in a photo (computer vision), forecasting demand or a breakdown, flagging an unusual transaction, or answering your customers from your documents. My current project detects sick hens in egg-laying farms."
+      },
+      {
+        "q": "Do I need a lot of data to build an AI?",
+        "a": "Less than you think. We often start from a pre-trained model and adapt it with a few hundred examples from your business. I check your data at the start and tell you plainly whether it is enough before writing any code."
+      },
+      {
+        "q": "How much does a custom AI or app cost?",
+        "a": "It depends on the problem, the data you have and where the AI has to run: a phone, a server or a device on site. Describe your project in the contact form or on WhatsApp and I'll send you an estimate after a first call."
+      },
+      {
+        "q": "How does a project run?",
+        "a": "Four steps: scoping the problem and the data, an AI prototype measured on real data, building the app around the model, then deployment with accuracy monitoring. You see measured results at the prototype stage, before you invest in the full product."
+      }
+    ]
   }
 }

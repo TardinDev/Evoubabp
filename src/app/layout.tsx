@@ -4,45 +4,59 @@ import VisitNotifier from '@/components/VisitNotifier'
 import CookieConsent from '@/components/Analytics/CookieConsent'
 import './globals.css'
 
+const SITE_TITLE = 'Davy Tardin · Développeur IA, web et mobile freelance'
+const SITE_DESCRIPTION =
+  "Développeur IA freelance pour le Gabon, la Côte d'Ivoire, le Canada et les États-Unis : IA sur mesure (vision par ordinateur, prédiction, assistants), applications web et mobiles, formations IA."
+
+const COUNTRIES = [
+  { '@type': 'Country', name: 'Gabon' },
+  { '@type': 'Country', name: "Côte d'Ivoire" },
+  { '@type': 'Country', name: 'Canada' },
+  { '@type': 'Country', name: 'United States' },
+  { '@type': 'Country', name: 'France' },
+]
+
+const SAME_AS = [
+  'https://www.linkedin.com/in/davy-tardin-11a7a1159/',
+  'https://github.com/TardinDev',
+  'https://www.youtube.com/@tardindavy',
+]
+
 export const metadata: Metadata = {
   metadataBase: new URL('https://evoubap.com'),
   title: {
-    default: 'Davy Tardin — Développeur IA, web et mobile à Paris',
+    default: SITE_TITLE,
     template: '%s | Evoubap',
   },
-  description:
-    'Développeur freelance à Paris. Je crée des IA sur mesure (vision par ordinateur, assistants, machine learning) et des applications web et mobiles en React, React Native et Node.js. Formations IA et développement.',
+  description: SITE_DESCRIPTION,
   keywords: [
-    'développeur IA Paris',
+    'développeur IA freelance',
+    'développeur IA Gabon',
+    "développeur IA Côte d'Ivoire",
     'développement IA sur mesure',
     'vision par ordinateur',
-    'développeur React Paris',
-    'React Native freelance',
-    'TypeScript',
-    'Node.js',
-    'freelance',
-    'Paris',
-    'développeur full-stack',
-    'applications mobiles',
-    'applications web',
+    'IA agriculture Afrique',
+    'développeur application mobile Gabon',
+    'AI developer freelance',
+    'computer vision developer',
+    'React Native',
+    'Next.js',
   ],
-  authors: [{ name: 'Davy Tardin' }],
+  authors: [{ name: 'Davy Tardin', url: 'https://evoubap.com' }],
+  creator: 'Davy Tardin',
   openGraph: {
     type: 'website',
     locale: 'fr_FR',
+    alternateLocale: ['fr_CA', 'en_US', 'en_CA'],
     url: 'https://evoubap.com/',
     siteName: 'Evoubap',
-    title: 'Davy Tardin — Développeur IA, web et mobile à Paris',
-    description:
-      'Développeur freelance à Paris. Je crée des IA sur mesure (vision par ordinateur, assistants, machine learning) et des applications web et mobiles en React, React Native et Node.js. Formations IA et développement.',
-    images: [{ url: '/evoubapfavicon.jpeg' }],
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Davy Tardin — Développeur IA, web et mobile à Paris',
-    description:
-      'Développeur freelance à Paris : IA sur mesure, applications web et mobiles, formations IA et développement.',
-    images: ['/evoubapfavicon.jpeg'],
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
   },
   icons: {
     icon: [
@@ -66,71 +80,91 @@ const jsonLd = {
       '@id': 'https://evoubap.com/#person',
       name: 'Davy Tardin',
       url: 'https://evoubap.com',
+      image: 'https://evoubap.com/images/tardin.png',
       jobTitle: 'Développeur IA, web et mobile',
       description:
-        'Développeur freelance à Paris : IA sur mesure, applications web et mobiles en React, React Native et Node.js.',
+        "Développeur freelance : IA sur mesure (vision par ordinateur, prédiction, assistants), applications web et mobiles en React, React Native et Node.js. Travaille à distance pour des clients au Gabon, en Côte d'Ivoire, au Canada, aux États-Unis et en France.",
       knowsAbout: [
-        'React',
-        'React Native',
-        'Node.js',
-        'TypeScript',
+        'Intelligence artificielle',
         'Machine Learning',
         'Vision par ordinateur',
+        'Deep Learning',
         'Python',
         'PyTorch',
-        'Docker',
-        'Spring Boot',
-        'Tailwind CSS',
+        'OpenCV',
+        'IA embarquée',
+        'React',
+        'React Native',
+        'Next.js',
+        'Node.js',
+        'TypeScript',
+        'Mobile Money',
       ],
-      address: {
-        '@type': 'PostalAddress',
-        addressLocality: 'Paris',
-        addressRegion: 'Île-de-France',
-        addressCountry: 'FR',
-      },
-      worksFor: { '@type': 'Organization', name: 'Freelance' },
+      knowsLanguage: ['fr', 'en'],
+      worksFor: { '@id': 'https://evoubap.com/#organization' },
+      sameAs: SAME_AS,
+    },
+    {
+      '@type': 'ProfessionalService',
+      '@id': 'https://evoubap.com/#service',
+      name: 'Evoubap · Développement IA, web et mobile',
+      url: 'https://evoubap.com',
+      image: 'https://evoubap.com/opengraph-image',
+      description: SITE_DESCRIPTION,
+      provider: { '@id': 'https://evoubap.com/#person' },
+      areaServed: COUNTRIES,
+      availableLanguage: ['French', 'English'],
+      email: 'tardindavy@gmail.com',
+      telephone: '+33766450771',
       hasOfferCatalog: {
         '@type': 'OfferCatalog',
-        name: 'Services de développement',
+        name: 'Services',
         itemListElement: [
           {
             '@type': 'Offer',
             itemOffered: {
               '@type': 'Service',
-              name: 'Développement d\'IA sur mesure',
+              name: "Développement d'IA sur mesure",
               description:
-                'Modèles de vision par ordinateur, de prédiction et assistants IA entraînés sur vos données',
+                'Vision par ordinateur, prédiction, détection d\'anomalies et assistants IA entraînés sur vos données',
+              areaServed: COUNTRIES,
             },
           },
           {
             '@type': 'Offer',
             itemOffered: {
               '@type': 'Service',
-              name: 'Développement React & React Native',
-              description:
-                'Création d\'applications web et mobiles avec React et React Native',
+              name: 'Applications web et SaaS',
+              description: 'Applications web de bout en bout avec Next.js, React et Node.js',
+              areaServed: COUNTRIES,
             },
           },
           {
             '@type': 'Offer',
             itemOffered: {
               '@type': 'Service',
-              name: 'Développement Backend Node.js',
-              description:
-                'APIs REST et microservices avec Node.js et TypeScript',
+              name: 'Applications mobiles iOS et Android',
+              description: 'Applications React Native et Expo, avec IA embarquée et paiement Mobile Money',
+              areaServed: COUNTRIES,
+            },
+          },
+          {
+            '@type': 'Offer',
+            itemOffered: {
+              '@type': 'Service',
+              name: 'Formations IA et développement',
+              description: 'Jarvis, Claude Code, machine learning, développement web et mobile',
             },
           },
         ],
       },
-      sameAs: [],
     },
     {
       '@type': 'WebSite',
       '@id': 'https://evoubap.com/#website',
       url: 'https://evoubap.com',
       name: 'Evoubap',
-      description:
-        'Portfolio et formations de Davy Tardin, développeur IA, web et mobile',
+      description: 'Portfolio et formations de Davy Tardin, développeur IA, web et mobile',
       publisher: { '@id': 'https://evoubap.com/#organization' },
       inLanguage: 'fr-FR',
     },
@@ -139,9 +173,10 @@ const jsonLd = {
       '@id': 'https://evoubap.com/#organization',
       name: 'Evoubap',
       url: 'https://evoubap.com',
+      logo: 'https://evoubap.com/evoubap-logos/evoubap-icon.svg',
       founder: { '@id': 'https://evoubap.com/#person' },
-      description:
-        'Evoubap — IA sur mesure, applications web et mobiles, formations',
+      description: 'Evoubap : IA sur mesure, applications web et mobiles, formations',
+      sameAs: SAME_AS,
     },
   ],
 }

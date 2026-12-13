@@ -388,7 +388,7 @@ const Projects: React.FC<ProjectsProps> = ({ id }) => {
       ref={sectionRef}
       id={id}
       className="relative overflow-hidden min-h-screen"
-      aria-label="Services proposés"
+      aria-label={t.services.title}
     >
       {/* Background gradient layers */}
       <div className="absolute inset-0 z-0">

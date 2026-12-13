@@ -5,7 +5,7 @@ import en from '../locales/en.json';
 const translations = { fr, en } as const;
 
 export const useTranslation = () => {
-  const { language, toggleLanguage, setLanguage } = useLanguage();
+  const { language, toggleLanguage, setLanguage, homeHref } = useLanguage();
   const t = translations[language];
-  return { t, language, toggleLanguage, setLanguage };
+  return { t, language, toggleLanguage, setLanguage, homeHref };
 };
