@@ -37,7 +37,7 @@ const Menu = ({ menuOpened }: { menuOpened: boolean }) => {
 
   return (
     <ul
-      className={`uppercase text-base list-none gap-6 cursor-pointer flex justify-around items-center md:static md:flex-row md:w-auto md:max-h-none md:overflow-visible md:bg-transparent md:p-0 md:rounded-none md:items-center md:justify-around max-md:absolute max-md:list-none max-md:gap-6 max-md:font-medium max-md:flex-col ${menuOpened ? "max-md:right-0" : "max-md:-right-full"} max-md:top-12 max-md:w-[85vw] max-md:max-w-[15rem] max-md:max-h-[80vh] max-md:overflow-auto max-md:bg-white max-md:p-6 max-md:flex max-md:rounded-2xl max-md:transition-all max-md:duration-300 max-md:items-start max-md:justify-end max-md:shadow-md`}
+      className={`uppercase text-[15px] m-0 p-0 list-none gap-6 cursor-pointer flex justify-around items-center md:static md:flex-row md:w-auto md:max-h-none md:overflow-visible md:bg-transparent md:p-0 md:rounded-none md:items-center md:justify-around max-md:absolute max-md:list-none max-md:gap-6 max-md:font-medium max-md:flex-col ${menuOpened ? "max-md:right-0" : "max-md:-right-full"} max-md:top-full max-md:mt-2 max-md:w-[85vw] max-md:max-w-[15rem] max-md:max-h-[80vh] max-md:overflow-auto max-md:bg-white max-md:p-6 max-md:flex max-md:rounded-2xl max-md:transition-all max-md:duration-300 max-md:items-start max-md:justify-end max-md:shadow-md`}
     >
       <li className="list-none hover:text-accent-blue">
         <Link href={homeHref()} className="no-underline text-black visited:text-black active:text-black hover:text-black focus:text-black">
@@ -60,8 +60,8 @@ const Menu = ({ menuOpened }: { menuOpened: boolean }) => {
         </Link>
       </li>
       <li className="normal-case flex gap-[0.1rem] flex-wrap items-center font-bold hover:text-secondary list-none max-md:text-sm">
-        <p>tardindavy@gmail.com</p>
-        <IoIosMail size={"42px"} className="text-secondary p-[5px] bg-white rounded-[20px] shadow-[0px_4px_4px_rgba(0,0,0,0.35)] max-md:w-9 max-md:h-9" />
+        <p className="m-0">tardindavy@gmail.com</p>
+        <IoIosMail size={"30px"} className="ml-1 text-secondary p-[4px] bg-white rounded-full shadow-[0px_2px_4px_rgba(0,0,0,0.25)]" />
       </li>
     </ul>
   );
@@ -133,20 +133,24 @@ const Header = () => {
           transition: 'max-width 400ms ease, border-radius 400ms ease, background-color 500ms ease',
         }}
       >
+        <div className="grid grid-cols-[auto_1fr] items-center gap-x-4 sm:gap-x-6 gap-y-1.5 py-2 sm:py-2.5">
         <motion.div
           initial="hidden"
           animate="show"
           variants={headerVariants}
-          className="bg-transparent p-0 flex justify-between font-medium flex-wrap relative"
+          className="md:row-span-2 flex items-center"
         >
-          <div className="flex items-center mt-2 sm:mt-3 md:mt-4">
-            <a href={homeHref()} aria-label="Evoubap — accueil" className="inline-flex items-center no-underline">
-              <EvoubapLogo
-                className="h-[5.5rem] sm:h-32 md:h-36 lg:h-40 w-auto -my-5 sm:-my-10 md:-my-11 lg:-my-12"
-              />
-            </a>
-          </div>
+          <a href={homeHref()} aria-label="Evoubap — accueil" className="inline-flex items-center no-underline">
+            <EvoubapLogo className="h-12 sm:h-14 lg:h-[70px] w-auto" />
+          </a>
+        </motion.div>
 
+        <motion.div
+          initial="hidden"
+          animate="show"
+          variants={headerVariants}
+          className="justify-self-end flex items-center font-medium"
+        >
           <Menu menuOpened={menuOpened} />
 
           {/* for menu in small screen */}
@@ -160,7 +164,7 @@ const Header = () => {
           initial="hidden"
           animate="show"
           variants={subHeaderContainer}
-          className="relative z-10 flex justify-end items-center flex-wrap gap-1.5 sm:gap-2 md:gap-3 pt-0 pb-0.5"
+          className="col-span-2 md:col-span-1 relative z-10 flex justify-end items-center flex-wrap gap-1.5 sm:gap-2 md:gap-2.5"
         >
           <MotionLink
             variants={subHeaderItem}
@@ -169,7 +173,7 @@ const Header = () => {
             href="/machine-learning"
             aria-label={t.header.mlChipLong}
             aria-current={pathname === '/machine-learning' ? 'page' : undefined}
-            className="px-2 sm:px-3 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold border-2 border-[#4b0082] text-white bg-[#4b0082] hover:bg-[#0a0a0a] hover:border-[#0a0a0a] no-underline shadow-sm sm:shadow-md hover:shadow-lg whitespace-nowrap transition-colors"
+            className="px-2 sm:px-3 py-1 rounded-full text-[10px] sm:text-xs font-bold border-2 border-[#4b0082] text-white bg-[#4b0082] hover:bg-[#0a0a0a] hover:border-[#0a0a0a] no-underline shadow-sm sm:shadow-md hover:shadow-lg whitespace-nowrap transition-colors"
           >
             <span className="sm:hidden">{t.header.mlChipShort}</span>
             <span className="hidden sm:inline">{t.header.mlChipLong}</span>
@@ -179,7 +183,7 @@ const Header = () => {
             whileHover={{ scale: 1.08, y: -2 }}
             whileTap={{ scale: 0.95 }}
             href={homeHref('fullstack-node')}
-            className="px-2 sm:px-3 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold border-2 border-[#61dafb] text-[#0a0a0f] bg-[#61dafb]/90 backdrop-blur-sm hover:bg-[#61dafb] no-underline shadow-sm sm:shadow-md hover:shadow-lg whitespace-nowrap"
+            className="px-2 sm:px-3 py-1 rounded-full text-[10px] sm:text-xs font-bold border-2 border-[#61dafb] text-[#0a0a0f] bg-[#61dafb]/90 backdrop-blur-sm hover:bg-[#61dafb] no-underline shadow-sm sm:shadow-md hover:shadow-lg whitespace-nowrap"
           >
             <span className="sm:hidden">Node</span>
             <span className="hidden sm:inline">React/NodeJs</span>
@@ -189,7 +193,7 @@ const Header = () => {
             whileHover={{ scale: 1.08, y: -2 }}
             whileTap={{ scale: 0.95 }}
             href={homeHref('fullstack-spring')}
-            className="px-2 sm:px-3 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold border-2 border-[#6db33f] text-white bg-[#6db33f]/90 backdrop-blur-sm hover:bg-[#6db33f] no-underline shadow-sm sm:shadow-md hover:shadow-lg whitespace-nowrap"
+            className="px-2 sm:px-3 py-1 rounded-full text-[10px] sm:text-xs font-bold border-2 border-[#6db33f] text-white bg-[#6db33f]/90 backdrop-blur-sm hover:bg-[#6db33f] no-underline shadow-sm sm:shadow-md hover:shadow-lg whitespace-nowrap"
           >
             <span className="sm:hidden">Spring</span>
             <span className="hidden sm:inline">React/Spring-Boot</span>
@@ -201,7 +205,7 @@ const Header = () => {
             href={homeHref('payments')}
             onClick={(e) => smoothScrollTo(e, 'payments')}
             aria-label={t.header.paymentsChipLong}
-            className="px-2 sm:px-3 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold border-2 border-[#0a0a0a] text-white bg-[#0a0a0a] hover:bg-[#4b0082] hover:border-[#4b0082] no-underline shadow-sm sm:shadow-md hover:shadow-lg whitespace-nowrap transition-colors"
+            className="px-2 sm:px-3 py-1 rounded-full text-[10px] sm:text-xs font-bold border-2 border-[#0a0a0a] text-white bg-[#0a0a0a] hover:bg-[#4b0082] hover:border-[#4b0082] no-underline shadow-sm sm:shadow-md hover:shadow-lg whitespace-nowrap transition-colors"
           >
             <span className="sm:hidden">{t.header.paymentsChipShort}</span>
             <span className="hidden sm:inline">{t.header.paymentsChipLong}</span>
@@ -211,7 +215,7 @@ const Header = () => {
             whileHover={{ scale: 1.08, y: -2 }}
             whileTap={{ scale: 0.95 }}
             href="mailto:tardindavy@gmail.com"
-            className="flex items-center gap-1 sm:gap-1.5 px-2 sm:px-3 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold border-2 border-[#4b0082] text-white bg-[#4b0082] hover:bg-[#3a0066] no-underline shadow-sm sm:shadow-md hover:shadow-lg whitespace-nowrap"
+            className="flex items-center gap-1 sm:gap-1.5 px-2 sm:px-3 py-1 rounded-full text-[10px] sm:text-xs font-bold border-2 border-[#4b0082] text-white bg-[#4b0082] hover:bg-[#3a0066] no-underline shadow-sm sm:shadow-md hover:shadow-lg whitespace-nowrap"
             aria-label="Contact par email"
           >
             <FaEnvelope className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
@@ -222,7 +226,7 @@ const Header = () => {
             whileHover={{ scale: 1.08, y: -2 }}
             whileTap={{ scale: 0.95 }}
             onClick={toggleLanguage}
-            className="flex items-center gap-1 sm:gap-1.5 px-2.5 sm:px-4 py-1 sm:py-2 rounded-full text-[11px] sm:text-sm font-bold border-2 border-purple-800 text-purple-800 bg-white/90 backdrop-blur-sm hover:bg-purple-800 hover:text-white transition-colors duration-300 cursor-pointer shadow-sm sm:shadow-md hover:shadow-lg whitespace-nowrap"
+            className="flex items-center gap-1 sm:gap-1.5 px-2.5 sm:px-3.5 py-1 rounded-full text-[11px] sm:text-sm font-bold border-2 border-purple-800 text-purple-800 bg-white/90 backdrop-blur-sm hover:bg-purple-800 hover:text-white transition-colors duration-300 cursor-pointer shadow-sm sm:shadow-md hover:shadow-lg whitespace-nowrap"
             aria-label={language === 'fr' ? 'Switch to English' : 'Passer en Français'}
           >
             <span className={language === 'fr' ? 'opacity-100' : 'opacity-40'}>FR</span>
@@ -230,6 +234,7 @@ const Header = () => {
             <span className={language === 'en' ? 'opacity-100' : 'opacity-40'}>EN</span>
           </motion.button>
         </motion.div>
+        </div>
       </div>
       </div>
     </>

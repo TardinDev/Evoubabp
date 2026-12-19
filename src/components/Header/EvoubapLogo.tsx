@@ -28,7 +28,7 @@ const EvoubapLogo = ({ className, ariaLabel = 'Evoubap — Transformation Digita
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
-      viewBox="0 0 600 260"
+      viewBox="10 58 570 160"
       fill="none"
       role="img"
       aria-label={ariaLabel}
