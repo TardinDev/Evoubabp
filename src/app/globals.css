@@ -18,14 +18,9 @@
     max-width: 100vw;
   }
 
-  /* Compense la barre sticky pour les ancres internes */
-  #payments,
-  #fullstack-node,
-  #fullstack-spring,
-  #app-showcase,
-  #howItWorks,
-  #contact {
-    scroll-margin-top: 100px;
+  /* Compense le header fixe (environ 122 px) pour toutes les ancres internes */
+  html {
+    scroll-padding-top: 130px;
   }
 
   body {

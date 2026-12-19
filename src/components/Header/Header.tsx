@@ -5,7 +5,7 @@ import { BiMenuAltRight } from "react-icons/bi";
 import { FaEnvelope } from "react-icons/fa";
 import { motion } from 'framer-motion';
 import { headerVariants } from "../../utils/motion";
-import { useState, useCallback } from "react";
+import { useState, useCallback, useEffect, useRef } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import EvoubapLogo from "./EvoubapLogo";
@@ -73,6 +73,33 @@ const Header = () => {
   const { language, toggleLanguage, t, homeHref } = useTranslation();
   const pathname = usePathname();
 
+  // En haut de page le header est une pilule flottante ; dès qu'on défile il devient une barre pleine largeur.
+  const [scrolled, setScrolled] = useState(false);
+  const barRef = useRef<HTMLDivElement>(null);
+  const [spacerHeight, setSpacerHeight] = useState(0);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 10);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
+
+  // Le header est fixe : on réserve sa place (hauteur + marge du haut de la pilule) pour que le contenu ne saute pas.
+  useEffect(() => {
+    const bar = barRef.current;
+    if (!bar) return;
+    const update = () => setSpacerHeight(bar.offsetHeight + (window.innerWidth >= 640 ? 20 : 8));
+    update();
+    const observer = new ResizeObserver(update);
+    observer.observe(bar);
+    window.addEventListener('resize', update);
+    return () => {
+      observer.disconnect();
+      window.removeEventListener('resize', update);
+    };
+  }, []);
+
   const toggleMenu = useCallback(() => {
     setMenuOpened(prev => !prev);
   }, []);
@@ -91,9 +118,20 @@ const Header = () => {
 
   return (
     <>
+      <div aria-hidden="true" style={{ height: spacerHeight }} />
       <div
-        className="py-0 px-3 sm:px-4 md:px-6 z-[99] opacity-100 sticky top-0 transition-all duration-300 ease-in-out"
-        style={{ backgroundColor: activeColor, transition: 'background-color 500ms ease, all 300ms ease' }}
+        className={`fixed inset-x-0 top-0 z-[99] ${scrolled ? 'px-0 pt-0' : 'px-2 sm:px-6 pt-2 sm:pt-5'}`}
+        style={{ transition: 'padding 400ms ease' }}
+      >
+      <div
+        ref={barRef}
+        className={`mx-auto py-0 px-3 sm:px-6 md:px-8 ${scrolled ? 'rounded-none' : 'rounded-[28px] sm:rounded-[60px]'}`}
+        style={{
+          maxWidth: scrolled ? '100%' : '1280px',
+          backgroundColor: scrolled ? activeColor : '#ffffff',
+          boxShadow: '0 8px 30px rgba(0, 0, 0, 0.08)',
+          transition: 'max-width 400ms ease, border-radius 400ms ease, background-color 500ms ease',
+        }}
       >
         <motion.div
           initial="hidden"
@@ -104,7 +142,7 @@ const Header = () => {
           <div className="flex items-center mt-2 sm:mt-3 md:mt-4">
             <a href={homeHref()} aria-label="Evoubap — accueil" className="inline-flex items-center no-underline">
               <EvoubapLogo
-                className="h-28 sm:h-32 md:h-36 lg:h-40 w-auto -my-9 sm:-my-10 md:-my-11 lg:-my-12"
+                className="h-[5.5rem] sm:h-32 md:h-36 lg:h-40 w-auto -my-5 sm:-my-10 md:-my-11 lg:-my-12"
               />
             </a>
           </div>
@@ -192,6 +230,7 @@ const Header = () => {
             <span className={language === 'en' ? 'opacity-100' : 'opacity-40'}>EN</span>
           </motion.button>
         </motion.div>
+      </div>
       </div>
     </>
   );
