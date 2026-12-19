@@ -9,6 +9,7 @@ const STORAGE_KEY = 'evoubap-lang';
 
 // Pages qui existent dans les deux langues, chacune avec sa propre URL.
 const HOME_PATHS: Record<Language, string> = { fr: '/', en: '/en' };
+export const AI_PAGE_PATHS: Record<Language, string> = { fr: '/ia-sur-mesure', en: '/en/custom-ai' };
 
 interface LanguageContextType {
   language: Language;
@@ -28,9 +29,11 @@ interface LanguageProviderProps {
    * Sans cette prop, la langue vient du choix enregistré dans le navigateur.
    */
   urlLanguage?: Language;
+  /** URL de la page courante dans chaque langue (par défaut : l'accueil). */
+  pagePaths?: Record<Language, string>;
 }
 
-export const LanguageProvider = ({ children, urlLanguage }: LanguageProviderProps) => {
+export const LanguageProvider = ({ children, urlLanguage, pagePaths = HOME_PATHS }: LanguageProviderProps) => {
   const router = useRouter();
   const [language, setLanguageState] = useState<Language>(urlLanguage ?? 'fr');
 
@@ -49,12 +52,12 @@ export const LanguageProvider = ({ children, urlLanguage }: LanguageProviderProp
   const setLanguage = useCallback((lang: Language) => {
     localStorage.setItem(STORAGE_KEY, lang);
     if (urlLanguage) {
-      if (lang !== urlLanguage) router.push(HOME_PATHS[lang]);
+      if (lang !== urlLanguage) router.push(pagePaths[lang]);
       return;
     }
     setLanguageState(lang);
     document.documentElement.lang = lang;
-  }, [router, urlLanguage]);
+  }, [router, urlLanguage, pagePaths]);
 
   const toggleLanguage = useCallback(() => {
     setLanguage(language === 'fr' ? 'en' : 'fr');

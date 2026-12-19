@@ -22,7 +22,20 @@
     "downloadCV": "Télécharger mon CV",
     "years": "Années",
     "experience": "d'Expérience",
-    "discoverProjects": "Mes applications et mes projets d'IA sont en ligne sur Vercel, et leur code est sur GitHub."
+    "intro": "Bonjour, je suis Tardin,",
+    "role": "développeur web, mobile et IA.",
+    "ctaPrimary": "Décrire mon projet",
+    "remote": "Freelance, je travaille à distance pour des clients au Gabon, en Côte d'Ivoire, au Canada, aux États‑Unis et en France.",
+    "btnWork": "Voir mes réalisations",
+    "btnTraining": "Formations",
+    "ctaAi": "IA sur mesure",
+    "widgetTrainingLabel": "Formation Machine Learning",
+    "widgetTrainingTitle": "6 projets guidés, dans le navigateur",
+    "widgetTrainingCta": "Voir la formation",
+    "widgetGuideLabel": "Guide",
+    "widgetGuideTitle": "Combien coûte une IA sur mesure ? Les 5 facteurs qui font le prix",
+    "widgetGuideCta": "Lire le guide",
+    "experienceLong": "années d'expérience"
   },
   "currentProject": {
     "title": "Projet actuel : une IA pour les poulaillers",

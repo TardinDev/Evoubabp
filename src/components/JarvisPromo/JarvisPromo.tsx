@@ -17,15 +17,18 @@ type PromoCardProps = {
   texts: PromoTexts
   storageKey: string
   delayMs: number
+  /** le visiteur s'est engagé dans la page (3 sections défilées ou 3 minutes) */
+  engaged: boolean
   /** masque la carte sur les petits écrans pour ne pas recouvrir le contenu */
   desktopOnly?: boolean
 }
 
-function PromoCard({ href, texts: p, storageKey, delayMs, desktopOnly = false }: PromoCardProps) {
+function PromoCard({ href, texts: p, storageKey, delayMs, engaged, desktopOnly = false }: PromoCardProps) {
   const reduceMotion = useReducedMotion()
   const [visible, setVisible] = useState(false)
 
   useEffect(() => {
+    if (!engaged) return
     try {
       if (sessionStorage.getItem(storageKey)) return
     } catch {
@@ -46,7 +49,7 @@ function PromoCard({ href, texts: p, storageKey, delayMs, desktopOnly = false }:
       window.removeEventListener(CONSENT_CHANGED_EVENT, onDecided)
       clearTimeout(timer)
     }
-  }, [storageKey, delayMs])
+  }, [storageKey, delayMs, engaged])
 
   const handleClose = () => {
     setVisible(false)
@@ -106,10 +109,40 @@ function PromoCard({ href, texts: p, storageKey, delayMs, desktopOnly = false }:
   )
 }
 
+/** Section dont la fin, une fois défilée, déclenche les cartes (3e section de l'accueil) */
+const TRIGGER_SECTION_ID = 'projects'
+/** Sinon, les cartes arrivent après 3 minutes passées sur l'accueil */
+const TRIGGER_DELAY_MS = 3 * 60 * 1000
+
+function useEngaged() {
+  const [engaged, setEngaged] = useState(false)
+
+  useEffect(() => {
+    if (engaged) return
+    const onScroll = () => {
+      const section = document.getElementById(TRIGGER_SECTION_ID)
+      // La section des services est épinglée par GSAP : sa vraie fin est celle du « pin-spacer ».
+      const block = section?.closest<HTMLElement>('.pin-spacer') ?? section
+      if (block && block.getBoundingClientRect().bottom < window.innerHeight * 0.5) setEngaged(true)
+    }
+    const timer = setTimeout(() => setEngaged(true), TRIGGER_DELAY_MS)
+    window.addEventListener('scroll', onScroll, { passive: true })
+    onScroll()
+    return () => {
+      clearTimeout(timer)
+      window.removeEventListener('scroll', onScroll)
+    }
+  }, [engaged])
+
+  return engaged
+}
+
 // Cartes de pub flottantes de l'accueil (formation Machine Learning + formation Jarvis),
-// empilées en bas à gauche pour ne jamais se chevaucher.
+// empilées en bas à gauche pour ne jamais se chevaucher. Elles attendent que le visiteur
+// ait défilé trois sections ou passé 3 minutes sur la page.
 export default function JarvisPromo() {
   const { t } = useTranslation()
+  const engaged = useEngaged()
 
   return (
     <div className="pointer-events-none fixed bottom-4 sm:bottom-[30px] left-4 sm:left-[30px] z-[900] flex flex-col gap-3 w-[min(20rem,calc(100vw-6rem))]">
@@ -117,13 +150,15 @@ export default function JarvisPromo() {
         href="/formations/machine-learning"
         texts={t.mlPromo}
         storageKey="evoubap-ml-promo-closed"
-        delayMs={2500}
+        delayMs={0}
+        engaged={engaged}
       />
       <PromoCard
         href="/formations/jarvis"
         texts={t.jarvisPromo}
         storageKey="evoubap-jarvis-promo-closed"
-        delayMs={3300}
+        delayMs={800}
+        engaged={engaged}
         desktopOnly
       />
     </div>

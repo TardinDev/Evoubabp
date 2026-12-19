@@ -27,6 +27,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { ...page('/en', 1, 'weekly'), alternates: { languages: homeLanguages } },
     { ...page(projetPoulesAlternates.fr, 0.9), alternates: { languages: poulesLanguages } },
     { ...page(projetPoulesAlternates.en, 0.9), alternates: { languages: poulesLanguages } },
+    { ...page('/ia-sur-mesure', 0.9), alternates: { languages: { fr: `${BASE}/ia-sur-mesure`, en: `${BASE}/en/custom-ai` } } },
+    { ...page('/en/custom-ai', 0.9), alternates: { languages: { fr: `${BASE}/ia-sur-mesure`, en: `${BASE}/en/custom-ai` } } },
     page('/formations', 0.9, 'weekly'),
     page('/formations/jarvis', 0.8),
     page('/formations/claude-code', 0.8),

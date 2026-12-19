@@ -22,7 +22,20 @@
     "downloadCV": "Download my CV",
     "years": "Years",
     "experience": "of Experience",
-    "discoverProjects": "My apps and AI projects run live on Vercel, and their code is on GitHub."
+    "intro": "Hello, I'm Tardin,",
+    "role": "web, mobile and AI developer.",
+    "ctaPrimary": "Describe my project",
+    "remote": "I work remotely as a freelancer, with clients in Gabon, Ivory Coast, Canada, the United States and France.",
+    "btnWork": "See my work",
+    "btnTraining": "Training",
+    "ctaAi": "Custom AI",
+    "widgetTrainingLabel": "Machine Learning course",
+    "widgetTrainingTitle": "6 guided projects, in your browser",
+    "widgetTrainingCta": "See the course",
+    "widgetGuideLabel": "Guide (in French)",
+    "widgetGuideTitle": "How much does custom AI cost? The 5 factors behind the price",
+    "widgetGuideCta": "Read the guide",
+    "experienceLong": "years of experience"
   },
   "currentProject": {
     "title": "Current project: an AI for hen houses",
