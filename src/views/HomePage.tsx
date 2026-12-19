@@ -5,6 +5,7 @@ import Header from "../components/Header/Header";
 import UnderHeader from "../components/Header/UnderHeader";
 import CurrentProject from "../components/Header/CurrentProject";
 import JarvisPromo from "../components/JarvisPromo/JarvisPromo";
+import PoulesSpotlight from "../components/ProjectSpotlight/PoulesSpotlight";
 import Projects from "../components/projects/Projects";
 import LazyMount from "../components/LazyMount";
 import HomeFAQ from "../components/FAQ/HomeFAQ";
@@ -126,6 +127,7 @@ export default function HomePage({ lang = 'fr' }: { lang?: Language }) {
           </LazyMount>
         </main>
         <JarvisPromo />
+        <PoulesSpotlight />
         <div id="footer">
           <Footer />
         </div>
