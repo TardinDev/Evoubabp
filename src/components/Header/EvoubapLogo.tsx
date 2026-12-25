@@ -8,7 +8,7 @@ type EvoubapLogoProps = {
   ariaLabel?: string
 }
 
-const EvoubapLogo = ({ className, ariaLabel = 'Evoubap — Transformation Digitale' }: EvoubapLogoProps) => {
+const EvoubapLogo = ({ className, ariaLabel = 'Evoubap — IA, applications web et mobiles' }: EvoubapLogoProps) => {
   const [isScrolling, setIsScrolling] = useState(false)
 
   useEffect(() => {

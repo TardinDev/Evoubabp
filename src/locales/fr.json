@@ -460,7 +460,7 @@
     "technologies": "Technologies",
     "contact": "Contact",
     "chatWithMe": "Discuter avec moi",
-    "copyright": "© 2026 Evoubap Industries. Tous droits réservés.",
+    "copyright": "© 2027 Evoubap Industries. Tous droits réservés.",
     "privacyPolicy": "Politique de confidentialité",
     "termsOfUse": "Conditions d'utilisation",
     "legalNotices": "Mentions légales"
@@ -683,6 +683,7 @@
     "frontend": "Frontend",
     "backend": "Backend",
     "mobile": "Mobile",
+    "ai": "Intelligence artificielle",
     "database": "Base de données",
     "tools": "Outils & Auth"
   },

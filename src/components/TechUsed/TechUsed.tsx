@@ -6,13 +6,14 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import {
   FaReact, FaCompass, FaBook, FaRoad, FaMagic, FaHandPointer,
   FaLayerGroup, FaNodeJs, FaJava, FaGitAlt, FaKey, FaUserShield,
-  FaCode, FaServer, FaMobile, FaDatabase, FaTools
+  FaCode, FaServer, FaMobile, FaDatabase, FaTools, FaBrain, FaRobot
 } from "react-icons/fa";
 import {
-  SiExpo, SiNextdotjs, SiVite, SiTailwindcss, SiStyledcomponents,
+  SiExpo, SiNextdotjs, SiVite, SiTailwindcss, SiReactrouter,
   SiReactquery, SiFramer, SiThreedotjs, SiGreensock, SiSpringboot,
   SiPostgresql, SiSupabase, SiFirebase, SiExpress, SiMongodb,
-  SiPrisma, SiPostman
+  SiPrisma, SiPostman, SiPython, SiPytorch, SiOpencv, SiScikitlearn,
+  SiFastapi, SiGooglecolab
 } from "react-icons/si";
 import type { IconType } from "react-icons";
 import { useTranslation } from '../../hooks/useTranslation';
@@ -49,13 +50,12 @@ const TechUsed = () => {
       techs: [
         { name: "React", version: "v19", icon: FaReact, color: "#61DAFB" },
         { name: "Next.js", version: "v16", icon: SiNextdotjs, color: "#000000" },
-        { name: "Vite", version: "v7", icon: SiVite, color: "#646CFF" },
-        { name: "TypeScript", version: "v5", icon: FaBook, color: "#3178C6" },
+        { name: "Vite", version: "v8", icon: SiVite, color: "#646CFF" },
+        { name: "TypeScript", version: "v7", icon: FaBook, color: "#3178C6" },
         { name: "Tailwind CSS", version: "v4", icon: SiTailwindcss, color: "#06B6D4" },
-        { name: "Styled Components", version: "v6", icon: SiStyledcomponents, color: "#DB7093" },
-        { name: "React Router", version: "v6", icon: FaRoad, color: "#CA4245" },
-        { name: "Framer Motion", version: "v11", icon: SiFramer, color: "#0055FF" },
-        { name: "Three.js", version: "v0.160", icon: SiThreedotjs, color: "#000000" },
+        { name: "React Router", version: "v7", icon: SiReactrouter, color: "#CA4245" },
+        { name: "Motion", version: "v12", icon: SiFramer, color: "#0055FF" },
+        { name: "Three.js", version: "", icon: SiThreedotjs, color: "#000000" },
         { name: "GSAP", version: "v3", icon: SiGreensock, color: "#88CE02" },
       ],
     },
@@ -64,10 +64,10 @@ const TechUsed = () => {
       icon: FaServer,
       accentColor: "#339933",
       techs: [
-        { name: "Node.js", version: "v22", icon: FaNodeJs, color: "#339933" },
+        { name: "Node.js", version: "v26 LTS", icon: FaNodeJs, color: "#339933" },
         { name: "Express", version: "v5", icon: SiExpress, color: "#000000" },
-        { name: "Spring Boot", version: "v4", icon: SiSpringboot, color: "#6DB33F" },
-        { name: "Java", version: "v21", icon: FaJava, color: "#ED8B00" },
+        { name: "Spring Boot", version: "v4.2", icon: SiSpringboot, color: "#6DB33F" },
+        { name: "Java", version: "v25 LTS", icon: FaJava, color: "#ED8B00" },
       ],
     },
     {
@@ -75,12 +75,27 @@ const TechUsed = () => {
       icon: FaMobile,
       accentColor: "#4b0082",
       techs: [
-        { name: "React Native", version: "v0.83", icon: FaReact, color: "#61DAFB" },
-        { name: "Expo", version: "v54", icon: SiExpo, color: "#000020" },
-        { name: "Expo Router", version: "v3", icon: FaCompass, color: "#000020" },
-        { name: "Reanimated", version: "v3", icon: FaMagic, color: "#4A90E2" },
+        { name: "React Native", version: "v0.88", icon: FaReact, color: "#61DAFB" },
+        { name: "Expo", version: "SDK 58", icon: SiExpo, color: "#000020" },
+        { name: "Expo Router", version: "", icon: FaCompass, color: "#000020" },
+        { name: "Reanimated", version: "v4", icon: FaMagic, color: "#4A90E2" },
         { name: "Gesture Handler", version: "v2", icon: FaHandPointer, color: "#7B68EE" },
         { name: "NativeWind", version: "v4", icon: SiTailwindcss, color: "#06B6D4" },
+      ],
+    },
+    {
+      label: t.techUsed.ai,
+      icon: FaBrain,
+      accentColor: "#c2410c",
+      techs: [
+        { name: "Python", version: "v3.14", icon: SiPython, color: "#3776AB" },
+        { name: "PyTorch", version: "", icon: SiPytorch, color: "#EE4C2C" },
+        { name: "YOLO26", version: "", icon: FaBrain, color: "#111F68" },
+        { name: "OpenCV", version: "v4", icon: SiOpencv, color: "#5C3EE8" },
+        { name: "scikit-learn", version: "", icon: SiScikitlearn, color: "#F7931E" },
+        { name: "API Claude", version: "", icon: FaRobot, color: "#D97757" },
+        { name: "FastAPI", version: "", icon: SiFastapi, color: "#009688" },
+        { name: "Google Colab", version: "", icon: SiGooglecolab, color: "#F9AB00" },
       ],
     },
     {
@@ -88,11 +103,11 @@ const TechUsed = () => {
       icon: FaDatabase,
       accentColor: "#4169E1",
       techs: [
-        { name: "PostgreSQL", version: "v17", icon: SiPostgresql, color: "#4169E1" },
-        { name: "MongoDB", version: "v7", icon: SiMongodb, color: "#47A248" },
+        { name: "PostgreSQL", version: "v18", icon: SiPostgresql, color: "#4169E1" },
+        { name: "MongoDB", version: "v8", icon: SiMongodb, color: "#47A248" },
         { name: "Supabase", version: "v2", icon: SiSupabase, color: "#3ECF8E" },
-        { name: "Firebase", version: "v10", icon: SiFirebase, color: "#FFCA28" },
-        { name: "Prisma", version: "v6", icon: SiPrisma, color: "#2D3748" },
+        { name: "Firebase", version: "v12", icon: SiFirebase, color: "#FFCA28" },
+        { name: "Prisma", version: "v7", icon: SiPrisma, color: "#2D3748" },
       ],
     },
     {
@@ -100,12 +115,12 @@ const TechUsed = () => {
       icon: FaTools,
       accentColor: "#FF6B6B",
       techs: [
-        { name: "Zustand", version: "v4", icon: FaLayerGroup, color: "#FF6B6B" },
+        { name: "Zustand", version: "v5", icon: FaLayerGroup, color: "#FF6B6B" },
         { name: "Tanstack Query", version: "v5", icon: SiReactquery, color: "#FF4154" },
-        { name: "Clerk", version: "v5", icon: FaUserShield, color: "#6C47FF" },
+        { name: "Clerk", version: "", icon: FaUserShield, color: "#6C47FF" },
         { name: "JWT", version: "", icon: FaKey, color: "#000000" },
         { name: "Git", version: "v2", icon: FaGitAlt, color: "#F05032" },
-        { name: "Postman", version: "v11", icon: SiPostman, color: "#FF6C37" },
+        { name: "Postman", version: "", icon: SiPostman, color: "#FF6C37" },
       ],
     },
   ];

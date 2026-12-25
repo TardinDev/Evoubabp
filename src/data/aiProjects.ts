@@ -150,7 +150,7 @@ const fr: AiProject[] = [
     ],
     impact:
       "L'entreprise corrige le poste de travail plutôt que de blâmer les ouvriers : hauteur des palettes, chariots, rotations. Le système ne garde aucune identité, seulement des angles et des horaires.",
-    tech: ['YOLOv8-Pose', 'OpenCV', 'Python', 'Next.js'],
+    tech: ['YOLO26-Pose', 'OpenCV', 'Python', 'Next.js'],
     labels: ['Dos penché 62°', 'Genoux 168°'],
   },
   {
@@ -324,7 +324,7 @@ const en: AiProject[] = [
     ],
     impact:
       'The company fixes the workstation rather than blaming workers: pallet height, trolleys, rotations. The system keeps no identities, only angles and times.',
-    tech: ['YOLOv8-Pose', 'OpenCV', 'Python', 'Next.js'],
+    tech: ['YOLO26-Pose', 'OpenCV', 'Python', 'Next.js'],
     labels: ['Back bent 62°', 'Knees 168°'],
   },
   {

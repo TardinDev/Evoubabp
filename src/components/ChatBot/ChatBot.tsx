@@ -23,7 +23,7 @@ interface ContactFormData {
 // Base de connaissances du développeur
 const knowledgeBase = {
   skills: {
-    frontend: ['React', 'React Native', 'TypeScript', 'Next.js', 'Tailwind CSS', 'Styled Components', 'Framer Motion'],
+    frontend: ['React', 'React Native', 'TypeScript', 'Next.js', 'Tailwind CSS', 'Motion', 'Expo'],
     backend: ['Node.js', 'Express', 'Spring Boot', 'Java', 'PostgreSQL', 'MongoDB', 'Supabase', 'Firebase'],
     tools: ['Git', 'Docker', 'VS Code', 'Figma', 'Postman'],
     mobile: ['React Native', 'Expo', 'Android Studio']
@@ -60,7 +60,7 @@ const responsePatterns = [
   {
     patterns: ['react', 'frontend', 'front-end', 'interface', 'ui', 'ux'],
     responses: [
-      "Côté Frontend, Davy excelle avec React et son écosystème.\n\nIl utilise TypeScript pour un code robuste, Styled Components et Tailwind pour le styling, et Framer Motion pour des animations fluides.\n\nVoulez-vous voir des exemples de projets React ?",
+      "Côté Frontend, Davy excelle avec React et son écosystème.\n\nIl utilise TypeScript pour un code robuste, Tailwind CSS pour le style et Motion pour des animations fluides.\n\nVoulez-vous voir des exemples de projets React ?",
       "React est l'une des spécialités de Davy. Il développe des interfaces modernes, performantes et accessibles. Il maîtrise également Next.js pour le SSR et React Native pour le mobile."
     ]
   },

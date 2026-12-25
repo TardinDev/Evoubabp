@@ -45,8 +45,8 @@ const FullStackSpringSection: React.FC<FullStackSpringSectionProps> = ({ id }) =
       },
     ],
     stack: {
-      frontend: ['React 19', 'TypeScript', 'Vite 5', 'shadcn/ui', 'Tailwind CSS', 'Zustand'],
-      backend: ['Java 17', 'Spring Boot 3.2', 'Spring Security', 'MySQL 8', 'Docker']
+      frontend: ['React 19', 'TypeScript', 'Vite 8', 'shadcn/ui', 'Tailwind CSS', 'Zustand'],
+      backend: ['Java 25', 'Spring Boot 4.2', 'Spring Security', 'MySQL 9.7', 'Docker']
     }
   };
 

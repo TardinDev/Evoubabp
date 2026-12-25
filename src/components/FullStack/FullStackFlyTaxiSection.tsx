@@ -46,8 +46,8 @@ const FullStackFlyTaxiSection: React.FC<FullStackFlyTaxiSectionProps> = ({ id })
       },
     ],
     stack: {
-      frontend: ['React 18', 'TypeScript', 'Vite', 'Tailwind CSS', 'React Query'],
-      backend: ['Java 21', 'Spring Boot 3.2', 'Spring Security 6', 'PostgreSQL 16', 'Flyway', 'Docker']
+      frontend: ['React 19', 'TypeScript', 'Vite 8', 'Tailwind CSS', 'React Query'],
+      backend: ['Java 25', 'Spring Boot 4.2', 'Spring Security 7', 'PostgreSQL 18', 'Flyway', 'Docker']
     }
   };
 

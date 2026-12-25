@@ -78,10 +78,10 @@ export const techStacks = {
     title: "Frontend & UI",
     items: [
       "React Native",
-      "Expo SDK 54",
+      "Expo SDK 58",
       "TypeScript",
       "TailwindCSS",
-      "Expo Router v3"
+      "Expo Router"
     ]
   },
   backend: {
@@ -1438,11 +1438,11 @@ RunSport/
     {
       id: "navigation",
       title: "Navigation avec Expo Router",
-      description: "Nous allons configurer la navigation entre les écrans avec Expo Router v3.",
+      description: "Nous allons configurer la navigation entre les écrans avec Expo Router.",
       videoUrl: "https://example.com/navigation-video.mp4",
       duration: "20 min",
       keyPoints: [
-        "Installation d'Expo Router v3",
+        "Installation d'Expo Router",
         "Configuration du layout principal",
         "Création des écrans de navigation",
         "Personnalisation des headers"
@@ -1814,7 +1814,7 @@ export const projects = {
     ],
     technologies: [
       "React Native",
-      "Expo SDK 54",
+      "Expo SDK 58",
       "Expo Router",
       "Expo AV",
       "TypeScript",
@@ -1847,7 +1847,7 @@ export const projects = {
     alt: "Écrans de l'application RunSport",
     technologies: [
       "React Native",
-      "Expo SDK 54",
+      "Expo SDK 58",
       "Expo Router",
       "TailwindCSS",
       "TypeScript",

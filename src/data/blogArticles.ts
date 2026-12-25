@@ -258,7 +258,7 @@ class WelcomeScreen extends StatelessWidget {
 | Critère | React Native | Flutter |
 |---------|-------------|---------|
 | Démarrage à froid | ~800ms | ~600ms |
-| Animations 60fps | Oui (Reanimated 3) | Oui (natif) |
+| Animations 60fps | Oui (Reanimated 4) | Oui (natif) |
 | Taille APK de base | ~8 MB | ~12 MB |
 | Consommation mémoire | Modérée | Faible |
 | Rendu liste longue | Excellent (FlashList) | Excellent |

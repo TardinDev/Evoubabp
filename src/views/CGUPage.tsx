@@ -74,8 +74,9 @@ export default function CGUPage() {
                 obligations des parties dans ce cadre.
               </p>
               <p>
-                Le site evoubap.com est un site de présentation des services de développement
-                d&apos;applications mobiles et web proposés par Evoubap Industries.
+                Le site evoubap.com présente les services proposés par Evoubap : IA sur mesure
+                (vision par ordinateur, assistants, prédiction), développement d&apos;applications web
+                et mobiles, et formations à l&apos;IA et au développement.
               </p>
             </div>
           </section>
@@ -130,9 +131,9 @@ export default function CGUPage() {
             <div className="text-[#94a3b8] leading-[1.8] [&_p]:mb-4 [&_ul]:my-4 [&_ul]:pl-6 [&_ul_li]:mb-2 [&_strong]:text-slate-200">
               <p>Le site evoubap.com propose les services suivants :</p>
               <ul>
-                <li>Présentation des compétences en développement d&apos;applications mobiles et web</li>
+                <li>Présentation des services d&apos;IA sur mesure et de développement d&apos;applications web et mobiles</li>
                 <li>Showcase de projets réalisés</li>
-                <li>Informations sur les formations disponibles</li>
+                <li>Informations sur les formations disponibles et paiement en ligne des formations</li>
                 <li>Formulaire de contact et demande de devis</li>
                 <li>Chatbot d&apos;assistance</li>
               </ul>
