@@ -48,7 +48,7 @@ export default function ContactCTA() {
               Écrire par email
             </a>
             <a
-              href="mailto:tardindavy@gmail.com?subject=Suivi%20personnalis%C3%A9%20-%20Formation%20Evoubabp"
+              href="mailto:tardindavy@gmail.com?subject=Suivi%20personnalis%C3%A9%20-%20Formation%20Evoubap"
               className="flex items-center gap-3 px-8 py-4 rounded-full text-base font-bold bg-white/20 text-white border-2 border-white/40 no-underline transition-all duration-300 hover:bg-white/30 hover:scale-105 backdrop-blur-sm"
             >
               <IoIosMail size={22} />

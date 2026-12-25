@@ -19,7 +19,7 @@ export default function FormationHeader() {
             href="/"
             className={`self-start py-2 text-lg font-extrabold tracking-tight text-white no-underline ${focusRing}`}
           >
-            Evoubabp Academy
+            Evoubap Academy
           </Link>
 
           <nav aria-label="Navigation de la page formations" className="flex flex-wrap items-center gap-x-6 gap-y-1 -ml-0 text-sm font-medium">

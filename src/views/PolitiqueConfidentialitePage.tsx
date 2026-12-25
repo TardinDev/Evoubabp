@@ -51,7 +51,7 @@ export default function PolitiqueConfidentialitePage() {
             style={{ background: 'rgba(59, 130, 246, 0.1)' }}
           >
             <p className="text-slate-200 leading-[1.8] m-0">
-              Chez Evoubabp Industries, nous accordons une grande importance à la protection de vos
+              Chez Evoubap Industries, nous accordons une grande importance à la protection de vos
               données personnelles. Cette politique de confidentialité vous informe sur la manière
               dont nous collectons, utilisons et protégeons vos informations conformément au
               Règlement Général sur la Protection des Données (RGPD).
@@ -72,7 +72,7 @@ export default function PolitiqueConfidentialitePage() {
             <div className="text-[#94a3b8] leading-[1.8] [&_p]:mb-4 [&_ul]:my-4 [&_ul]:pl-6 [&_ul_li]:mb-2 [&_strong]:text-slate-200">
               <p>Le responsable du traitement des données personnelles est :</p>
               <div className="bg-blue-500/5 border border-blue-500/15 rounded-xl p-6 mt-4">
-                <p className="mb-2 last:mb-0"><strong>Evoubabp Industries</strong></p>
+                <p className="mb-2 last:mb-0"><strong>Evoubap Industries</strong></p>
                 <p className="mb-2 last:mb-0">Représenté par : Davy Tardin</p>
                 <p className="!mb-0">Email : tardindavy@gmail.com</p>
               </div>

@@ -1,4 +1,4 @@
-# 🚀 Evoubabp - Portfolio Professionnel de Développement
+# 🚀 Evoubap - Portfolio Professionnel de Développement
 
 [![React](https://img.shields.io/badge/React-18.x-61DAFB?logo=react&logoColor=white)](https://reactjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
@@ -7,7 +7,7 @@
 
 ## 📖 À propos
 
-**Evoubabp** est un portfolio web moderne et innovant qui présente mes compétences, projets et approche de développement. Construit avec les technologies les plus récentes, ce site démontre mon expertise en développement full-stack et mon adaptation aux outils modernes.
+**Evoubap** est un portfolio web moderne et innovant qui présente mes compétences, projets et approche de développement. Construit avec les technologies les plus récentes, ce site démontre mon expertise en développement full-stack et mon adaptation aux outils modernes.
 
 ### 🎯 Philosophie
 

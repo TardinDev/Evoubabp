@@ -36,7 +36,7 @@ export default function StatsSection() {
 
         <figure className="mt-12 md:mt-16 m-0 max-w-3xl pl-6 border-l-2" style={{ borderColor: ACCENT }}>
           <blockquote className="m-0 text-xl md:text-2xl font-bold leading-snug">
-            «&nbsp;Grâce à Evoubabp Academy, j&rsquo;ai pu transformer ma passion en carrière.
+            «&nbsp;Grâce à Evoubap Academy, j&rsquo;ai pu transformer ma passion en carrière.
             Les formations sont exceptionnelles et le suivi personnalisé fait toute la différence.&nbsp;»
           </blockquote>
           <figcaption className="mt-5 text-sm text-black/65">

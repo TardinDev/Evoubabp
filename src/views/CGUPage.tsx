@@ -51,7 +51,7 @@ export default function CGUPage() {
           >
             <p className="text-slate-200 leading-[1.8] m-0">
               Les présentes Conditions Générales d&apos;Utilisation (CGU) régissent l&apos;accès et l&apos;utilisation
-              du site web evoubabp.com. En accédant à ce site, vous acceptez sans réserve les présentes
+              du site web evoubap.com. En accédant à ce site, vous acceptez sans réserve les présentes
               conditions. Si vous n&apos;acceptez pas ces conditions, veuillez ne pas utiliser ce site.
             </p>
           </div>
@@ -70,12 +70,12 @@ export default function CGUPage() {
             <div className="text-[#94a3b8] leading-[1.8] [&_p]:mb-4 [&_ul]:my-4 [&_ul]:pl-6 [&_ul_li]:mb-2 [&_strong]:text-slate-200">
               <p>
                 Les présentes CGU ont pour objet de définir les modalités et conditions d&apos;utilisation
-                des services proposés sur le site evoubabp.com, ainsi que de définir les droits et
+                des services proposés sur le site evoubap.com, ainsi que de définir les droits et
                 obligations des parties dans ce cadre.
               </p>
               <p>
-                Le site evoubabp.com est un site de présentation des services de développement
-                d&apos;applications mobiles et web proposés par Evoubabp Industries.
+                Le site evoubap.com est un site de présentation des services de développement
+                d&apos;applications mobiles et web proposés par Evoubap Industries.
               </p>
             </div>
           </section>
@@ -88,7 +88,7 @@ export default function CGUPage() {
             <div className="text-[#94a3b8] leading-[1.8] [&_p]:mb-4 [&_ul]:my-4 [&_ul]:pl-6 [&_ul_li]:mb-2 [&_strong]:text-slate-200">
               <p>Le site est édité par :</p>
               <div className="bg-blue-500/5 border border-blue-500/15 rounded-xl p-6 mt-4">
-                <p className="mb-2 last:mb-0"><strong>Evoubabp Industries</strong></p>
+                <p className="mb-2 last:mb-0"><strong>Evoubap Industries</strong></p>
                 <p className="mb-2 last:mb-0">Responsable : Davy Tardin</p>
                 <p className="mb-2 last:mb-0">Email : tardindavy@gmail.com</p>
                 <p className="!mb-0">Hébergeur : Vercel Inc.</p>
@@ -108,7 +108,7 @@ export default function CGUPage() {
                 sont à la charge exclusive de l&apos;utilisateur.
               </p>
               <p>
-                Evoubabp Industries met en oeuvre tous les moyens raisonnables pour assurer un accès
+                Evoubap Industries met en oeuvre tous les moyens raisonnables pour assurer un accès
                 continu au site, mais n&apos;est tenu à aucune obligation d&apos;y parvenir. L&apos;accès au site
                 peut être interrompu à tout moment pour des raisons de maintenance, de mise à jour
                 ou pour toute autre raison.
@@ -128,7 +128,7 @@ export default function CGUPage() {
               Article 4 - Services proposés
             </h2>
             <div className="text-[#94a3b8] leading-[1.8] [&_p]:mb-4 [&_ul]:my-4 [&_ul]:pl-6 [&_ul_li]:mb-2 [&_strong]:text-slate-200">
-              <p>Le site evoubabp.com propose les services suivants :</p>
+              <p>Le site evoubap.com propose les services suivants :</p>
               <ul>
                 <li>Présentation des compétences en développement d&apos;applications mobiles et web</li>
                 <li>Showcase de projets réalisés</li>
@@ -137,7 +137,7 @@ export default function CGUPage() {
                 <li>Chatbot d&apos;assistance</li>
               </ul>
               <p>
-                Evoubabp Industries se réserve le droit de modifier, suspendre ou supprimer tout
+                Evoubap Industries se réserve le droit de modifier, suspendre ou supprimer tout
                 ou partie des services à tout moment, sans préavis.
               </p>
             </div>
@@ -151,14 +151,14 @@ export default function CGUPage() {
             <div className="text-[#94a3b8] leading-[1.8] [&_p]:mb-4 [&_ul]:my-4 [&_ul]:pl-6 [&_ul_li]:mb-2 [&_strong]:text-slate-200">
               <p>
                 L&apos;ensemble des éléments du site (textes, images, logos, vidéos, graphismes, icônes,
-                code source, etc.) est la propriété exclusive d&apos;Evoubabp Industries ou fait l&apos;objet
+                code source, etc.) est la propriété exclusive d&apos;Evoubap Industries ou fait l&apos;objet
                 d&apos;une autorisation d&apos;utilisation.
               </p>
               <p>
                 Toute reproduction, représentation, modification, publication, transmission ou
                 dénaturation, totale ou partielle, du site ou de son contenu, par quelque procédé
                 que ce soit, et sur quelque support que ce soit, est interdite sans l&apos;autorisation
-                écrite préalable d&apos;Evoubabp Industries.
+                écrite préalable d&apos;Evoubap Industries.
               </p>
               <p>
                 Toute utilisation non autorisée du site ou de son contenu constituerait une contrefaçon
@@ -183,7 +183,7 @@ export default function CGUPage() {
                 <li>Respecter les droits des tiers et les lois en vigueur</li>
               </ul>
               <p>
-                En cas de non-respect de ces obligations, Evoubabp Industries se réserve le droit
+                En cas de non-respect de ces obligations, Evoubap Industries se réserve le droit
                 de bloquer l&apos;accès au site et d&apos;engager toute action en justice.
               </p>
             </div>
@@ -196,11 +196,11 @@ export default function CGUPage() {
             </h2>
             <div className="text-[#94a3b8] leading-[1.8] [&_p]:mb-4 [&_ul]:my-4 [&_ul]:pl-6 [&_ul_li]:mb-2 [&_strong]:text-slate-200">
               <p>
-                Evoubabp Industries s&apos;efforce de fournir des informations aussi précises que possible.
+                Evoubap Industries s&apos;efforce de fournir des informations aussi précises que possible.
                 Toutefois, les informations présentes sur le site sont données à titre indicatif et
-                ne sauraient engager la responsabilité d&apos;Evoubabp Industries.
+                ne sauraient engager la responsabilité d&apos;Evoubap Industries.
               </p>
-              <p>Evoubabp Industries ne pourra être tenu responsable :</p>
+              <p>Evoubap Industries ne pourra être tenu responsable :</p>
               <ul>
                 <li>Des dommages directs ou indirects résultant de l&apos;utilisation du site</li>
                 <li>De l&apos;impossibilité temporaire ou permanente d&apos;accéder au site</li>
@@ -219,16 +219,16 @@ export default function CGUPage() {
             <div className="text-[#94a3b8] leading-[1.8] [&_p]:mb-4 [&_ul]:my-4 [&_ul]:pl-6 [&_ul_li]:mb-2 [&_strong]:text-slate-200">
               <p>
                 Le site peut contenir des liens hypertextes vers d&apos;autres sites internet.
-                Ces liens sont proposés à titre informatif et ne signifient pas qu&apos;Evoubabp Industries
+                Ces liens sont proposés à titre informatif et ne signifient pas qu&apos;Evoubap Industries
                 approuve ou valide le contenu de ces sites.
               </p>
               <p>
-                Evoubabp Industries n&apos;exerce aucun contrôle sur ces sites et décline toute
+                Evoubap Industries n&apos;exerce aucun contrôle sur ces sites et décline toute
                 responsabilité quant à leur contenu et leur utilisation.
               </p>
               <p>
-                La création de liens hypertextes vers le site evoubabp.com nécessite l&apos;autorisation
-                préalable d&apos;Evoubabp Industries.
+                La création de liens hypertextes vers le site evoubap.com nécessite l&apos;autorisation
+                préalable d&apos;Evoubap Industries.
               </p>
             </div>
           </section>
@@ -287,7 +287,7 @@ export default function CGUPage() {
             </h2>
             <div className="text-[#94a3b8] leading-[1.8] [&_p]:mb-4 [&_ul]:my-4 [&_ul]:pl-6 [&_ul_li]:mb-2 [&_strong]:text-slate-200">
               <p>
-                Evoubabp Industries se réserve le droit de modifier les présentes CGU à tout moment.
+                Evoubap Industries se réserve le droit de modifier les présentes CGU à tout moment.
                 Les modifications entrent en vigueur dès leur publication sur le site.
               </p>
               <p>

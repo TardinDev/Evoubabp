@@ -56,7 +56,7 @@ export default function FormationFooter() {
 
       <div className="border-t border-white/10">
         <div className="max-w-6xl mx-auto px-6 md:px-10 py-6 flex flex-col md:flex-row md:items-center md:justify-between gap-3 text-sm text-white/60">
-          <span>&copy; {new Date().getFullYear()} Evoubabp Academy. Tous droits réservés.</span>
+          <span>&copy; {new Date().getFullYear()} Evoubap Academy. Tous droits réservés.</span>
           <div className="flex flex-wrap gap-x-6 gap-y-1">
             <Link href="/politique-confidentialite" className={linkClass}>
               Politique de confidentialité

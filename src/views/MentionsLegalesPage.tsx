@@ -56,9 +56,9 @@ export default function MentionsLegalesPage() {
               1. Éditeur du site
             </h2>
             <div className="text-[#94a3b8] leading-[1.8] [&_p]:mb-4 [&_ul]:my-4 [&_ul]:pl-6 [&_ul_li]:mb-2 [&_strong]:text-slate-200">
-              <p>Le présent site web <strong>evoubabp.com</strong> est édité par :</p>
+              <p>Le présent site web <strong>evoubap.com</strong> est édité par :</p>
               <div className="bg-blue-500/5 border border-blue-500/15 rounded-xl p-6 mt-4">
-                <p className="mb-2 last:mb-0"><strong>Raison sociale :</strong> Evoubabp Industries</p>
+                <p className="mb-2 last:mb-0"><strong>Raison sociale :</strong> Evoubap Industries</p>
                 <p className="mb-2 last:mb-0"><strong>Statut :</strong> Auto-entrepreneur</p>
                 <p className="mb-2 last:mb-0"><strong>Responsable de publication :</strong> Davy Tardin</p>
                 <p className="mb-2 last:mb-0"><strong>Adresse :</strong> France</p>
@@ -96,13 +96,13 @@ export default function MentionsLegalesPage() {
             <div className="text-[#94a3b8] leading-[1.8] [&_p]:mb-4 [&_ul]:my-4 [&_ul]:pl-6 [&_ul_li]:mb-2 [&_strong]:text-slate-200">
               <p>
                 L&apos;ensemble du contenu de ce site (textes, images, vidéos, logos, icônes, sons, logiciels, etc.)
-                est la propriété exclusive d&apos;Evoubabp Industries ou de ses partenaires et est protégé par les
+                est la propriété exclusive d&apos;Evoubap Industries ou de ses partenaires et est protégé par les
                 lois françaises et internationales relatives à la propriété intellectuelle.
               </p>
               <p>
                 Toute reproduction, représentation, modification, publication, adaptation de tout ou partie
                 des éléments du site, quel que soit le moyen ou le procédé utilisé, est interdite sans
-                l&apos;autorisation écrite préalable d&apos;Evoubabp Industries.
+                l&apos;autorisation écrite préalable d&apos;Evoubap Industries.
               </p>
               <p>
                 Toute exploitation non autorisée du site ou de l&apos;un quelconque des éléments qu&apos;il contient
@@ -119,12 +119,12 @@ export default function MentionsLegalesPage() {
             </h2>
             <div className="text-[#94a3b8] leading-[1.8] [&_p]:mb-4 [&_ul]:my-4 [&_ul]:pl-6 [&_ul_li]:mb-2 [&_strong]:text-slate-200">
               <p>
-                Evoubabp Industries s&apos;efforce d&apos;assurer au mieux l&apos;exactitude et la mise à jour des
-                informations diffusées sur ce site. Toutefois, Evoubabp Industries ne peut garantir
+                Evoubap Industries s&apos;efforce d&apos;assurer au mieux l&apos;exactitude et la mise à jour des
+                informations diffusées sur ce site. Toutefois, Evoubap Industries ne peut garantir
                 l&apos;exactitude, la précision ou l&apos;exhaustivité des informations mises à disposition sur ce site.
               </p>
               <p>
-                En conséquence, Evoubabp Industries décline toute responsabilité :
+                En conséquence, Evoubap Industries décline toute responsabilité :
               </p>
               <ul>
                 <li>Pour toute imprécision, inexactitude ou omission portant sur des informations disponibles sur le site</li>
@@ -141,13 +141,13 @@ export default function MentionsLegalesPage() {
             </h2>
             <div className="text-[#94a3b8] leading-[1.8] [&_p]:mb-4 [&_ul]:my-4 [&_ul]:pl-6 [&_ul_li]:mb-2 [&_strong]:text-slate-200">
               <p>
-                Le site peut contenir des liens hypertextes vers d&apos;autres sites internet. Evoubabp Industries
+                Le site peut contenir des liens hypertextes vers d&apos;autres sites internet. Evoubap Industries
                 n&apos;exerce aucun contrôle sur ces sites et décline toute responsabilité quant à leur contenu
                 et aux éventuels collectes et traitements de données personnelles effectués par ces sites.
               </p>
               <p>
-                La création de liens hypertextes vers le site evoubabp.com est soumise à l&apos;accord préalable
-                d&apos;Evoubabp Industries.
+                La création de liens hypertextes vers le site evoubap.com est soumise à l&apos;accord préalable
+                d&apos;Evoubap Industries.
               </p>
             </div>
           </section>
